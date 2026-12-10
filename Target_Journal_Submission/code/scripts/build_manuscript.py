@@ -83,6 +83,11 @@ class Tokens:
                 for c in ("n", "bias", "mae"): self.put(f"{k}.{c}", r[c], "ladder_strata.csv")
             for d, g in ls[ls.estimator == "rli_lin"].groupby("dataset"):
                 self.put(f"ls.{d}.share_extrap", g[g.extrapolated].n.sum() / g.n.sum(), "ladder_strata.csv")
+        rc_ = rd("recalibration_table.csv")
+        if rc_ is not None:
+            x = rc_[(rc_.estimator == "rcv") & rc_.method.isin(["raw", "offset"])].pivot(index="dataset", columns="method", values="mae"); red = 1 - x["offset"] / x["raw"]
+            for d, v in red.items(): self.put(f"recal.red.{d}", v, "recalibration_table.csv")
+            self.put("recal.red.min", red.min(), "recalibration_table.csv"); self.put("recal.red.max", red.max(), "recalibration_table.csv")
         pt_ = rd("paired_tests.csv")
         if pt_ is not None and "family" in pt_.columns:
             pr = pt_[pt_.family == "primary"]
