@@ -30,10 +30,10 @@ def make_all_tables(cfg):
     t2.columns = ["Dataset", "Estimator", "Cells", "Bias", "MAE", "RMSE", "Spearman rho", "Calibration slope"]; _save(t2, out, "table2_estimator_errors")
     # Table 3: primary paired tests
     P = pd.read_csv(res / "paired_tests.csv")
-    t3 = P[["dataset", "baseline", "n_units", "n_clusters", "mae_a", "mae_b", "rel_reduction", "rel_reduction_ci", "med_rel_reduction", "wilcoxon_p", "wilcoxon_p_holm", "boot_p_holm", "rank_biserial", "supported", "supported_strict"]].copy()
+    t3 = P[["dataset", "baseline", "n_units", "n_clusters", "mae_a", "mae_b", "rel_reduction", "rel_reduction_ci", "med_rel_reduction", "wilcoxon_p", "wilcoxon_p_holm", "boot_p_holm", "rank_biserial", "supported", "supported_strict", "wilcoxon_p_group_holm", "supported_group_level"]].copy()
     t3["dataset"] = t3.dataset.map(DS_LAB); t3["baseline"] = t3.baseline.map(lambda e: LAB.get(e, e))
     t3["rel_reduction_ci"] = t3.rel_reduction_ci.map(lambda s: "" if pd.isna(s) else "[" + ", ".join(f"{x:.2f}" for x in ast.literal_eval(s)) + "]")
-    t3 = t3.round(4); t3.columns = ["Dataset", "Baseline", "Cells", "Groups", "MAE kNNDM", "MAE baseline", "Rel. MAE reduction", "95% CI", "Rel. reduction of median |error|", "Wilcoxon p", "Holm p (Wilcoxon)", "Holm p (bootstrap)", "Rank-biserial r", "Supported (pre-registered)", "Supported (strict)"]
+    t3 = t3.round(4); t3.columns = ["Dataset", "Baseline", "Cells", "Groups", "MAE kNNDM", "MAE baseline", "Rel. MAE reduction", "95% CI", "Rel. reduction of median |error|", "Wilcoxon p", "Holm p (Wilcoxon)", "Holm p (bootstrap)", "Rank-biserial r", "Supported (pre-registered)", "Supported (strict)", "Holm p (group-level Wilcoxon)", "Supported (group-level)"]
     _save(t3, out, "table3_primary_tests")
     # Table 4: ablation; Table 5: model selection; Table 6: signed error vs zero
     A = pd.read_csv(res / "ablation_table.csv"); A["dataset"] = A.dataset.map(DS_LAB); A["estimator"] = A.estimator.map(lambda e: LAB.get(e, e)); _save(A.round(3), out, "table4_ablation")

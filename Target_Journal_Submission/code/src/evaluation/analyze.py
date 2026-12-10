@@ -1,7 +1,7 @@
 """All reported numbers are produced here from results/raw_results.csv and results/diagnostics.csv -> results/metrics.json, statistics.json and CSV tables."""
 import json, pathlib
 import numpy as np, pandas as pd
-from scipy.stats import spearmanr
+from scipy.stats import spearmanr, wilcoxon
 from .metrics import estimator_errors, topk_regret
 from ..statistics.tests import paired_abs_error_test, holm, cluster_bootstrap
 
@@ -78,7 +78,16 @@ def analyze(res_dir, cfg):
             # pre-registered rule: Holm-adjusted Wilcoxon p < alpha AND >= 10 % reduction of the MEDIAN |error|; 'supported_strict' additionally needs the cluster-bootstrap test
             r["supported"] = bool(r["wilcoxon_p_holm"] < cfg["stats"]["alpha"] and r["med_rel_reduction"] >= cfg["stats"]["min_rel_reduction"])
             r["supported_strict"] = bool(r["supported"] and r["boot_p_holm"] < cfg["stats"]["alpha"] and r["rel_reduction"] >= cfg["stats"]["min_rel_reduction"])
-    pd.DataFrame(pairs).to_csv(res / "paired_tests.csv", index=False); S["primary_paired_tests"] = pairs
+    for fam in ("primary", "null"):
+        ok = [i for i, r in enumerate(pairs) if r.get("family") == fam and not np.isnan(r.get("wilcoxon_p_group", np.nan))]
+        if ok:
+            for j, a in zip(ok, holm([pairs[i]["wilcoxon_p_group"] for i in ok])):
+                pairs[j]["wilcoxon_p_group_holm"] = float(a)
+                pairs[j]["supported_group_level"] = bool(a < cfg["stats"]["alpha"] and pairs[j]["rel_reduction"] >= cfg["stats"]["min_rel_reduction"])
+    P = pd.DataFrame(pairs)
+    for c_ in ("wilcoxon_p_group", "wilcoxon_p_group_holm", "supported_group_level", "rank_biserial_group", "n_groups_tested", "family", "supported", "supported_strict", "wilcoxon_p_holm", "boot_p_holm", "med_rel_reduction", "rel_reduction_ci"):
+        if c_ not in P.columns: P[c_] = np.nan
+    P.to_csv(res / "paired_tests.csv", index=False); S["primary_paired_tests"] = pairs
     # ---- Exp 1b: H1 optimism of random CV (signed error vs 0), per dataset ----
     h1 = []
     for d, g in g0.groupby("dataset"):
@@ -87,8 +96,20 @@ def analyze(res_dir, cfg):
             sub = g[["target_group", "err_" + e]].dropna()
             if len(sub) < 6: continue
             pt, lo, hi, p = cluster_bootstrap(sub["err_" + e].to_numpy(), sub.target_group.to_numpy(), np.mean, nb, seed=11)
-            h1.append(dict(dataset=d, estimator=e, mean_signed_error=pt, ci_lo=lo, ci_hi=hi, boot_p=p, n=int(len(sub))))
+            x = sub["err_" + e].to_numpy()
+            wp = float(wilcoxon(x).pvalue) if np.any(x != 0) else np.nan
+            h1.append(dict(dataset=d, estimator=e, mean_signed_error=pt, median_signed_error=float(np.median(x)), frac_optimistic=float((x > 0).mean()), ci_lo=lo, ci_hi=hi, boot_p=p, wilcoxon_p=wp, n=int(len(sub))))
+    # H1 (pre-registered): median signed error of RANDOM CV > 0; Holm across the 3 datasets
+    rc = [i for i, r in enumerate(h1) if r["estimator"] == "rcv" and not np.isnan(r["wilcoxon_p"])]
+    for j, a in zip(rc, holm([h1[i]["wilcoxon_p"] for i in rc]) if rc else []): h1[j]["wilcoxon_p_holm_h1"] = float(a)
     S["signed_error_vs_zero"] = h1; pd.DataFrame(h1).to_csv(res / "signed_error_tests.csv", index=False)
+    # ---- win rate: share of cells in which each primary estimator has the smallest |error| among the six ----
+    wr = []
+    for d, g in g0.groupby("dataset"):
+        E = [e for e in CORE if "err_" + e in g.columns]; A = g[["err_" + e for e in E]].abs().dropna()
+        if len(A): best = A.idxmin(axis=1).str.replace("err_", "", regex=False).value_counts(normalize=True)
+        for e in E: wr.append(dict(dataset=d, estimator=e, win_rate=float(best.get(e, 0.0)), n=int(len(A))))
+    pd.DataFrame(wr).to_csv(res / "win_rates.csv", index=False); S["win_rates"] = wr
     # ---- Exp 3: ablation (replicate-0 scenarios) ----
     ab = []
     for d, g in w[(w.model == "gblup") & (w.replicate == 0)].groupby("dataset"):
@@ -132,6 +153,22 @@ def analyze(res_dir, cfg):
             top["estimator"] = e; ea.append(top)
             hh = w[w.model == "gblup"].dropna(subset=["h2_reml"])
     if ea: pd.concat(ea).to_csv(res / "error_analysis_top.csv", index=False)
+    ec = []
+    wg = w[w.model == "gblup"].copy()
+    for e in ["rcv", "knndm", "cd_theory", "ccv", "gcv", "iwcv"]:
+        if e not in wg.columns: continue
+        wg["abs_err"] = (wg[e] - wg.realized).abs()
+        for var in ["h2_reml", "n_pool", "n_target", "realized"]:
+            z = wg[[var, "abs_err"]].dropna()
+            if len(z) > 8 and z[var].std() > 0: ec.append(dict(estimator=e, variable=var, n=int(len(z)), spearman=float(spearmanr(z[var], z.abs_err)[0])))
+    pd.DataFrame(ec).to_csv(res / "error_analysis_corr.csv", index=False); S["error_analysis_corr"] = ec
+    # ---- sampling-noise floor of the ground truth: realised r is itself estimated on n_target lines; SE(r) ~ (1 - r^2)/sqrt(n - 3);
+    #      expected |error| of a perfect estimator of the *expected* accuracy ~ sqrt(2/pi) * SE (approximation, treats the realised r as the true r) ----
+    nf = []
+    for d, g in w[w.model == "gblup"].groupby("dataset"):
+        r = g.realized.clip(-0.95, 0.95); se = (1 - r ** 2) / np.sqrt(np.maximum(g.n_target - 3, 1))
+        nf.append(dict(dataset=d, mean_se_realized=float(se.mean()), mae_floor=float(np.sqrt(2 / np.pi) * se.mean()), median_n_target=float(g.n_target.median())))
+    pd.DataFrame(nf).to_csv(res / "noise_floor.csv", index=False); S["noise_floor"] = nf
     M["n_scenarios"] = int(w.scenario.nunique()); M["n_cells_gblup"] = int(len(g0)); M["datasets"] = sorted(w.dataset.unique().tolist())
     (res / "metrics.json").write_text(json.dumps(M, indent=1, default=float)); (res / "statistics.json").write_text(json.dumps(S, indent=1, default=float))
     return M, S

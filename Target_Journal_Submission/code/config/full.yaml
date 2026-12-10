@@ -1,2 +1,2 @@
-# full scientific run: everything in default.yaml
-mode_note: full
+# The full study uses the defaults in default.yaml unchanged (kept as an explicit file so that `--mode full` is a declared mode).
+{}

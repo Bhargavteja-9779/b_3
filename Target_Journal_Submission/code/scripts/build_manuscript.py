@@ -39,10 +39,13 @@ class Tokens:
                 self.put(f"min_realized.{d}", gd.realized.min(), "wide_results.csv"); self.put(f"max_realized.{d}", gd.realized.max(), "wide_results.csv")
             for m, gm in w.groupby("model"): self.put(f"n.scenario_traits.model.{m}", len(gm), "wide_results.csv"); self.put(f"mean_realized.model.{m}", gm.realized.mean(), "wide_results.csv")
         for n, key, cols, src in (("estimator_error_table.csv", ("dataset", "model", "estimator"), ["n", "bias", "mae", "rmse", "median_error", "spearman", "calib_slope", "mean_realized", "sd_realized"], "err"),
-                                  ("paired_tests.csv", ("dataset", "baseline"), ["n_units", "n_clusters", "mae_a", "mae_b", "wilcoxon_p", "wilcoxon_p_holm", "boot_p_holm", "rank_biserial", "median_delta", "rel_reduction", "med_rel_reduction", "supported", "supported_strict", "mean_delta", "delta_ci_lo", "delta_ci_hi"], "pt"),
-                                  ("signed_error_tests.csv", ("dataset", "estimator"), ["mean_signed_error", "ci_lo", "ci_hi", "boot_p", "n"], "se"),
+                                  ("paired_tests.csv", ("dataset", "baseline"), ["n_units", "n_clusters", "mae_a", "mae_b", "wilcoxon_p", "wilcoxon_p_holm", "boot_p_holm", "rank_biserial", "median_delta", "rel_reduction", "med_rel_reduction", "supported", "supported_strict", "wilcoxon_p_group", "wilcoxon_p_group_holm", "supported_group_level", "n_groups_tested", "rank_biserial_group", "mean_delta", "delta_ci_lo", "delta_ci_hi"], "pt"),
+                                  ("signed_error_tests.csv", ("dataset", "estimator"), ["mean_signed_error", "median_signed_error", "frac_optimistic", "ci_lo", "ci_hi", "boot_p", "wilcoxon_p", "wilcoxon_p_holm_h1", "n"], "se"),
                                   ("ablation_table.csv", ("dataset", "estimator"), ["n", "mae", "bias"], "abl"),
                                   ("sensitivity_table.csv", ("dataset", "variant", "estimator"), ["n", "bias", "mae", "mean_realized"], "sens"),
+                                  ("noise_floor.csv", ("dataset",), ["mean_se_realized", "mae_floor", "median_n_target"], "noise"),
+                                  ("win_rates.csv", ("dataset", "estimator"), ["win_rate", "n"], "win"),
+                                  ("error_analysis_corr.csv", ("estimator", "variable"), ["spearman", "n"], "ea"),
                                   ("relatedness_gap_table.csv", ("scheme", "dataset"), ["n", "spearman_W_vs_optimism"], "gap")):
             t = rd(n)
             if t is None: continue
