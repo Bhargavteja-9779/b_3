@@ -27,6 +27,10 @@ def main():
         run_sensitivity(cfg); summarize_sensitivity(res)
     from src.evaluation.dataset_summary import write_dataset_summary
     write_dataset_summary(cfg)
+    from src.evaluation.cluster_check import write_cluster_check
+    write_cluster_check(cfg)
+    from src.evaluation.lambda_check import write_lambda_sensitivity
+    write_lambda_sensitivity(cfg)
     if a.cost:
         import subprocess; subprocess.run([sys.executable, str(ROOT / "experiments" / "exp_cost.py")], check=True)
     try:

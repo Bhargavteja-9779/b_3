@@ -25,3 +25,19 @@ def test_paired_test_direction_and_effect():
     assert r["mae_a"] < r["mae_b"] and r["wilcoxon_p"] < 1e-6 and r["med_rel_reduction"] > 0.5 and r["rank_biserial"] > 0.9
     r2 = paired_abs_error_test(e_base, e_prop, cl, 1000, seed=2)        # swapped: proposed worse
     assert r2["rel_reduction"] < 0 and r2["rank_biserial"] < -0.9
+
+
+def test_group_signflip_exact_minimum_p():
+    """With G = 5 groups all differing in the same direction the exact two-sided sign-flip p equals 2 / 2^5 = 0.0625."""
+    import numpy as np
+    from src.evaluation.cluster_check import signflip_p
+    assert abs(signflip_p([0.1, 0.2, 0.05, 0.3, 0.12], np.random.default_rng(0)) - 0.0625) < 1e-12
+
+
+def test_icc_zero_for_group_independent_noise_and_high_for_group_effects():
+    import numpy as np
+    from src.evaluation.cluster_check import icc_design_effect
+    rng = np.random.default_rng(1); g = np.repeat(np.arange(20), 15)
+    icc0, deff0, _ = icc_design_effect(rng.normal(size=300), g)
+    icc1, deff1, _ = icc_design_effect(rng.normal(size=20)[g] * 3 + rng.normal(size=300) * 0.2, g)
+    assert icc0 < 0.1 and deff0 < 2 and icc1 > 0.9 and deff1 > 10

@@ -88,6 +88,22 @@ class Tokens:
             x = rc_[(rc_.estimator == "rcv") & rc_.method.isin(["raw", "offset"])].pivot(index="dataset", columns="method", values="mae"); red = 1 - x["offset"] / x["raw"]
             for d, v in red.items(): self.put(f"recal.red.{d}", v, "recalibration_table.csv")
             self.put("recal.red.min", red.min(), "recalibration_table.csv"); self.put("recal.red.max", red.max(), "recalibration_table.csv")
+        ls_ = rd("lambda_sensitivity.csv")
+        if ls_ is not None:
+            for d, g in ls_.groupby("dataset"):
+                for c in ("h2_he", "h2_reml", "r_he", "r_reml", "range_fixed"): self.put(f"lam.{d}.{c}", g[c].mean(), "lambda_sensitivity.csv")
+                self.put(f"lam.{d}.n", len(g), "lambda_sensitivity.csv"); self.put(f"lam.{d}.gain", (g.r_reml - g.r_he).mean(), "lambda_sensitivity.csv")
+            sy = ls_[ls_.dataset == "soynam"]
+            for tname, gt in sy.groupby("trait"): self.put(f"lam.soynam.trait.{tname}.h2_he", gt.h2_he.mean(), "lambda_sensitivity.csv"); self.put(f"lam.soynam.trait.{tname}.h2_reml", gt.h2_reml.mean(), "lambda_sensitivity.csv")
+        cc_ = rd("cluster_check.csv")
+        if cc_ is not None:
+            for _, r in cc_.iterrows():
+                for c in ("n_cells", "n_groups", "icc", "design_effect", "eff_n", "p_group_holm", "p_cell_holm"): self.put(f"cc.{r.dataset}.{r.baseline}.{c}", r[c], "cluster_check.csv")
+            self.put("cc.max_icc", cc_.icc.max(), "cluster_check.csv"); self.put("cc.max_deff", cc_.design_effect.max(), "cluster_check.csv"); self.put("cc.min_neff_ratio", (cc_.eff_n / cc_.n_cells).min(), "cluster_check.csv")
+            pt0 = rd("paired_tests.csv")
+            if pt0 is not None and "family" in pt0.columns:
+                m_ = pt0[(pt0.family == "primary") & pt0.supported].merge(cc_[["dataset", "baseline", "group_level_significant"]], on=["dataset", "baseline"])
+                self.put("pcount.group_signflip", int(m_.group_level_significant.sum()), "cluster_check.csv")
         pt_ = rd("paired_tests.csv")
         if pt_ is not None and "family" in pt_.columns:
             pr = pt_[pt_.family == "primary"]

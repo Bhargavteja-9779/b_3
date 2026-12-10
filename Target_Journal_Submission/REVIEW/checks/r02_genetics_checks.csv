@@ -1,0 +1,4 @@
+,n_scen,target_lines_found_in_pool_AC,scenarios_with_group_leak,condB_target_lines_in_pool,max_abs_kernel_diff,mean_diag_pool,h2,max_abs_pred_diff_kernel_vs_primal,pred_corr
+soynam,240,0,0,[30],1.104651247363364e-06,1.0,0.381,0.0007423265137731505,0.9999999999972392
+rice,20,0,0,[25],1.1822918708492836e-06,1.0,0.214,4.094334528303989e-06,0.9999999999999665
+wheat,18,0,0,[20],1.1967081158248405e-06,1.0,0.099,4.014165385646251e-07,1.0

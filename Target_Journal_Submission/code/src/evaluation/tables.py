@@ -127,3 +127,8 @@ def make_all_tables(cfg):
         e_ = pd.read_csv(ld); g = e_.groupby("dataset").agg(scenario_traits=("rli_lin", "size"), extrapolated=("extrapolated", "mean"), mean_slope=("slope", "mean")).reset_index(); g["dataset"] = g.dataset.map(DS_LAB)
         g.columns = ["Dataset", "Scenario-traits", "Share extrapolated", "Mean ladder slope"]; _save(g.round(3), out, "tableS3_ladder_summary")
     _compact(res, out)
+    lp = res / "lambda_sensitivity.csv"
+    if lp.exists() and lp.stat().st_size > 5:
+        L = pd.read_csv(lp); g = L.groupby("dataset").agg(pairs=("r_he", "size"), h2_he=("h2_he", "mean"), h2_reml=("h2_reml", "mean"), r_he=("r_he", "mean"), r_reml=("r_reml", "mean"), r_h005=("r_h005", "mean"), r_h02=("r_h02", "mean"), r_h05=("r_h05", "mean"), r_h08=("r_h08", "mean"), r_h095=("r_h095", "mean")).reset_index()
+        g["dataset"] = g.dataset.map(DS_LAB); g.columns = ["Dataset", "Scenario-trait pairs", "Mean h2 (HE)", "Mean h2 (REML)", "Mean realised r (HE)", "Mean realised r (REML)", "r (h2 = 0.05)", "r (h2 = 0.2)", "r (h2 = 0.5)", "r (h2 = 0.8)", "r (h2 = 0.95)"]
+        _save_raw(g.round(3), out, "tableS15_lambda_sensitivity")
