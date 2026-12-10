@@ -1,0 +1,6 @@
+{
+ "description": "CIMMYT wheat, 599 lines, 1279 DArT markers",
+ "source": "CRAN BGLR 1.1.4 (wheat.RData)",
+ "group_def": "Ward clustering of pedigree distance, 8 clusters",
+ "n_markers_used": 1210
+}

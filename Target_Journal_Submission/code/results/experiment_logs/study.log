@@ -10,3 +10,13 @@
 2026-12-10 06:03:22,159 INFO study: soynam: 140/240 scenarios done (1611s)
 2026-12-10 06:06:42,901 INFO study: soynam: 160/240 scenarios done (1812s)
 2026-12-10 06:10:46,809 INFO study: soynam: 180/240 scenarios done (2056s)
+2026-12-10 06:14:33,991 INFO study: soynam: 200/240 scenarios done (2283s)
+2026-12-10 06:17:17,791 INFO study: soynam: 220/240 scenarios done (2447s)
+2026-12-10 06:23:33,777 INFO study: soynam: 240/240 scenarios done (2823s)
+2026-12-10 06:23:45,893 INFO study: rice: 413 lines, 29564/36901 markers kept after call-rate/MAF filter
+2026-12-10 06:23:46,063 INFO study: rice: 20 scenarios x 32 traits
+2026-12-10 06:51:00,048 INFO study: rice: 20/20 scenarios done (1634s)
+2026-12-10 06:51:00,128 INFO study: wheat: 599 lines, 1210/1279 markers kept after call-rate/MAF filter
+2026-12-10 06:51:00,137 INFO study: wheat: 18 scenarios x 4 traits
+2026-12-10 06:52:15,587 INFO study: wheat: 18/18 scenarios done (75s)
+2026-12-10 06:52:15,789 INFO study: saved 26437 result rows, 7560 diagnostic rows
