@@ -9,11 +9,62 @@ def _md(df, path):
     for _, r in df.iterrows(): lines.append("| " + " | ".join("" if (isinstance(v, float) and np.isnan(v)) else str(v) for v in r) + " |")
     pathlib.Path(path).write_text("\n".join(lines) + "\n")
 
+# main-text tables are numbered 1-6 in order of appearance; everything else is supplementary (tableS*)
+RENAME = {"table3_primary_tests": "tableS5_primary_tests_full", "table4_ablation": "tableS6_ablation", "table5_model_selection": "tableS7_model_selection",
+          "table6_signed_error": "tableS8_signed_error", "table7_sensitivity": "tableS9_sensitivity", "table8_cost": "tableS10_cost",
+          "table9_recalibration": "tableS12_recalibration_full", "table10_conformal": "tableS13_conformal_full", "table11_decision": "tableS14_decision_full",
+          "table12_ladder_tests": "tableS11_ladder_tests"}
+
+def _fmtp(df):
+    """p-value columns -> '<0.001' or 3 decimals (rounding to 4 decimals would turn tiny p-values into 0)."""
+    import re
+    df = df.copy()
+    for c in df.columns:
+        if re.search(r"(?i)(^|[\s_])p($|[\s_(])", str(c)) and df[c].dtype.kind == "f":
+            df[c] = df[c].map(lambda x: "" if pd.isna(x) else ("<0.001" if x < 0.001 else f"{x:.3f}"))
+    return df
+
 def _save(df, out, name):
-    out.mkdir(parents=True, exist_ok=True); df.to_csv(out / f"{name}.csv", index=False); _md(df, out / f"{name}.md")
+    df = _fmtp(df); name = RENAME.get(name, name); out.mkdir(parents=True, exist_ok=True); df.to_csv(out / f"{name}.csv", index=False); _md(df, out / f"{name}.md")
+
+def _compact(res, out):
+    """Main-text tables 3-6 (compact versions of the full supplementary tables)."""
+    P = pd.read_csv(res / "paired_tests.csv"); P = P[P.proposed == "knndm"].copy()
+    t = P[["dataset", "baseline", "mae_a", "mae_b", "med_rel_reduction", "wilcoxon_p_holm", "boot_p_holm", "supported", "supported_strict"]].copy()
+    t["dataset"] = t.dataset.map(DS_LAB); t["baseline"] = t.baseline.map(lambda e: LAB.get(e, e))
+    t["supported"] = t.supported.map({True: "yes", False: "no"}); t["supported_strict"] = t.supported_strict.map({True: "yes", False: "no"})
+    t.columns = ["Dataset", "Baseline", "MAE kNNDM", "MAE baseline", "Rel. reduction of median |error|", "Holm p (Wilcoxon)", "Holm p (bootstrap)", "Supported", "Supported (strict)"]
+    t["MAE kNNDM"] = t["MAE kNNDM"].round(3); t["MAE baseline"] = t["MAE baseline"].round(3); t["Rel. reduction of median |error|"] = t["Rel. reduction of median |error|"].round(3)
+    t = _fmtp(t); t.to_csv(out / "table3_primary_tests.csv", index=False); _md(t, out / "table3_primary_tests.md")
+    R = pd.read_csv(res / "recalibration_table.csv"); keep = [("rcv", "raw"), ("rcv", "offset"), ("rcv", "linear"), ("rcv", "offset_lodo"), ("knndm", "raw"), ("knndm", "offset"), ("rli_lin", "raw"), ("rli_lin", "offset"), ("gcv", "raw")]
+    CAL = {"raw": "none", "offset": "offset (other groups)", "linear": "linear (other groups)", "offset_lodo": "offset (other datasets)"}
+    rows = []
+    for d in ["soynam", "rice", "wheat"]:
+        for e, m in keep:
+            r = R[(R.dataset == d) & (R.estimator == e) & (R.method == m)]
+            if len(r): r = r.iloc[0]; rows.append({"Dataset": DS_LAB[d], "Estimator": LAB.get(e, e), "Calibration": CAL[m], "Bias": round(r.bias, 3), "MAE": round(r.mae, 3), "MAE 95% CI": f"[{r.mae_lo:.3f}, {r.mae_hi:.3f}]"})
+    _save_raw(pd.DataFrame(rows), out, "table4_recalibration")
+    C = pd.read_csv(res / "conformal_table.csv"); rows = []
+    for d in ["soynam", "rice", "wheat"]:
+        for e in ["rcv", "cd_theory", "gcv", "knndm", "rli_lin"]:
+            for m in ["raw", "offset"]:
+                r = C[(C.dataset == d) & (C.estimator == e) & (C.method == m) & (C.scope == "logo")]
+                if len(r): r = r.iloc[0]; rows.append({"Dataset": DS_LAB[d], "Estimator": LAB.get(e, e), "Centre": m, "Groups": int(r.n_groups), "Coverage": round(r.coverage, 3), "Coverage 95% CI": f"[{r.cov_lo:.3f}, {r.cov_hi:.3f}]", "Mean width": round(r.mean_width, 3)})
+    _save_raw(pd.DataFrame(rows), out, "table5_conformal")
+    D = pd.read_csv(res / "decision_table.csv"); rows = []
+    for d in ["soynam", "rice", "wheat"]:
+        for tau in sorted(D.tau.unique()):
+            for e in ["rcv", "cd_theory", "gcv", "knndm", "rli_lin", "null_mean"]:
+                r = D[(D.dataset == d) & (D.estimator == e) & (D.tau == tau)]
+                if len(r): r = r.iloc[0]; rows.append({"Dataset": DS_LAB[d], "Threshold": tau, "Estimator": LAB.get(e, e), "False-go rate": round(r.fgr, 3), "False-stop rate": round(r.fsr, 3), "Balanced accuracy": round(r.bacc, 3)})
+    _save_raw(pd.DataFrame(rows), out, "table6_decision")
+
+def _save_raw(df, out, name):
+    df.to_csv(out / f"{name}.csv", index=False); _md(df, out / f"{name}.md")
 
 def make_all_tables(cfg):
     res = ROOT / cfg["paths"]["results"]; out = ROOT / cfg["paths"]["tables"]
+    for f in list(out.glob("table*.csv")) + list(out.glob("table*.md")): f.unlink()     # no stale tables from earlier numbering
     # Table 1: datasets and scenarios
     sc = pd.read_csv(res / "scenarios.csv"); raw = pd.read_csv(res / "raw_results.csv"); ok = raw[(raw.status == "ok") & (raw.model == "gblup") & (raw.estimator == "realized")]
     rows = []
@@ -25,11 +76,15 @@ def make_all_tables(cfg):
     _save(pd.DataFrame(rows), out, "table1_datasets")
     # Table 2: estimator error summary (GBLUP, primary estimators)
     T = pd.read_csv(res / "estimator_error_table.csv"); T = T[(T.model == "gblup")]
-    t2 = T[["dataset", "estimator", "n", "bias", "mae", "rmse", "spearman", "calib_slope"]].copy()
-    t2["dataset"] = t2.dataset.map(DS_LAB); t2["estimator"] = t2.estimator.map(lambda e: LAB.get(e, e)); t2 = t2.round(3)
-    t2.columns = ["Dataset", "Estimator", "Cells", "Bias", "MAE", "RMSE", "Spearman rho", "Calibration slope"]; _save(t2, out, "table2_estimator_errors")
+    MAIN = ["rcv", "iwcv", "ccv", "gcv", "cd_theory", "knndm", "rli_lin", "rli_iso", "null_mean"]
+    def _t2(df):
+        t = df[["dataset", "estimator", "n", "bias", "mae", "rmse", "spearman", "calib_slope"]].copy()
+        t["dataset"] = t.dataset.map(DS_LAB); t["estimator"] = t.estimator.map(lambda e: LAB.get(e, e)); t = t.round(3)
+        t.columns = ["Dataset", "Estimator", "Cells", "Bias", "MAE", "RMSE", "Spearman rho", "Calibration slope"]; return t
+    _save(_t2(T[T.estimator.isin(MAIN)]), out, "table2_estimator_errors")
+    _save(_t2(T[~T.estimator.isin(MAIN)]), out, "tableS4_exploratory_and_ablation_estimators")
     # Table 3: primary paired tests
-    P = pd.read_csv(res / "paired_tests.csv")
+    P = pd.read_csv(res / "paired_tests.csv"); P_all = P; P = P[P.proposed == "knndm"]
     t3 = P[["dataset", "baseline", "n_units", "n_clusters", "mae_a", "mae_b", "rel_reduction", "rel_reduction_ci", "med_rel_reduction", "wilcoxon_p", "wilcoxon_p_holm", "boot_p_holm", "rank_biserial", "supported", "supported_strict", "wilcoxon_p_group_holm", "supported_group_level"]].copy()
     t3["dataset"] = t3.dataset.map(DS_LAB); t3["baseline"] = t3.baseline.map(lambda e: LAB.get(e, e))
     t3["rel_reduction_ci"] = t3.rel_reduction_ci.map(lambda s: "" if pd.isna(s) else "[" + ", ".join(f"{x:.2f}" for x in ast.literal_eval(s)) + "]")
@@ -71,3 +126,4 @@ def make_all_tables(cfg):
     if ld.exists() and ld.stat().st_size > 5:
         e_ = pd.read_csv(ld); g = e_.groupby("dataset").agg(scenario_traits=("rli_lin", "size"), extrapolated=("extrapolated", "mean"), mean_slope=("slope", "mean")).reset_index(); g["dataset"] = g.dataset.map(DS_LAB)
         g.columns = ["Dataset", "Scenario-traits", "Share extrapolated", "Mean ladder slope"]; _save(g.round(3), out, "tableS3_ladder_summary")
+    _compact(res, out)

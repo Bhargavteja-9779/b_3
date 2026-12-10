@@ -67,8 +67,8 @@ def fig_signed(E, out, fname="fig2_signed_error", title_note=""):
             r = sub.loc[e]; c = HILITE if e == "knndm" else GREY
             ax.plot([r.ci_lo, r.ci_hi], [i, i], color=c, lw=1.4, solid_capstyle="round"); ax.scatter([r.mean_signed_error], [i], s=22, color=c, zorder=3, edgecolor="white", lw=0.8)
         ax.axvline(0, color=INK, lw=0.7); ax.set_yticks(range(len(order))); ax.set_yticklabels([LAB[e] for e in order])
-        ax.set_title(DS_LAB[d], loc="left"); ax.set_xlabel("Estimate − realised accuracy"); ax.grid(axis="y", visible=False)
-        if sub.n.notna().any(): ax.text(0.99, 0.02, f"n = {int(sub.n.iloc[0])} cells", transform=ax.transAxes, ha="right", fontsize=6, color=MUTE)
+        nn = f" (n = {int(sub.n.iloc[0])} cells)" if sub.n.notna().any() else ""
+        ax.set_title(DS_LAB[d] + nn, loc="left"); ax.set_xlabel("Estimate − realised accuracy"); ax.grid(axis="y", visible=False)
     fig.text(0.0, -0.04, "Dots: mean signed error; bars: 95% cluster-bootstrap CI over target groups. Positive = optimistic.", fontsize=6.3, color=MUTE)
     fig.tight_layout(); _save(fig, out, fname)
 
@@ -111,14 +111,14 @@ def fig_ablation(A, out):
         for i, e in enumerate(order):
             if e in sub.index: ax.scatter(sub.loc[e, "mae"], i + (j - 1) * 0.18, s=18, color=DS_COL[d], zorder=3, edgecolor="white", lw=0.6, label=DS_LAB[d] if i == 0 else None)
     ax.set_yticks(range(len(order))); ax.set_yticklabels([LAB[e] for e in order]); ax.set_xlabel("MAE of accuracy estimate (replicate 0)"); ax.set_xlim(left=0); ax.grid(axis="y", visible=False)
-    ax.legend(frameon=False, loc="lower right"); fig.tight_layout(); _save(fig, out, "fig5_ablation")
+    fig.tight_layout(rect=(0, 0.07, 1, 1)); h, l = ax.get_legend_handles_labels(); fig.legend(h, l, frameon=False, loc="lower center", ncol=3, fontsize=6.5); _save(fig, out, "fig5_ablation")
 
 def fig_condition(C, out):
     g = C[(C.model == "gblup") & (C.dataset == "soynam")]
     if g.empty: return
     ests = ["rcv", "ccv", "gcv", "knndm"]; conds = sorted(g.condition.unique())
     fig, axs = plt.subplots(1, len(conds), figsize=(180 * MM, 55 * MM), sharey=True); axs = np.atleast_1d(axs)
-    names = {"A": "A: 12 related-by-NAM families, no target lines", "B": "B: as A + 30 target-family lines in pool", "C": "C: 4 families, no target lines"}
+    names = {"A": "A: pool of 12 other families", "B": "B: A + 30 lines of the target family", "C": "C: pool of 4 other families"}
     for ax, c in zip(axs, conds):
         gc = g[g.condition == c]
         data = [(gc[e] - gc.realized).dropna().to_numpy() for e in ests]
@@ -171,7 +171,8 @@ def fig_conformal(Ctab, out):
         axs[0, j].axvline(1 - t.alpha.iloc[0], color=INK, lw=0.7, ls="--"); axs[0, j].set_title(DS_LAB[d], loc="left"); axs[0, j].set_xlabel("Coverage of realised accuracy"); axs[1, j].set_xlabel("Mean interval width (r units)"); axs[1, j].set_xlim(left=0)
         for a in axs[:, j]: a.grid(axis="y", visible=False)
     for a in axs[:, 0]: a.set_yticks(range(len(ests))); a.set_yticklabels([LAB[e] for e in ests])
-    axs[0, 0].legend(frameon=False, loc="lower left", fontsize=5.8); fig.tight_layout(); _save(fig, out, "fig9_conformal_intervals")
+    h, l = axs[0, 0].get_legend_handles_labels(); seen = dict(zip(l, h))
+    fig.tight_layout(rect=(0, 0.05, 1, 1)); fig.legend(seen.values(), seen.keys(), frameon=False, loc="lower center", ncol=2, fontsize=6.5, bbox_to_anchor=(0.5, 0.0)); _save(fig, out, "fig9_conformal_intervals")
 
 def fig_decision(Dtab, out):
     """Fig 10: false-go rate and false-stop rate at the pre-declared thresholds."""
@@ -189,6 +190,8 @@ def fig_decision(Dtab, out):
                 ax.plot([r.fgr_lo, r.fgr_hi], [i - 0.12] * 2, color=c, lw=1.1); ax.scatter([r.fgr], [i - 0.12], s=16, color=c, marker="o", zorder=3, edgecolor="white", lw=0.5)
                 ax.plot([r.fsr_lo, r.fsr_hi], [i + 0.12] * 2, color=c, lw=1.1, alpha=0.6); ax.scatter([r.fsr], [i + 0.12], s=16, color=c, marker="s", zorder=3, edgecolor="white", lw=0.5)
             ax.set_xlim(-0.02, 1.02); ax.set_title(f"{DS_LAB[d]}, τ = {tau:g}", loc="left"); ax.grid(axis="y", visible=False)
+            if Dtab[(Dtab.dataset == d) & (Dtab.tau == tau)].empty:
+                ax.text(0.5, 0.5, "not reported: fewer than three\ncells in one truth class", transform=ax.transAxes, ha="center", va="center", fontsize=6.5, color=GREY)
             if a == len(taus) - 1: ax.set_xlabel("● false-go rate   ■ false-stop rate")
     for a in axs[:, 0]: a.set_yticks(range(len(ests))); a.set_yticklabels([LAB[e] for e in ests])
     fig.tight_layout(); _save(fig, out, "fig10_decision_errors")

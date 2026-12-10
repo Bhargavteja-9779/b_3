@@ -48,7 +48,7 @@ class Tokens:
                                   ("error_analysis_corr.csv", ("estimator", "variable"), ["spearman", "n"], "ea"),
                                   ("recalibration_table.csv", ("dataset", "estimator", "method"), ["n", "bias", "mae", "mae_lo", "mae_hi"], "recal"),
                                   ("conformal_table.csv", ("dataset", "estimator", "method", "scope"), ["coverage", "cov_lo", "cov_hi", "group_coverage", "mean_width", "n_groups", "frac_groups_ge_80pct"], "cf"),
-                                  ("decision_table.csv", ("dataset", "estimator", "tau"), ["fgr", "fgr_lo", "fgr_hi", "fsr", "fsr_lo", "fsr_hi", "bacc", "n"], "dec"),
+                                  ("decision_table.csv", ("dataset", "estimator", "tau"), ["fgr", "fgr_lo", "fgr_hi", "fsr", "fsr_lo", "fsr_hi", "bacc", "n", "n_truth_neg", "n_truth_pos"], "dec"),
                                   ("recal_paired_tests.csv", ("dataset", "proposed", "baseline"), ["mae_a", "mae_b", "wilcoxon_p_holm", "med_rel_reduction", "rel_reduction", "rank_biserial"], "rp"),
                                   ("relatedness_gap_table.csv", ("scheme", "dataset"), ["n", "spearman_W_vs_optimism"], "gap")):
             t = rd(n)
@@ -68,13 +68,60 @@ class Tokens:
                     lo, hi = ast.literal_eval(r["mae_ci"]); self.put(k + ".mae_lo", lo, n); self.put(k + ".mae_hi", hi, n)
                 if src == "pt" and isinstance(r.get("rel_reduction_ci"), str):
                     lo, hi = ast.literal_eval(r["rel_reduction_ci"]); k = f"pt.{r.dataset}.{r.baseline}"; self.put(k + ".rel_lo", lo, n); self.put(k + ".rel_hi", hi, n)
+        ce = rd("cells.csv")
+        if ce is not None:
+            cg = ce[ce.model == "gblup"]; self.put("n.cells.gblup", len(cg), "cells.csv")
+            for d, g in cg.groupby("dataset"): self.put(f"n.cells.{d}", len(g), "cells.csv"); self.put(f"n.cell_groups.{d}", g.target_group.nunique(), "cells.csv")
+            self.put("n.cells.nongblup", int((ce.model != "gblup").sum()), "cells.csv")
+        if raw is not None:
+            ex = raw[raw.status == "excluded"].drop_duplicates(["scenario", "trait"]); self.put("n.excluded", len(ex), "raw_results.csv")
+            self.put("n.excluded.rice", int(ex.scenario.str.startswith("rice").sum()), "raw_results.csv")
+        ls = rd("ladder_strata.csv")
+        if ls is not None:
+            for _, r in ls.iterrows():
+                k = f"ls.{r.dataset}.{'extrap' if r.extrapolated else 'interp'}.{r.estimator}"
+                for c in ("n", "bias", "mae"): self.put(f"{k}.{c}", r[c], "ladder_strata.csv")
+            for d, g in ls[ls.estimator == "rli_lin"].groupby("dataset"):
+                self.put(f"ls.{d}.share_extrap", g[g.extrapolated].n.sum() / g.n.sum(), "ladder_strata.csv")
+        pt_ = rd("paired_tests.csv")
+        if pt_ is not None and "family" in pt_.columns:
+            pr = pt_[pt_.family == "primary"]
+            self.put("pcount.n_tests", len(pr), "paired_tests.csv"); self.put("pcount.supported", int(pr.supported.sum()), "paired_tests.csv")
+            self.put("pcount.strict", int(pr.supported_strict.sum()), "paired_tests.csv"); self.put("pcount.group_level", int(pr.supported_group_level.sum()), "paired_tests.csv")
+            for d, g in pr.groupby("dataset"): self.put(f"pcount.supported.{d}", int(g.supported.sum()), "paired_tests.csv"); self.put(f"pcount.strict.{d}", int(g.supported_strict.sum()), "paired_tests.csv")
+            nl = pt_[(pt_.proposed == "knndm") & (pt_.baseline == "null_mean")]
+            for _, r in nl.iterrows(): self.put(f"pcount.null_worse.{r.dataset}", bool(r.med_rel_reduction < 0 and r.wilcoxon_p_holm < 0.05), "paired_tests.csv")
+        if ce is not None:
+            for (d, c), g in cg.groupby(["dataset", "condition"]):
+                for e in ("rcv", "ccv", "gcv", "knndm", "rli_lin", "cd_theory", "iwcv"):
+                    if e in g.columns and g[e].notna().any():
+                        err = (g[e] - g.realized).dropna(); self.put(f"cond.{d}.{c}.{e}.bias", err.mean(), "cells.csv"); self.put(f"cond.{d}.{c}.{e}.mae", err.abs().mean(), "cells.csv"); self.put(f"cond.{d}.{c}.n", len(g), "cells.csv")
+                self.put(f"cond.{d}.{c}.mean_realized", g.realized.mean(), "cells.csv")
+            for d, g in cg.groupby("dataset"):
+                for tau in (0.3, 0.5): self.put(f"npos.{d}.{tau}", int((g.realized >= tau).sum()), "cells.csv")
+        et = rd("estimator_error_table.csv")
+        if et is not None:
+            sec = et[(et.model != "gblup") & et.estimator.isin(["rcv", "knndm", "gcv", "null_mean"])].pivot_table(index=["dataset", "model"], columns="estimator", values=["bias", "mae"])
+            self.put("sec.n_combos", len(sec), "estimator_error_table.csv")
+            self.put("sec.knndm_smaller_abs_bias", int((sec["bias"]["knndm"].abs() < sec["bias"]["rcv"].abs()).sum()), "estimator_error_table.csv")
+            self.put("sec.max_abs_bias_knndm", float(sec["bias"]["knndm"].abs().max()), "estimator_error_table.csv")
+            self.put("sec.min_bias_rcv", float(sec["bias"]["rcv"].min()), "estimator_error_table.csv"); self.put("sec.max_bias_rcv", float(sec["bias"]["rcv"].max()), "estimator_error_table.csv")
+            self.put("sec.knndm_mae_lt_rcv", int((sec["mae"]["knndm"] < sec["mae"]["rcv"]).sum()), "estimator_error_table.csv")
+            self.put("sec.knndm_mae_lt_gcv", int((sec["mae"]["knndm"] < sec["mae"]["gcv"]).sum()), "estimator_error_table.csv")
+            self.put("sec.knndm_mae_lt_null", int((sec["mae"]["knndm"] < sec["mae"]["null_mean"]).sum()), "estimator_error_table.csv")
         ms = rd("model_selection.csv")
+        if ms is not None:
+            for (d, e), g in ms.groupby(["dataset", "estimator"]):
+                self.put(f"ms.{d}.{e}.tau", g.kendall_tau.mean(), "model_selection.csv"); self.put(f"ms.{d}.{e}.regret", g.regret.mean(), "model_selection.csv"); self.put(f"ms.{d}.{e}.n", len(g), "model_selection.csv")
         if ms is not None:
             for e, g in ms.groupby("estimator"):
                 self.put(f"ms.{e}.tau", g.kendall_tau.mean(), "model_selection.csv"); self.put(f"ms.{e}.regret", g.regret.mean(), "model_selection.csv"); self.put(f"ms.{e}.n", len(g), "model_selection.csv")
         ct = rd("cost_table.csv")
         if ct is not None:
             for _, r in ct.iterrows(): self.put(f"cost.{r.pool_size}.{re.sub('[^a-z0-9]+', '_', r.step.lower()).strip('_')}", r.seconds, "cost_table.csv")
+        import yaml
+        cfgd = yaml.safe_load((CODE / "config" / "default.yaml").read_text()); est_ = cfgd.get("estimators", {})
+        self.put("design.n_candidates", est_.get("knndm_candidates"), "config/default.yaml")
         dl = (SUB / "supplementary/experiment_design.md").read_text().split("## Deviations log")[-1]
         self.put("design.n_deviations", len(re.findall(r"^\d+\. ", dl, flags=re.M)), "supplementary/experiment_design.md")
         for extra in sorted(res.glob("tokens_*.json")):
@@ -84,6 +131,7 @@ class Tokens:
         v = self.v[key]; out = None
         if isinstance(v, str): out = v
         elif isinstance(v, (bool, np.bool_)): out = "yes" if v else "no"
+        elif spec and spec[0] == "s" and spec[1:].isdigit(): out = f"{v:+.{int(spec[1:])}f}"
         elif spec == "p": out = "< 0.001" if v < 0.001 else f"{v:.3f}"
         elif spec == "pct": out = f"{100 * v:.0f}%"
         elif spec and spec.isdigit(): out = f"{v:.{int(spec)}f}"
@@ -153,9 +201,9 @@ def build(mode, out_dir):
             blk = blk.strip()
             if not blk: continue
             if blk.startswith("::fig"):
-                p = [x.strip() for x in blk[5:].split("|")]; M.figure(fig / p[0], C.render(T.render(p[2])), int(p[1])); continue
+                p = [x.strip() for x in re.split(r"\s\|\s", blk[5:])]; M.figure(fig / p[0], C.render(T.render(p[2])), int(p[1])); continue
             if blk.startswith("::table"):
-                p = [x.strip() for x in blk[7:].split("|")]; df = pd.read_csv(tab / f"{p[0]}.csv").fillna("")
+                p = [x.strip() for x in re.split(r"\s\|\s", blk[7:])]; df = pd.read_csv(tab / f"{p[0]}.csv").fillna("")
                 for c in df.columns:
                     if df[c].dtype.kind == "f": df[c] = df[c].map(lambda x: f"{x:.3g}" if abs(x) < 0.001 and x != 0 else f"{x:.3f}".rstrip("0").rstrip("."))
                 M.table(df, C.render(T.render(p[1])), font=float(p[2]) if len(p) > 2 else 7.5); continue
