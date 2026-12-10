@@ -68,7 +68,7 @@ class Manuscript:
 
     def figure(self, path, caption, width_mm=170):
         self.fig_n += 1; p = self.doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER; p.paragraph_format.keep_with_next = True
-        p.add_run().add_picture(str(path), width=Mm(width_mm))
+        p.add_run().add_picture(str(path), width=Mm(min(width_mm, 160)))   # A4 text width with 2.5 cm margins
         c = self.doc.add_paragraph(); add_runs(c, f"**Figure {self.fig_n}.** {caption}", 9.5); c.paragraph_format.space_after = Pt(10)
         return self.fig_n
 

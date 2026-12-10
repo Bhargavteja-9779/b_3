@@ -217,7 +217,7 @@ def build(mode, out_dir):
     M = Manuscript(); src = SUB / "manuscript/src"; front = {}
     for line in (src / "00_front.md").read_text().splitlines():
         if ":" in line and not line.startswith("#"): k, v = line.split(":", 1); front[k.strip()] = v.strip()
-    M.title(front["title"]); M.para(front.get("authors", ""), 10.5, space_after=2); M.para(front.get("affiliations", ""), 9.5, space_after=2, italic=True); M.para(front.get("correspondence", ""), 9.5, space_after=8)
+    M.title(front["title"]); M.para(front.get("authors", ""), 10.5, space_after=2); M.para(front.get("affiliations", ""), 9.5, space_after=2, italic=True); M.para(front.get("correspondence", ""), 9.5, space_after=2); counts_par = M.para("", 9.5, space_after=8); wc = {"abstract": 0, "main": 0}
     in_abs = False
     for f in sorted(src.glob("[0-9][0-9]_*.md")):
         if f.name.startswith("00_"): continue
@@ -234,11 +234,14 @@ def build(mode, out_dir):
                 M.table(df, C.render(T.render(p[1])), font=float(p[2]) if len(p) > 2 else 7.5); continue
             for line in blk.split("\n"):
                 line = C.render(T.render(line))
+                if f.name.startswith("01_") and not line.startswith(("# ", "**Keywords")): wc["abstract"] += len(line.split())
+                elif f.name[:2] in ("02", "03", "04", "05") and not line.startswith("#"): wc["main"] += len(line.split())
                 if line.startswith("### "): M.h(line[4:], 3)
                 elif line.startswith("## "): M.h(line[3:], 2)
                 elif line.startswith("# "): M.h(line[2:], 1)
                 elif line.startswith("- "): M.bullet(line[2:])
                 else: M.para(line, align="justify")
+    add_runs(counts_par, f"Word counts: abstract {wc['abstract']}; main text {wc['main']:,} (Introduction to Discussion, excluding abstract, headings, captions, tables and references). {M.fig_n} figures, {M.tab_n} tables, {len(C.used)} references.", 9.5, italic=True)
     M.h("References", 1); M.references(C.reference_list())
     out_dir.mkdir(parents=True, exist_ok=True); docx = out_dir / "Final_Manuscript.docx"; M.save(docx, title=front["title"])
     led = pd.DataFrame(T.ledger); (SUB / "supplementary").mkdir(exist_ok=True); led.to_csv(SUB / "supplementary/claims_ledger.csv", index=False)

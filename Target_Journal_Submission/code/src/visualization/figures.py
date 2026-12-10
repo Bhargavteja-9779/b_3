@@ -24,8 +24,8 @@ def _font():
 
 def _style():
     import logging; logging.getLogger("matplotlib.font_manager").setLevel(logging.ERROR)
-    plt.rcParams.update({"font.family": _font(), "font.size": 7, "axes.labelsize": 7, "axes.titlesize": 7.5,
-                         "xtick.labelsize": 6.5, "ytick.labelsize": 6.5, "legend.fontsize": 6.5, "axes.linewidth": 0.6, "axes.edgecolor": MUTE,
+    plt.rcParams.update({"font.family": _font(), "font.size": 8, "axes.labelsize": 8, "axes.titlesize": 8.5,
+                         "xtick.labelsize": 8, "ytick.labelsize": 8, "legend.fontsize": 8, "axes.linewidth": 0.6, "axes.edgecolor": MUTE,
                          "xtick.color": MUTE, "ytick.color": MUTE, "axes.labelcolor": INK, "text.color": INK, "axes.spines.top": False, "axes.spines.right": False,
                          "axes.grid": True, "grid.color": "#e6e6e6", "grid.linewidth": 0.5, "axes.axisbelow": True, "pdf.fonttype": 42, "savefig.dpi": 300})
 
@@ -48,7 +48,7 @@ def fig_scatter(C, out):
             ax.scatter(gd[e], gd.realized, s=7, color=DS_COL[d], alpha=0.65, lw=0, label=DS_LAB[d], zorder=2)
         err = (g[e] - g.realized).dropna()
         ax.set_title(LAB[e], loc="left", color=HILITE if e == "knndm" else INK, fontweight="bold" if e == "knndm" else "normal")
-        ax.text(0.97, 0.04, f"MAE {err.abs().mean():.2f}\nbias {err.mean():+.2f}", transform=ax.transAxes, ha="right", va="bottom", fontsize=6.5, color=INK)
+        ax.text(0.97, 0.04, f"MAE {err.abs().mean():.2f}\nbias {err.mean():+.2f}", transform=ax.transAxes, ha="right", va="bottom", fontsize=8, color=INK, bbox=dict(fc="white", ec="none", alpha=0.75, pad=1.2))
         ax.set_xlim(lim); ax.set_ylim(lim)
     for ax in axs[1]: ax.set_xlabel("Estimated accuracy (Pearson r)")
     for ax in axs[:, 0]: ax.set_ylabel("Realised accuracy on\nheld-out deployment group")
@@ -69,7 +69,7 @@ def fig_signed(E, out, fname="fig2_signed_error", title_note=""):
         ax.axvline(0, color=INK, lw=0.7); ax.set_yticks(range(len(order))); ax.set_yticklabels([LAB[e] for e in order])
         nn = f" (n = {int(sub.n.iloc[0])} cells)" if sub.n.notna().any() else ""
         ax.set_title(DS_LAB[d] + nn, loc="left"); ax.set_xlabel("Estimate − realised accuracy"); ax.grid(axis="y", visible=False)
-    fig.text(0.0, -0.04, "Dots: mean signed error; bars: 95% cluster-bootstrap CI over target groups. Positive = optimistic.", fontsize=6.3, color=MUTE)
+    fig.text(0.0, -0.04, "Dots: mean signed error; bars: 95% cluster-bootstrap CI over target groups. Positive = optimistic.", fontsize=8, color=MUTE)
     fig.tight_layout(); _save(fig, out, fname)
 
 def fig_mae(T, out):
@@ -85,7 +85,7 @@ def fig_mae(T, out):
             c = HILITE if e == "knndm" else (INK if e == "null_mean" else GREY)
             ax.plot(ci, [i, i], color=c, lw=1.4, solid_capstyle="round"); ax.scatter([r.mae], [i], s=22, color=c, zorder=3, edgecolor="white", lw=0.8)
         ax.set_yticks(range(len(order))); ax.set_yticklabels([LAB[e] for e in order]); ax.set_title(DS_LAB[d], loc="left")
-        ax.set_xlabel("Mean absolute error of accuracy estimate"); ax.set_xlim(left=0); ax.grid(axis="y", visible=False)
+        ax.set_xlabel("MAE of accuracy estimate"); ax.set_xlim(left=0); ax.grid(axis="y", visible=False)
     fig.tight_layout(); _save(fig, out, "fig3_mae")
 
 def fig_gap(w, diag, out):
@@ -98,7 +98,7 @@ def fig_gap(w, diag, out):
         z = x.merge(y, on=["scenario", "trait"]); z["opt"] = z[s] - z.realized
         for ds_, gd in z.groupby("dataset"): ax.scatter(gd.W, gd.opt, s=4, color=DS_COL[ds_], alpha=0.45, lw=0)
         ax.axhline(0, color=INK, lw=0.6)
-        if len(z) > 8: ax.text(0.97, 0.95, f"Spearman ρ = {spearmanr(z.W, z.opt)[0]:.2f}\nn = {len(z)}", transform=ax.transAxes, ha="right", va="top", fontsize=6.3)
+        if len(z) > 8: ax.text(0.97, 0.95, f"Spearman ρ = {spearmanr(z.W, z.opt)[0]:.2f}\nn = {len(z)}", transform=ax.transAxes, ha="right", va="top", fontsize=8)
         ax.set_title(LAB[s], loc="left", color=HILITE if s == "knndm" else INK); ax.set_xlabel("W (CV vs deployment NN-distance)")
     axs[0].set_ylabel("Estimate − realised")
     fig.tight_layout(); _save(fig, out, "fig4_relatedness_gap")
@@ -111,7 +111,7 @@ def fig_ablation(A, out):
         for i, e in enumerate(order):
             if e in sub.index: ax.scatter(sub.loc[e, "mae"], i + (j - 1) * 0.18, s=18, color=DS_COL[d], zorder=3, edgecolor="white", lw=0.6, label=DS_LAB[d] if i == 0 else None)
     ax.set_yticks(range(len(order))); ax.set_yticklabels([LAB[e] for e in order]); ax.set_xlabel("MAE of accuracy estimate (replicate 0)"); ax.set_xlim(left=0); ax.grid(axis="y", visible=False)
-    fig.tight_layout(rect=(0, 0.07, 1, 1)); h, l = ax.get_legend_handles_labels(); fig.legend(h, l, frameon=False, loc="lower center", ncol=3, fontsize=6.5); _save(fig, out, "fig5_ablation")
+    fig.tight_layout(rect=(0, 0.07, 1, 1)); h, l = ax.get_legend_handles_labels(); fig.legend(h, l, frameon=False, loc="lower center", ncol=3, fontsize=8); _save(fig, out, "fig5_ablation")
 
 def fig_condition(C, out):
     g = C[(C.model == "gblup") & (C.dataset == "soynam")]
@@ -124,7 +124,7 @@ def fig_condition(C, out):
         data = [(gc[e] - gc.realized).dropna().to_numpy() for e in ests]
         bp = ax.boxplot(data, vert=True, widths=0.55, patch_artist=True, showfliers=False, medianprops=dict(color=INK, lw=0.9), boxprops=dict(lw=0.6), whiskerprops=dict(lw=0.6), capprops=dict(lw=0.6))
         for p, e in zip(bp["boxes"], ests): p.set_facecolor(HILITE if e == "knndm" else "#d9dce1"); p.set_alpha(0.9)
-        ax.axhline(0, color=INK, lw=0.6); ax.set_xticks(range(1, len(ests) + 1)); ax.set_xticklabels(["Random", "Cluster", "Group", "kNNDM"]); ax.set_title(names.get(c, c), loc="left", fontsize=6.3); ax.grid(axis="x", visible=False)
+        ax.axhline(0, color=INK, lw=0.6); ax.set_xticks(range(1, len(ests) + 1)); ax.set_xticklabels(["Random", "Cluster", "Group", "kNNDM"]); ax.set_title(names.get(c, c), loc="left", fontsize=8); ax.grid(axis="x", visible=False)
     axs[0].set_ylabel("Estimate − realised (SoyNAM, GBLUP)"); fig.tight_layout(); _save(fig, out, "fig6_soynam_conditions")
 
 def fig_models(M, out):
@@ -146,11 +146,12 @@ def fig_ladder(w, ladder_raw, out):
     for ax, d in zip(axs, ds):
         gd = g[g.dataset == d].sort_values(["scenario", "trait"]).iloc[0]; L = ladder_raw[(ladder_raw.scenario == gd.scenario) & (ladder_raw.trait == gd.trait)].sort_values("u")
         ax.scatter(L.u, L.r, s=14, color=GREY, zorder=2); 
-        for _, r in L.iterrows(): ax.annotate(r.design, (r.u, r.r), textcoords="offset points", xytext=(3, 3), fontsize=5.5, color=MUTE)
+        for _, r in L.iterrows():
+            if r.design in ("rand", "group"): ax.annotate(r.design, (r.u, r.r), textcoords="offset points", xytext=(3, 3), fontsize=8, color=MUTE)
         xs = np.linspace(min(L.u.min(), gd.u_target) * 0.95, max(L.u.max(), gd.u_target) * 1.05, 20); ax.plot(xs, gd.intercept_ + gd.slope * xs if "intercept_" in gd else np.nan, color=HILITE, lw=1)
         ax.axvline(gd.u_target, color=INK, lw=0.6, ls=":"); ax.scatter([gd.u_target], [gd.realized], marker="D", s=22, color=INK, zorder=4, label="Realised")
         ax.scatter([gd.u_target], [gd.rli_lin], s=22, color=HILITE, zorder=4, label="RLI estimate"); ax.scatter([gd.u_target], [gd.rcv], s=22, color="#f47230", zorder=4, label="Random CV")
-        ax.set_title(f"{DS_LAB[d]} (target {gd.target_group}, {gd.trait})", loc="left", fontsize=6.3); ax.set_xlabel("Mean nearest-neighbour genomic distance")
+        ax.set_title(f"{DS_LAB[d]}\ntarget {gd.target_group}, {gd.trait}", loc="left", fontsize=8); ax.set_xlabel("Mean nearest-neighbour genomic distance")
     axs[0].set_ylabel("CV accuracy (Pearson r)"); h, l = axs[0].get_legend_handles_labels(); fig.legend(h, l, loc="lower center", ncol=3, frameon=False, bbox_to_anchor=(0.5, -0.08))
     fig.tight_layout(); _save(fig, out, "fig8_ladder_examples")
 
@@ -172,7 +173,7 @@ def fig_conformal(Ctab, out):
         for a in axs[:, j]: a.grid(axis="y", visible=False)
     for a in axs[:, 0]: a.set_yticks(range(len(ests))); a.set_yticklabels([LAB[e] for e in ests])
     h, l = axs[0, 0].get_legend_handles_labels(); seen = dict(zip(l, h))
-    fig.tight_layout(rect=(0, 0.05, 1, 1)); fig.legend(seen.values(), seen.keys(), frameon=False, loc="lower center", ncol=2, fontsize=6.5, bbox_to_anchor=(0.5, 0.0)); _save(fig, out, "fig9_conformal_intervals")
+    fig.tight_layout(rect=(0, 0.05, 1, 1)); fig.legend(seen.values(), seen.keys(), frameon=False, loc="lower center", ncol=2, fontsize=8, bbox_to_anchor=(0.5, 0.0)); _save(fig, out, "fig9_conformal_intervals")
 
 def fig_decision(Dtab, out):
     """Fig 10: false-go rate and false-stop rate at the pre-declared thresholds."""
@@ -191,7 +192,7 @@ def fig_decision(Dtab, out):
                 ax.plot([r.fsr_lo, r.fsr_hi], [i + 0.12] * 2, color=c, lw=1.1, alpha=0.6); ax.scatter([r.fsr], [i + 0.12], s=16, color=c, marker="s", zorder=3, edgecolor="white", lw=0.5)
             ax.set_xlim(-0.02, 1.02); ax.set_title(f"{DS_LAB[d]}, τ = {tau:g}", loc="left"); ax.grid(axis="y", visible=False)
             if Dtab[(Dtab.dataset == d) & (Dtab.tau == tau)].empty:
-                ax.text(0.5, 0.5, "not reported: fewer than three\ncells in one truth class", transform=ax.transAxes, ha="center", va="center", fontsize=6.5, color=GREY)
+                ax.text(0.5, 0.5, "not reported: fewer than three\ncells in one truth class", transform=ax.transAxes, ha="center", va="center", fontsize=8, color=GREY)
             if a == len(taus) - 1: ax.set_xlabel("● false-go rate   ■ false-stop rate")
     for a in axs[:, 0]: a.set_yticks(range(len(ests))); a.set_yticklabels([LAB[e] for e in ests])
     fig.tight_layout(); _save(fig, out, "fig10_decision_errors")
