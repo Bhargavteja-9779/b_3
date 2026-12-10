@@ -102,6 +102,25 @@ def make_all_tables(cfg):
     cp = res / "cost_table.csv"
     if cp.exists():
         c = pd.read_csv(cp); pv = c.pivot(index="step", columns="pool_size", values="seconds").reset_index(); pv.columns = ["Step"] + [f"Pool n = {x} (s)" for x in pv.columns[1:]]; _save(pv.round(3), out, "table8_cost")
+    sp_ = res / "scaling_table.csv"
+    if sp_.exists():
+        c = pd.read_csv(sp_); pv = c.pivot(index="step", columns="pool_size", values="seconds").reset_index(); pv.columns = ["Step"] + [f"n = {x} (s)" for x in pv.columns[1:]]
+        mem = c.groupby("pool_size").delta_rss_mb.max(); pv.loc[len(pv)] = ["Peak memory above baseline (MB), whole pipeline"] + [mem[x] for x in sorted(c.pool_size.unique())]
+        _save_raw(pv.round(3), out, "tableS18_scaling")
+    ip_ = res / "baseline_sensitivity_table.csv"
+    if ip_.exists():
+        I = pd.read_csv(ip_); I["dataset"] = I.dataset.map(DS_LAB)
+        lab = {"rcv": "Random CV", "knndm": "kNNDM-CV (proposed)", "iw_main": "IW-CV, main study (8 bins, clip 10)", "iw_b4": "IW-CV, 4 bins", "iw_b16": "IW-CV, 16 bins", "iw_clip3": "IW-CV, clip 3",
+               "iw_noclip": "IW-CV, no clip", "iw_clf_pc": "IW-CV, classifier on 10 PCs", "cd_reml": "CD/PEV, REML heritability (main study)", "cd_he": "CD/PEV, Haseman-Elston heritability (matches the evaluated model)",
+               "rcv_reml": "Random CV (REML-penalised GBLUP)", "knndm_reml": "kNNDM-CV (REML-penalised GBLUP)", "cd_reml_vs_reml": "CD/PEV, REML heritability"}
+        I["estimator"] = I.estimator.map(lab); I["truth"] = I.truth.map({"realized": "HE-penalised GBLUP (main study)", "realized_reml": "REML-penalised GBLUP"})
+        I.columns = ["Dataset", "Estimator", "Compared with the realised accuracy of", "Pairs", "Bias", "MAE", "Share with lower error than kNNDM-CV"]; _save_raw(I.round(3), out, "tableS19_baseline_sensitivity")
+    cm_ = res / "cd_matched_tests.csv"
+    if cm_.exists():
+        Q = pd.read_csv(cm_); Q["dataset"] = Q.dataset.map(DS_LAB); Q["baseline"] = Q.baseline.map({"cd_theory": "CD/PEV, REML heritability (main study)", "cd_he": "CD/PEV, Haseman-Elston heritability (matched)"})
+        Q = Q[["dataset", "baseline", "n_units", "mae_a", "mae_b", "bias_knndm", "bias_baseline", "med_rel_reduction", "wilcoxon_p", "wilcoxon_p_holm"]]
+        Q.columns = ["Dataset", "Baseline", "Cells", "MAE kNNDM-CV", "MAE baseline", "Bias kNNDM-CV", "Bias baseline", "Median relative reduction", "Wilcoxon p", "Holm p (3 datasets)"]
+        _save(Q.round(3), out, "tableS20_cd_matched")
     gp = res / "group_sizes.csv"
     if gp.exists():
         g = pd.read_csv(gp); g["dataset"] = g.dataset.map(DS_LAB); g.columns = ["Dataset", "Group (target unit)", "Lines"]; _save(g, out, "tableS1_group_sizes")

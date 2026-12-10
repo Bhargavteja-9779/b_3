@@ -25,6 +25,8 @@ def main():
     if not a.skip_sensitivity and cfg.get("sensitivity"):
         from src.training.sensitivity import run_sensitivity, summarize_sensitivity
         run_sensitivity(cfg); summarize_sensitivity(res)
+        from src.training.baseline_sensitivity import run_baseline_sensitivity, summarize_baseline_sensitivity
+        run_baseline_sensitivity(cfg); summarize_baseline_sensitivity(res)
     from src.evaluation.dataset_summary import write_dataset_summary
     write_dataset_summary(cfg)
     from src.evaluation.cluster_check import write_cluster_check
@@ -35,6 +37,7 @@ def main():
     write_trait_breakdown(cfg)
     if a.cost:
         import subprocess; subprocess.run([sys.executable, str(ROOT / "experiments" / "exp_cost.py")], check=True)
+        subprocess.run([sys.executable, str(ROOT / "experiments" / "exp_scaling.py")], check=True)
     try:
         from src.visualization.figures import make_all_figures
         from src.evaluation.tables import make_all_tables

@@ -1,0 +1,25 @@
+check,dataset,item,mae_knndm,mae_other,p_holm,result
+scoreboard,rice,rcv,0.227,0.311,2.766699250891888e-10,kNNDM better
+scoreboard,rice,ccv,0.227,0.251,0.26079797244593717,undecided
+scoreboard,rice,gcv,0.227,0.248,0.16455743892478575,undecided
+scoreboard,rice,iwcv,0.227,0.272,2.077338966504301e-05,kNNDM better
+scoreboard,rice,cd_theory,0.227,0.198,0.013177697405691866,kNNDM worse
+scoreboard,rice,null_mean,0.227,0.226,0.9997522177136106,undecided
+scoreboard,soynam,rcv,0.163,0.274,1.4920003700777592e-65,kNNDM better
+scoreboard,soynam,ccv,0.163,0.118,9.519389080486189e-11,kNNDM worse
+scoreboard,soynam,gcv,0.163,0.099,7.038785130198827e-19,kNNDM worse
+scoreboard,soynam,iwcv,0.163,0.256,1.422994535655486e-56,kNNDM better
+scoreboard,soynam,cd_theory,0.163,0.367,3.254125003550248e-90,kNNDM better
+scoreboard,soynam,null_mean,0.163,0.095,3.5530287517125544e-28,kNNDM worse
+scoreboard,wheat,rcv,0.173,0.201,0.10294657048507361,undecided
+scoreboard,wheat,ccv,0.173,0.159,0.9591629442273348,undecided
+scoreboard,wheat,gcv,0.173,0.161,0.9591629442273348,undecided
+scoreboard,wheat,iwcv,0.173,0.186,0.8477523365545494,undecided
+scoreboard,wheat,cd_theory,0.173,0.234,0.013177697405691866,kNNDM better
+scoreboard,wheat,null_mean,0.173,0.124,0.029355285591009306,kNNDM worse
+share_of_gain_without_matching,soynam,(MAE_rcv - MAE_knndm_rand)/(MAE_rcv - MAE_knndm),0.179,0.225,,0.52
+share_of_gain_without_matching,rice,(MAE_rcv - MAE_knndm_rand)/(MAE_rcv - MAE_knndm),0.236,0.269,,0.57
+share_of_gain_without_matching,wheat,(MAE_rcv - MAE_knndm_rand)/(MAE_rcv - MAE_knndm),0.186,0.154,,2.02
+raw_knndm_vs_recalibrated_rcv,soynam,offset-recalibrated random CV,0.163,0.15,,recalibrated rcv lower
+raw_knndm_vs_recalibrated_rcv,rice,offset-recalibrated random CV,0.227,0.223,,recalibrated rcv lower
+raw_knndm_vs_recalibrated_rcv,wheat,offset-recalibrated random CV,0.173,0.122,,recalibrated rcv lower

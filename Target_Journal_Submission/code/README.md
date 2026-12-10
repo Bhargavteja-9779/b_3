@@ -29,6 +29,9 @@ Measured wall-clock times on that machine (4 cores, one BLAS thread per worker, 
 | `--mode full`, main study (278 scenarios, 26,437 result rows) | about 76 min (`results/experiment_logs/study.log`) |
 | `--mode full`, post-run (ladder, sensitivity, cluster/lambda checks, figures, tables) | about 19 min (`post_stdout.log`: 1,120 s) |
 | Timing benchmark `--cost` (kNNDM fold search at a pool of 1,000 lines / random 5-fold CV / CD-PEV) | 0.30 s / 0.11 s / 0.31 s |
+| Scaling benchmark `--cost` (`exp_scaling.py`, pools of 500 to 4,000 simulated lines, fresh process per size) | about 1 min 45 s |
+| Baseline sensitivity (`baseline_sensitivity.py`, 67 scenario–trait pairs) | about 2 min |
+| Model-matched CD/PEV (`cd_matched.py`, all scenario–trait pairs of the main study) | about 10 min (see `results/experiment_logs/cd_matched.log`) |
 
 ## Reproducibility statement (checked, see `REVIEW/review_05.md`)
 * Two independent clean-clone runs of `python run_all.py --mode quick` produced bit-identical `raw_results.csv` (676 rows, maximum absolute difference 0).
@@ -52,7 +55,8 @@ Seeds are derived from one master seed (`seed.master` in the config; declared be
 | `src/validation/ladder.py`, `src/training/ladder_run.py` | relatedness-ladder interpolation (RLI) estimators |
 | `src/evaluation`, `src/statistics` | metrics, paired tests (Wilcoxon, Holm, cluster bootstrap), recalibration, group-conformal intervals, decision metrics, tables, dataset descriptors; `cluster_check.py` (group-level re-test, design effect) and `lambda_check.py` (ridge-penalty sensitivity) were added after review rounds 1 and 2 |
 | `src/visualization` | figures (300 dpi PNG + vector PDF, 85/180 mm widths) |
-| `experiments/exp_cost.py` | timing benchmark (Experiment 8) |
+| `experiments/exp_cost.py`, `experiments/exp_scaling.py` | timing benchmark (Experiment 8) and scaling benchmark on simulated genotypes with per-size peak memory and learner fit times (Experiment 9, post hoc) |
+| `src/training/baseline_sensitivity.py`, `src/training/cd_matched.py` | post-hoc sensitivity of two baselines to implementation choices: importance-weighted CV variants and CD/PEV theory with the heritability of the evaluated model (Experiments 10 and 11; deviations 19 and 20) |
 | `tests/` | unit tests: kernel identity, variance-component recovery, CD theory vs. simulation, fold properties, **no-leakage invariance**, statistics |
 | `scripts/` | reference verification (`build_refs.py`), manuscript builder and audits (`build_manuscript.py`, `audit_manuscript.py`) |
 | `results/` | `raw_results.csv`, `diagnostics.csv`, `metrics.json`, `statistics.json`, analysis CSVs, logs |

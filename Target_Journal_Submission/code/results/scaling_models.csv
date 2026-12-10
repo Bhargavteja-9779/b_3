@@ -1,0 +1,5 @@
+model,pool_size,n_markers,seconds
+"GBLUP (kernel ridge, HE h2)",1000,4287,0.029
+RKHS (Gaussian kernel ridge),1000,4287,0.03
+LightGBM (150 trees),1000,4287,5.548
+"MLP (64 hidden, early stopping)",1000,4287,3.061

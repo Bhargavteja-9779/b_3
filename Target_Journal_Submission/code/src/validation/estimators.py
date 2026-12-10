@@ -38,11 +38,13 @@ def density_ratio_weights(nn_cv, nn_tgt, n_bins=8, clip=10.0):
     b = np.clip(np.digitize(nn_cv, edges) - 1, 0, len(ratio) - 1)
     return np.minimum(ratio[b], clip)
 
-def iw_cv_estimate(y, folds_list, oofs, nn_cv_list, nn_tgt, min_val=10):
-    """Importance-weighted CV (Sugiyama et al. 2007 idea) re-using the random-CV out-of-fold predictions."""
+def iw_cv_estimate(y, folds_list, oofs, nn_cv_list, nn_tgt, min_val=10, n_bins=8, clip=10.0, line_weights=None):
+    """Importance-weighted CV (Sugiyama et al. 2007 idea) re-using the random-CV out-of-fold predictions.
+    Default (main study): histogram density ratio of nearest-neighbour distance, 8 bins, clipped at 10.  `n_bins`, `clip` and `line_weights`
+    (one pre-computed weight per pool line, e.g. from a classifier on principal components) are used only by the post-hoc sensitivity analysis."""
     ests = []
     for folds, oof, nn in zip(folds_list, oofs, nn_cv_list):
-        w = density_ratio_weights(nn, nn_tgt)
+        w = density_ratio_weights(nn, nn_tgt, n_bins=n_bins, clip=clip) if line_weights is None else line_weights
         rs = []
         for f in np.unique(folds):
             va = np.where(folds == f)[0]

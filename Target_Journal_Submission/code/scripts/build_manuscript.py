@@ -43,6 +43,8 @@ class Tokens:
                                   ("signed_error_tests.csv", ("dataset", "estimator"), ["mean_signed_error", "median_signed_error", "frac_optimistic", "ci_lo", "ci_hi", "boot_p", "wilcoxon_p", "wilcoxon_p_holm_h1", "n"], "se"),
                                   ("ablation_table.csv", ("dataset", "estimator"), ["n", "mae", "bias"], "abl"),
                                   ("sensitivity_table.csv", ("dataset", "variant", "estimator"), ["n", "bias", "mae", "mean_realized"], "sens"),
+                                  ("baseline_sensitivity_table.csv", ("dataset", "estimator"), ["n", "bias", "mae", "share_lower_error_than_knndm"], "iws"),
+                                  ("cd_matched_tests.csv", ("dataset", "baseline"), ["n_units", "mae_a", "mae_b", "bias_knndm", "bias_baseline", "wilcoxon_p", "wilcoxon_p_holm", "med_rel_reduction"], "cdm"),
                                   ("noise_floor.csv", ("dataset",), ["mean_se_realized", "mae_floor", "median_n_target"], "noise"),
                                   ("win_rates.csv", ("dataset", "estimator"), ["win_rate", "n"], "win"),
                                   ("error_analysis_corr.csv", ("estimator", "variable"), ["spearman", "n"], "ea"),
@@ -110,6 +112,9 @@ class Tokens:
             self.put("pcount.n_tests", len(pr), "paired_tests.csv"); self.put("pcount.supported", int(pr.supported.sum()), "paired_tests.csv")
             self.put("pcount.strict", int(pr.supported_strict.sum()), "paired_tests.csv"); self.put("pcount.group_level", int(pr.supported_group_level.sum()), "paired_tests.csv")
             for d, g in pr.groupby("dataset"): self.put(f"pcount.supported.{d}", int(g.supported.sum()), "paired_tests.csv"); self.put(f"pcount.strict.{d}", int(g.supported_strict.sum()), "paired_tests.csv")
+            ka_ = pt_[pt_.proposed == "knndm"]; sig_ = ka_.wilcoxon_p_holm < 0.05
+            self.put("pcount.all_n", len(ka_), "paired_tests.csv"); self.put("pcount.all_better", int((sig_ & (ka_.mae_a < ka_.mae_b)).sum()), "paired_tests.csv")
+            self.put("pcount.all_worse", int((sig_ & (ka_.mae_a > ka_.mae_b)).sum()), "paired_tests.csv"); self.put("pcount.all_undecided", int((~sig_).sum()), "paired_tests.csv")
             nl = pt_[(pt_.proposed == "knndm") & (pt_.baseline == "null_mean")]
             for _, r in nl.iterrows(): self.put(f"pcount.null_worse.{r.dataset}", bool(r.med_rel_reduction < 0 and r.wilcoxon_p_holm < 0.05), "paired_tests.csv")
         if ce is not None:
@@ -144,6 +149,30 @@ class Tokens:
         ct = rd("cost_table.csv")
         if ct is not None:
             for _, r in ct.iterrows(): self.put(f"cost.{r.pool_size}.{re.sub('[^a-z0-9]+', '_', r.step.lower()).strip('_')}", r.seconds, "cost_table.csv")
+        iw_ = rd("baseline_sensitivity_table.csv")
+        if iw_ is not None:
+            iv_ = iw_[iw_.estimator.str.startswith("iw_")]
+            for d_, g_ in iv_.groupby("dataset"):
+                self.put(f"iws.{d_}.iw_min_mae", g_.mae.min(), "baseline_sensitivity_table.csv"); self.put(f"iws.{d_}.iw_max_mae", g_.mae.max(), "baseline_sensitivity_table.csv")
+                self.put(f"iws.{d_}.iw_min_bias", g_.bias.min(), "baseline_sensitivity_table.csv"); self.put(f"iws.{d_}.iw_max_bias", g_.bias.max(), "baseline_sensitivity_table.csv")
+            self.put("iws.n_variants", iv_.estimator.nunique() - 1, "baseline_sensitivity_table.csv")
+        sc_ = rd("scaling_table.csv")
+        if sc_ is not None:
+            slug = lambda x: re.sub("[^a-z0-9]+", "_", x.lower()).strip("_")
+            for _, r in sc_.iterrows():
+                self.put(f"scal.{int(r.pool_size)}.{slug(r.step)}", r.seconds, "scaling_table.csv")
+            for n_, g in sc_.groupby("pool_size"): self.put(f"scal.{int(n_)}.mem_mb", g.delta_rss_mb.max(), "scaling_table.csv")
+            for n_, g in sc_.groupby("pool_size"):
+                t_ = {slug(r.step): r.seconds for _, r in g.iterrows()}
+                self.put(f"scal.{int(n_)}.knndm_specific", t_["ward_linkage"] + t_["knndm_fold_search"], "scaling_table.csv")
+                self.put(f"scal.{int(n_)}.knndm_total", t_["kernel_distance_matrix"] + t_["ward_linkage"] + t_["knndm_fold_search"] + t_["knndm_cv_given_folds"], "scaling_table.csv")
+                self.put(f"scal.{int(n_)}.rcv_total", t_["kernel_distance_matrix"] + t_["random_5_fold_cv_1_repeat"], "scaling_table.csv")
+            m4_ = float(sc_[sc_.pool_size == sc_.pool_size.max()].delta_rss_mb.max()); ram_ = json.loads((res / "scaling_summary.json").read_text())["hardware"]["ram_gb"]
+            self.put("scal.extrap_n_ram", int(round(sc_.pool_size.max() * (ram_ * 1024 / m4_) ** 0.5, -2)), "scaling_table.csv + scaling_summary.json (quadratic extrapolation of memory, not measured)")
+            sj_ = json.loads((res / "scaling_summary.json").read_text())
+            for k_, v_ in sj_["exponent"].items(): self.put(f"scal.exp.{slug(k_)}", v_, "scaling_summary.json")
+            sm_ = rd("scaling_models.csv")
+            for _, r in sm_.iterrows(): self.put(f"scal.model.{slug(r.model.split('(')[0])}", r.seconds, "scaling_models.csv")
         import yaml
         cfgd = yaml.safe_load((CODE / "config" / "default.yaml").read_text()); est_ = cfgd.get("estimators", {})
         self.put("design.n_candidates", est_.get("knndm_candidates"), "config/default.yaml")

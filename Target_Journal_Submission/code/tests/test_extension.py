@@ -43,3 +43,21 @@ def test_calibration_and_conformal_never_use_own_group():
         assert np.allclose(a[ix], b[ix]), m
     qa = conformal(C, C.est, "est", 0.1).q; qb = conformal(C2, C2.est, "est", 0.1).q; ix = C.index[C.target_group == g]
     assert np.allclose(qa[ix], qb[ix])
+
+
+# ---- post-hoc IW-CV sensitivity (deviation 19) ----
+def test_iw_cv_defaults_unchanged_and_variants_accept_parameters():
+    from src.validation.estimators import iw_cv_estimate
+    rng = np.random.default_rng(0); n = 120; y = rng.normal(size=n); folds = [np.arange(n) % 5]; oof = [y + rng.normal(0, 1, n)]
+    nn = [rng.random(n)]; nn_t = rng.random(30) + 0.3
+    a = iw_cv_estimate(y, folds, oof, nn, nn_t); b = iw_cv_estimate(y, folds, oof, nn, nn_t, n_bins=8, clip=10.0)
+    assert a == b                                                         # the main-study configuration is the default
+    assert not np.isnan(iw_cv_estimate(y, folds, oof, nn, nn_t, n_bins=4, clip=3.0))
+    w = np.ones(n); assert abs(iw_cv_estimate(y, folds, oof, nn, nn_t, line_weights=w) - iw_cv_estimate(y, folds, oof, nn, nn_t, line_weights=2 * w)) < 1e-12
+
+def test_ridge_logistic_and_classifier_weights():
+    from src.training.baseline_sensitivity import ridge_logistic, classifier_weights
+    rng = np.random.default_rng(1); X = np.vstack([rng.normal(0, 1, (100, 3)), rng.normal(2, 1, (100, 3))]); t = np.r_[np.zeros(100), np.ones(100)]
+    p = ridge_logistic(X, t); assert p[t == 1].mean() > 0.7 > 0.3 > p[t == 0].mean() and np.all((p > 0) & (p < 1))
+    Z = np.vstack([rng.normal(0, 1, (80, 6)), rng.normal(1.5, 1, (20, 6))]); G = Z @ Z.T / 6
+    w = classifier_weights(G, 80); assert w.shape == (80,) and np.all(w >= 0) and np.all(w <= 10.0)

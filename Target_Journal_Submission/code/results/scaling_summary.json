@@ -1,0 +1,30 @@
+{
+ "hardware": {
+  "device": "cpu",
+  "cpu_count": 4,
+  "platform": "Linux-6.18.44-fc-v1478-x86_64-with-glibc2.39",
+  "python": "3.13.18",
+  "torch": "2.15.0+cpu",
+  "ram_gb": 15.7
+ },
+ "sizes": [
+  500,
+  1000,
+  2000,
+  3000,
+  4000
+ ],
+ "n_markers": 4287,
+ "k": 5,
+ "n_candidates": 50,
+ "qs": "5,10,20,40,80",
+ "exponent": {
+  "CD/PEV theory (REML + PEV)": 2.87,
+  "Ward linkage": 2.55,
+  "kNNDM fold search": 1.86,
+  "kNNDM-CV given folds": 2.47,
+  "kernel + distance matrix": 1.59,
+  "one GBLUP fit (n_pool)": 2.46,
+  "random 5-fold CV (1 repeat)": 2.55
+ }
+}
