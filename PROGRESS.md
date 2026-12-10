@@ -42,3 +42,9 @@ Blocked (403/418): sciencedirect, academic.oup.com, ieeexplore, scimago, doaj. J
   just re-run the same command after a restart).
 - Full-mode size: soynam 240 scenarios x 5 traits (1200 usable), rice 20 x 32 (618), wheat 18 x 4 (72); secondary models on 40/15/12 scenario-traits.
 - NEXT (while it runs): src/visualization/figures.py, src/evaluation/tables.py, README/requirements/environment.yml; then analysis re-run (`--skip-run`), manuscript, 10 review rounds.
+- [2026-12-10 ~05:50] Full run in progress (started 05:36, est. finish ~06:50-07:10; resume with `cd Target_Journal_Submission/code && python run_all.py --mode full`, cache makes it incremental).
+  Built meanwhile: statistics/tests.py (tests in tests/test_stats.py; fixed tie bug in rank_biserial), evaluation/{analyze,tables,dataset_summary}.py, visualization/figures.py (fig1-7), training/sensitivity.py (k=10, REML, SoyNAM env-effect re-estimation; smoke-tested on quick),
+  experiments/exp_cost.py (run on idle machine after full run: `python experiments/exp_cost.py`), scripts/{docx_builder,build_manuscript}.py (token-driven manuscript; sources in manuscript/src/*.md; claims ledger -> supplementary/claims_ledger.csv),
+  supplementary/reference_overrides.json (venue fields for 6 refs not machine-verified -> flagged). Deviations log now has items 1-10.
+  Manuscript sources written: 02_introduction.md, 03_methods.md. STILL TO WRITE: 00_front.md, 01_abstract.md, 04_results.md, 05_discussion.md, 06_backmatter.md (after results).
+  PIPELINE AFTER FULL RUN: (1) `python run_all.py --mode full --skip-run` (analysis+sensitivity+figs+tables) (2) `python experiments/exp_cost.py` (3) write results/discussion using tokens (4) `python scripts/build_manuscript.py --mode full --pdf` (5) audits, 10 review rounds (REVIEW/), cover letter, risk report, final decision.

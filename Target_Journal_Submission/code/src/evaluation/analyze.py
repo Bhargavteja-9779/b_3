@@ -68,15 +68,16 @@ def analyze(res_dir, cfg):
             sub = g.dropna(subset=["err_" + prim, "err_" + b])
             r = paired_abs_error_test(sub["err_" + prim], sub["err_" + b], sub.target_group, nb, seed=7)
             r.update(dataset=d, proposed=prim, baseline=b); pairs.append(r); pv.append(r["wilcoxon_p"])
-    ok = [i for i, p in enumerate(pv) if not np.isnan(p)]
-    if ok:
-        adj = holm([pv[i] for i in ok])
-        for j, i in enumerate(ok): pairs[i]["wilcoxon_p_holm"] = float(adj[j])
-        bp = [pairs[i].get("boot_p", np.nan) for i in ok]; adjb = holm(bp)
+    # Holm correction within the PRE-REGISTERED primary family (3 datasets x 5 baselines); comparisons with the null baseline are a separate exploratory family.
+    for fam, sel in (("primary", [i for i, r in enumerate(pairs) if r["baseline"] != "null_mean"]), ("null", [i for i, r in enumerate(pairs) if r["baseline"] == "null_mean"])):
+        ok = [i for i in sel if not np.isnan(pairs[i]["wilcoxon_p"])]
+        if not ok: continue
+        adj = holm([pairs[i]["wilcoxon_p"] for i in ok]); adjb = holm([pairs[i]["boot_p"] for i in ok])
         for j, i in enumerate(ok):
-            pairs[i]["boot_p_holm"] = float(adjb[j])
-            pairs[i]["supported"] = bool(pairs[i]["wilcoxon_p_holm"] < cfg["stats"]["alpha"] and pairs[i]["boot_p_holm"] < cfg["stats"]["alpha"]
-                                          and pairs[i]["rel_reduction"] >= cfg["stats"]["min_rel_reduction"])
+            r = pairs[i]; r["family"] = fam; r["wilcoxon_p_holm"] = float(adj[j]); r["boot_p_holm"] = float(adjb[j])
+            # pre-registered rule: Holm-adjusted Wilcoxon p < alpha AND >= 10 % reduction of the MEDIAN |error|; 'supported_strict' additionally needs the cluster-bootstrap test
+            r["supported"] = bool(r["wilcoxon_p_holm"] < cfg["stats"]["alpha"] and r["med_rel_reduction"] >= cfg["stats"]["min_rel_reduction"])
+            r["supported_strict"] = bool(r["supported"] and r["boot_p_holm"] < cfg["stats"]["alpha"] and r["rel_reduction"] >= cfg["stats"]["min_rel_reduction"])
     pd.DataFrame(pairs).to_csv(res / "paired_tests.csv", index=False); S["primary_paired_tests"] = pairs
     # ---- Exp 1b: H1 optimism of random CV (signed error vs 0), per dataset ----
     h1 = []
@@ -120,7 +121,7 @@ def analyze(res_dir, cfg):
             est = {m: g[g.model == m][e].iloc[0] for m in models}
             reg, tau = topk_regret(est, tru)
             ms.append(dict(dataset=d, target_group=tg, trait=tr, condition=c, replicate=rep, estimator=e, n_models=len(models), regret=reg, kendall_tau=tau))
-    MS = pd.DataFrame(ms); MS.to_csv(res / "model_selection.csv", index=False)
+    MS = pd.DataFrame(ms, columns=["dataset", "target_group", "trait", "condition", "replicate", "estimator", "n_models", "regret", "kendall_tau"]); MS.to_csv(res / "model_selection.csv", index=False)
     if len(MS): S["model_selection"] = MS.groupby("estimator")[["regret", "kendall_tau"]].mean().reset_index().to_dict("records")
     # ---- Exp 9: error analysis ----
     ea = []

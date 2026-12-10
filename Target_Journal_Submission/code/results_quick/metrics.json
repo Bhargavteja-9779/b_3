@@ -340,7 +340,7 @@
    "calib_slope": -0.10626065984038315,
    "dataset": "rice",
    "model": "gblup",
-   "estimator": "null",
+   "estimator": "null_mean",
    "mean_realized": 0.4993329012407909,
    "sd_realized": 0.129931041542455,
    "bias_ci": [
@@ -692,7 +692,7 @@
    "calib_slope": 0.8919311181798849,
    "dataset": "soynam",
    "model": "gblup",
-   "estimator": "null",
+   "estimator": "null_mean",
    "mean_realized": 0.4512194579303353,
    "sd_realized": 0.27631429553031267,
    "bias_ci": [
@@ -1044,7 +1044,7 @@
    "calib_slope": 0.13776341728847563,
    "dataset": "wheat",
    "model": "gblup",
-   "estimator": "null",
+   "estimator": "null_mean",
    "mean_realized": 0.23064530908106579,
    "sd_realized": 0.058248082562966694,
    "bias_ci": [

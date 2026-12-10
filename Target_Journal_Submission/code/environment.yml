@@ -1,0 +1,19 @@
+name: gp-deployment-validation
+channels: [conda-forge, pytorch]
+dependencies:
+  - python=3.13
+  - numpy>=2.5
+  - scipy>=1.18
+  - pandas>=3.1
+  - matplotlib>=3.11
+  - pyyaml
+  - requests
+  - threadpoolctl
+  - psutil
+  - pytest
+  - pip
+  - pip:
+      - lightgbm>=4.7
+      - torch>=2.15
+      - pyreadr>=0.5.9
+      - python-docx>=1.2

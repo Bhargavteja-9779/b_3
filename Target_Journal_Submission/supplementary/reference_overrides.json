@@ -1,0 +1,13 @@
+{
+  "_note": "Crossref/OpenAlex verified title, first author, year and (where present) DOI of every entry in references_verified.json. For the entries below the machine record lacked venue/volume/pages (or held a repository record instead of the journal), so those bibliographic fields were added by the author from knowledge of the publication and are flagged 'venue_not_machine_verified' in the citation audit. They should be checked against the publisher page before submission.",
+  "sugiyama2007": {"venue": "Journal of Machine Learning Research", "volume": "8", "pages": "985-1005", "venue_not_machine_verified": true,
+                   "authors": ["Sugiyama, Masashi", "Krauledat, Matthias", "Müller, Klaus-Robert"]},
+  "ke2017": {"venue": "Advances in Neural Information Processing Systems 30 (NIPS 2017)", "pages": "3146-3154", "venue_not_machine_verified": true,
+             "authors": ["Ke, Guolin", "Meng, Qi", "Finley, Thomas", "Wang, Taifeng", "Chen, Wei", "Ma, Weidong", "Ye, Qiwei", "Liu, Tie-Yan"]},
+  "pedregosa2011": {"venue": "Journal of Machine Learning Research", "volume": "12", "pages": "2825-2830", "venue_not_machine_verified": true,
+                    "authors": ["Pedregosa, Fabian", "Varoquaux, Gaël", "Gramfort, Alexandre", "Michel, Vincent", "Thirion, Bertrand", "Grisel, Olivier", "Blondel, Mathieu", "Prettenhofer, Peter", "Weiss, Ron", "Dubourg, Vincent", "Vanderplas, Jake", "Passos, Alexandre", "Cournapeau, David", "Brucher, Matthieu", "Perrot, Matthieu", "Duchesnay, Édouard"]},
+  "holm1979": {"venue": "Scandinavian Journal of Statistics", "volume": "6", "issue": "2", "pages": "65-70", "venue_not_machine_verified": true, "authors": ["Holm, Sture"]},
+  "garg2022": {"venue": "International Conference on Learning Representations (ICLR 2022); arXiv:2201.04234", "venue_not_machine_verified": true,
+               "authors": ["Garg, Saurabh", "Balakrishnan, Sivaraman", "Lipton, Zachary C.", "Neyshabur, Behnam", "Sedghi, Hanie"]},
+  "runcie2026": {"venue": "bioRxiv (preprint, not peer reviewed)"}
+}

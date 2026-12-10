@@ -12,10 +12,19 @@ from src.evaluation.analyze import analyze
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--mode", choices=["quick", "full"], default="quick")
     ap.add_argument("--skip-run", action="store_true", help="only re-run analysis/figures/tables from cached results")
+    ap.add_argument("--skip-sensitivity", action="store_true", help="skip the Exp-6 robustness analyses (k=10, REML, SoyNAM environment-effect re-estimation)")
+    ap.add_argument("--cost", action="store_true", help="also run the Exp-8 timing benchmark (run on an otherwise idle machine)")
     a = ap.parse_args(); cfg = load_config(a.mode); set_global_seed(cfg["seed"]["master"]); t0 = time.time()
     res = ROOT / cfg["paths"]["results"]
     if not a.skip_run: run_study(cfg)
     analyze(res, cfg)
+    if not a.skip_sensitivity and cfg.get("sensitivity"):
+        from src.training.sensitivity import run_sensitivity, summarize_sensitivity
+        run_sensitivity(cfg); summarize_sensitivity(res)
+    from src.evaluation.dataset_summary import write_dataset_summary
+    write_dataset_summary(cfg)
+    if a.cost:
+        import subprocess; subprocess.run([sys.executable, str(ROOT / "experiments" / "exp_cost.py")], check=True)
     try:
         from src.visualization.figures import make_all_figures
         from src.evaluation.tables import make_all_tables

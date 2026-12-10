@@ -64,3 +64,7 @@ stats:
   min_rel_reduction: 0.10
   primary_estimator: knndm
   primary_baselines: [rcv, ccv, gcv, iwcv, cd_theory]
+sensitivity:        # Exp 6 robustness analyses (GBLUP, replicate 0)
+  soynam: {targets: [2, 6, 11, 15, 23, 27, 31, 36, 40, 48], traits: [yield, protein], conditions: [A, C]}
+  rice:   {targets: all, traits: first3, conditions: [A]}
+  wheat:  {targets: all, traits: [GY_env1, GY_env4], conditions: [A]}

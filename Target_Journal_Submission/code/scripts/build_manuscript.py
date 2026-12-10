@@ -1,0 +1,166 @@
+#!/usr/bin/env python
+"""Build the Frontiers-style manuscript DOCX (and PDF if LibreOffice is present) from manuscript/src/*.md.
+EVERY number in the text comes from a {{token}} resolved against results/*.csv|json -> unresolved tokens abort the build.
+Writes supplementary/claims_ledger.csv (token, raw value, rendered text, source file) = machine-generated claim/evidence trail.
+Syntax in the .md sources:  # H1, ## H2, ### H3, blank-line paragraphs, '- ' bullets, **bold**, *italic*, ^sup^, ~sub~,
+  {{key}} {{key|3}} {{key|pct}} {{key|p}}     numeric tokens (default: 2 decimals; ints as is; |p = p-value format),
+  [@key1; @key2] parenthetical citation, @key narrative citation (keys in supplementary/references_verified.json),
+  ::fig <file in figures/> | <width mm> | <caption>      ::table <file in tables/ without .csv> | <caption> | <font pt>"""
+import argparse, ast, json, pathlib, re, subprocess, sys
+import numpy as np, pandas as pd
+HERE = pathlib.Path(__file__).resolve().parent; CODE = HERE.parent; SUB = CODE.parent
+sys.path.insert(0, str(HERE)); sys.path.insert(0, str(CODE))
+from docx_builder import Manuscript, add_runs
+
+class Tokens:
+    def __init__(self, res: pathlib.Path, extra_dirs=()):
+        self.v, self.src = {}, {}; self.ledger = []; self.res = res; self._load(res)
+    def put(self, k, val, src):
+        if isinstance(val, (np.floating, np.integer)): val = val.item()
+        self.v[k] = val; self.src[k] = src
+    def _load(self, res):
+        def rd(n): return pd.read_csv(res / n) if (res / n).exists() and (res / n).stat().st_size > 5 else None
+        sc, raw = rd("scenarios.csv"), rd("raw_results.csv")
+        if sc is not None:
+            self.put("n.scenarios", len(sc), "scenarios.csv")
+            for d, g in sc.groupby("dataset"): self.put(f"n.scenarios.{d}", len(g), "scenarios.csv"); self.put(f"n.groups.{d}", g.target_group.nunique(), "scenarios.csv")
+        for d in ("soynam", "rice", "wheat"):
+            f = res / f"dataset_{d}.json"
+            if f.exists():
+                for k, v in json.loads(f.read_text()).items():
+                    if isinstance(v, (int, float, str)): self.put(f"ds.{d}.{k}", v, f"dataset_{d}.json")
+        w = rd("wide_results.csv")
+        if w is not None:
+            self.put("n.cells.total", len(w[w.model == "gblup"]), "wide_results.csv")
+            g = w[w.model == "gblup"]; self.put("n.scenario_traits.gblup", len(g), "wide_results.csv"); self.put("n.scenarios.analysed", g.scenario.nunique(), "wide_results.csv")
+            for d, gd in g.groupby("dataset"):
+                self.put(f"n.scenario_traits.{d}", len(gd), "wide_results.csv"); self.put(f"n.traits.{d}", gd.trait.nunique(), "wide_results.csv")
+                self.put(f"mean_realized.{d}", gd.realized.mean(), "wide_results.csv"); self.put(f"sd_realized.{d}", gd.realized.std(), "wide_results.csv")
+                self.put(f"min_realized.{d}", gd.realized.min(), "wide_results.csv"); self.put(f"max_realized.{d}", gd.realized.max(), "wide_results.csv")
+            for m, gm in w.groupby("model"): self.put(f"n.scenario_traits.model.{m}", len(gm), "wide_results.csv"); self.put(f"mean_realized.model.{m}", gm.realized.mean(), "wide_results.csv")
+        for n, key, cols, src in (("estimator_error_table.csv", ("dataset", "model", "estimator"), ["n", "bias", "mae", "rmse", "median_error", "spearman", "calib_slope", "mean_realized", "sd_realized"], "err"),
+                                  ("paired_tests.csv", ("dataset", "baseline"), ["n_units", "n_clusters", "mae_a", "mae_b", "wilcoxon_p", "wilcoxon_p_holm", "boot_p_holm", "rank_biserial", "median_delta", "rel_reduction", "med_rel_reduction", "supported", "supported_strict", "mean_delta", "delta_ci_lo", "delta_ci_hi"], "pt"),
+                                  ("signed_error_tests.csv", ("dataset", "estimator"), ["mean_signed_error", "ci_lo", "ci_hi", "boot_p", "n"], "se"),
+                                  ("ablation_table.csv", ("dataset", "estimator"), ["n", "mae", "bias"], "abl"),
+                                  ("sensitivity_table.csv", ("dataset", "variant", "estimator"), ["n", "bias", "mae", "mean_realized"], "sens"),
+                                  ("relatedness_gap_table.csv", ("scheme", "dataset"), ["n", "spearman_W_vs_optimism"], "gap")):
+            t = rd(n)
+            if t is None: continue
+            if src == "gap": t["dataset"] = t.get("dataset", pd.Series(["all"] * len(t))).fillna("all")
+            for _, r in t.iterrows():
+                for c in cols:
+                    if c in r and not (isinstance(r[c], float) and np.isnan(r[c])):
+                        self.put(f"{src}." + ".".join(str(r[k]) for k in key) + f".{c}", r[c], n)
+                if src == "err" and isinstance(r.get("bias_ci"), str):
+                    lo, hi = ast.literal_eval(r["bias_ci"]); k = f"err.{r.dataset}.{r.model}.{r.estimator}"; self.put(k + ".bias_lo", lo, n); self.put(k + ".bias_hi", hi, n)
+                    lo, hi = ast.literal_eval(r["mae_ci"]); self.put(k + ".mae_lo", lo, n); self.put(k + ".mae_hi", hi, n)
+                if src == "pt" and isinstance(r.get("rel_reduction_ci"), str):
+                    lo, hi = ast.literal_eval(r["rel_reduction_ci"]); k = f"pt.{r.dataset}.{r.baseline}"; self.put(k + ".rel_lo", lo, n); self.put(k + ".rel_hi", hi, n)
+        ms = rd("model_selection.csv")
+        if ms is not None:
+            for e, g in ms.groupby("estimator"):
+                self.put(f"ms.{e}.tau", g.kendall_tau.mean(), "model_selection.csv"); self.put(f"ms.{e}.regret", g.regret.mean(), "model_selection.csv"); self.put(f"ms.{e}.n", len(g), "model_selection.csv")
+        ct = rd("cost_table.csv")
+        if ct is not None:
+            for _, r in ct.iterrows(): self.put(f"cost.{r.pool_size}.{re.sub('[^a-z0-9]+', '_', r.step.lower()).strip('_')}", r.seconds, "cost_table.csv")
+        dl = (SUB / "supplementary/experiment_design.md").read_text().split("## Deviations log")[-1]
+        self.put("design.n_deviations", len(re.findall(r"^\d+\. ", dl, flags=re.M)), "supplementary/experiment_design.md")
+        for extra in sorted(res.glob("tokens_*.json")):
+            for k, v in json.loads(extra.read_text()).items(): self.put(k, v, extra.name)
+    def fmt(self, key, spec):
+        if key not in self.v: raise KeyError(f"unresolved token {{{{{key}}}}} (no such result)")
+        v = self.v[key]; out = None
+        if isinstance(v, str): out = v
+        elif isinstance(v, (bool, np.bool_)): out = "yes" if v else "no"
+        elif spec == "p": out = "< 0.001" if v < 0.001 else f"{v:.3f}"
+        elif spec == "pct": out = f"{100 * v:.0f}%"
+        elif spec and spec.isdigit(): out = f"{v:.{int(spec)}f}"
+        elif isinstance(v, int) or float(v).is_integer() and abs(v) >= 10: out = f"{int(v):,}"
+        else: out = f"{v:.2f}"
+        if isinstance(v, float) and v < 0: out = out.replace("-", "−")
+        self.ledger.append(dict(token=key + (f"|{spec}" if spec else ""), raw=v, rendered=out, source=self.src[key])); return out
+    def render(self, text):
+        return re.sub(r"\{\{([^}|]+)(?:\|([^}]*))?\}\}", lambda m: self.fmt(m.group(1).strip(), (m.group(2) or "").strip()), text)
+
+def parse_name(a):
+    """-> (surname, initials). Handles 'Last, First', 'First Last' and glued 'LastFirst' records."""
+    a = a.strip()
+    if "," in a: last, first = [x.strip() for x in a.split(",", 1)]
+    elif " " in a: parts = a.split(); last, first = parts[-1], " ".join(parts[:-1])
+    else:
+        m = re.match(r"^([A-ZÀ-Ý][a-zà-ÿ]+)([A-ZÀ-Ý][a-zà-ÿ].*)$", a); last, first = (m.group(1), m.group(2)) if m else (a, "")
+    ini = "".join(c + "." for c in re.findall(r"(?:^|[\s\-‐])([A-Za-zÀ-ÿ])", first)) if first else ""
+    return last, ini
+
+class Citer:
+    def __init__(self, refs): self.refs = refs; self.used = []
+    def _a(self, k):
+        r = self.refs[k]; au = [parse_name(a)[0] for a in r["authors"]]
+        s = au[0] if len(au) == 1 else (f"{au[0]} and {au[1]}" if len(au) == 2 else f"{au[0]} et al.")
+        return s, r.get("citation_year") or r["year"]
+    def cite(self, k):
+        if k not in self.refs: raise KeyError(f"citation key not in references_verified.json: {k}")
+        if k not in self.used: self.used.append(k)
+    def render(self, text):
+        def paren(m):
+            ks = [x.strip().lstrip("@") for x in m.group(1).split(";")]; out = []
+            for k in ks: self.cite(k); a, y = self._a(k); out.append(f"{a}, {y}")
+            return "(" + "; ".join(out) + ")"
+        text = re.sub(r"\[(@[^\]]+)\]", paren, text)
+        def narr(m):
+            k = m.group(1); self.cite(k); a, y = self._a(k); return f"{a} ({y})"
+        return re.sub(r"(?<![\w.])@([a-z]+\d{4}[a-z]?)", narr, text)
+    def reference_list(self):
+        out = []
+        for k in sorted(self.used, key=lambda k: (self.refs[k]["authors"][0].lower(), self.refs[k].get("citation_year") or self.refs[k]["year"])):
+            r = self.refs[k]; au = []
+            for a in r["authors"][:6]:
+                l, i = parse_name(a); au.append(f"{l}, {i}".strip().rstrip(","))
+            more = len(r["authors"]) > 6
+            auth = (", ".join(au) + ", et al.") if more else (", ".join(au[:-1]) + ", & " + au[-1] if len(au) > 1 else au[0])
+            vol = f" {r['volume']}" if r.get("volume") else ""; iss = f"({r['issue']})" if r.get("issue") else ""; pg = f", {r['pages']}" if r.get("pages") else ""
+            doi = f" https://doi.org/{r['doi']}" if r.get("doi") else ""
+            out.append(f"{auth} ({r.get('citation_year') or r['year']}). {r['title'].rstrip('.')}. *{r.get('venue') or ''}*{vol}{iss}{pg}.{doi}")
+        return out
+
+def build(mode, out_dir):
+    res = CODE / ("results" if mode == "full" else "results_quick"); fig = CODE / ("figures" if mode == "full" else "figures_quick"); tab = CODE / ("tables" if mode == "full" else "tables_quick")
+    T = Tokens(res); refs = json.loads((SUB / "supplementary/references_verified.json").read_text())
+    for k, ov in json.loads((SUB / "supplementary/reference_overrides.json").read_text()).items():
+        if k in refs: refs[k].update(ov)
+    C = Citer(refs)
+    M = Manuscript(); src = SUB / "manuscript/src"; front = {}
+    for line in (src / "00_front.md").read_text().splitlines():
+        if ":" in line and not line.startswith("#"): k, v = line.split(":", 1); front[k.strip()] = v.strip()
+    M.title(front["title"]); M.para(front.get("authors", ""), 10.5, space_after=2); M.para(front.get("affiliations", ""), 9.5, space_after=2, italic=True); M.para(front.get("correspondence", ""), 9.5, space_after=8)
+    in_abs = False
+    for f in sorted(src.glob("[0-9][0-9]_*.md")):
+        if f.name.startswith("00_"): continue
+        body = f.read_text(); paras = re.split(r"\n\s*\n", body.strip())
+        for blk in paras:
+            blk = blk.strip()
+            if not blk: continue
+            if blk.startswith("::fig"):
+                p = [x.strip() for x in blk[5:].split("|")]; M.figure(fig / p[0], C.render(T.render(p[2])), int(p[1])); continue
+            if blk.startswith("::table"):
+                p = [x.strip() for x in blk[7:].split("|")]; df = pd.read_csv(tab / f"{p[0]}.csv").fillna("")
+                for c in df.columns:
+                    if df[c].dtype.kind == "f": df[c] = df[c].map(lambda x: f"{x:.3g}" if abs(x) < 0.001 and x != 0 else f"{x:.3f}".rstrip("0").rstrip("."))
+                M.table(df, C.render(T.render(p[1])), font=float(p[2]) if len(p) > 2 else 7.5); continue
+            for line in blk.split("\n"):
+                line = C.render(T.render(line))
+                if line.startswith("### "): M.h(line[4:], 3)
+                elif line.startswith("## "): M.h(line[3:], 2)
+                elif line.startswith("# "): M.h(line[2:], 1)
+                elif line.startswith("- "): M.bullet(line[2:])
+                else: M.para(line, align="justify")
+    M.h("References", 1); M.references(C.reference_list())
+    out_dir.mkdir(parents=True, exist_ok=True); docx = out_dir / "Final_Manuscript.docx"; M.save(docx)
+    led = pd.DataFrame(T.ledger); (SUB / "supplementary").mkdir(exist_ok=True); led.to_csv(SUB / "supplementary/claims_ledger.csv", index=False)
+    print(f"saved {docx}; {len(led)} token substitutions; {len(C.used)} references cited")
+    return docx
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser(); ap.add_argument("--mode", default="full"); ap.add_argument("--pdf", action="store_true"); a = ap.parse_args()
+    d = build(a.mode, SUB / "manuscript")
+    if a.pdf: subprocess.run(["soffice", "--headless", "--convert-to", "pdf", "--outdir", str(d.parent), str(d)], check=False, capture_output=True, timeout=300)

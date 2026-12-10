@@ -9,6 +9,9 @@
    "rank_biserial": 0.3888888888888889,
    "median_delta": 0.023775557538672554,
    "rel_reduction": 0.20376956798309134,
+   "median_abs_err_a": 0.1899861325229594,
+   "median_abs_err_b": 0.2172625682074103,
+   "med_rel_reduction": 0.12554595073372868,
    "mean_delta": 0.04061067979226256,
    "delta_ci_lo": -0.01796724698414659,
    "delta_ci_hi": 0.0991886065686717,
@@ -20,9 +23,11 @@
    "dataset": "rice",
    "proposed": "knndm",
    "baseline": "rcv",
+   "family": "primary",
    "wilcoxon_p_holm": 1.0,
    "boot_p_holm": 1.0,
-   "supported": false
+   "supported": false,
+   "supported_strict": false
   },
   {
    "n_units": 8,
@@ -33,6 +38,9 @@
    "rank_biserial": 0.23809523809523808,
    "median_delta": 0.008832906510577221,
    "rel_reduction": 0.13131704083780119,
+   "median_abs_err_a": 0.1899861325229594,
+   "median_abs_err_b": 0.18838199567842917,
+   "med_rel_reduction": -0.008515340538532751,
    "mean_delta": 0.02398830115463034,
    "delta_ci_lo": 0.022774000395681462,
    "delta_ci_hi": 0.025202601913579217,
@@ -44,9 +52,11 @@
    "dataset": "rice",
    "proposed": "knndm",
    "baseline": "ccv",
+   "family": "primary",
    "wilcoxon_p_holm": 1.0,
-   "boot_p_holm": 0.036000000000000004,
-   "supported": false
+   "boot_p_holm": 0.03,
+   "supported": false,
+   "supported_strict": false
   },
   {
    "n_units": 8,
@@ -57,6 +67,9 @@
    "rank_biserial": 0.0,
    "median_delta": -0.00939188738464486,
    "rel_reduction": 0.10641014716297349,
+   "median_abs_err_a": 0.1899861325229594,
+   "median_abs_err_b": 0.16796204513153087,
+   "med_rel_reduction": -0.13112538236946025,
    "mean_delta": 0.018896637079338464,
    "delta_ci_lo": -0.005693524388138783,
    "delta_ci_hi": 0.04348679854681571,
@@ -68,9 +81,11 @@
    "dataset": "rice",
    "proposed": "knndm",
    "baseline": "gcv",
+   "family": "primary",
    "wilcoxon_p_holm": 1.0,
    "boot_p_holm": 1.0,
-   "supported": false
+   "supported": false,
+   "supported_strict": false
   },
   {
    "n_units": 8,
@@ -81,6 +96,9 @@
    "rank_biserial": 0.0,
    "median_delta": 0.019518172212815946,
    "rel_reduction": -0.010254818599213154,
+   "median_abs_err_a": 0.1899861325229594,
+   "median_abs_err_b": 0.13769218475145042,
+   "med_rel_reduction": -0.379788786603287,
    "mean_delta": -0.00161078196641019,
    "delta_ci_lo": -0.013960550158645418,
    "delta_ci_hi": 0.010738986225825038,
@@ -92,9 +110,11 @@
    "dataset": "rice",
    "proposed": "knndm",
    "baseline": "iwcv",
+   "family": "primary",
    "wilcoxon_p_holm": 1.0,
    "boot_p_holm": 1.0,
-   "supported": false
+   "supported": false,
+   "supported_strict": false
   },
   {
    "n_units": 8,
@@ -105,6 +125,9 @@
    "rank_biserial": -0.4444444444444444,
    "median_delta": -0.03781142144314745,
    "rel_reduction": -0.5803103370013046,
+   "median_abs_err_a": 0.1899861325229594,
+   "median_abs_err_b": 0.10547063827031813,
+   "med_rel_reduction": -0.8013177471822115,
    "mean_delta": -0.0582716925544409,
    "delta_ci_lo": -0.08643063505120896,
    "delta_ci_hi": -0.030112750057672846,
@@ -116,9 +139,11 @@
    "dataset": "rice",
    "proposed": "knndm",
    "baseline": "cd_theory",
+   "family": "primary",
    "wilcoxon_p_holm": 1.0,
-   "boot_p_holm": 0.036000000000000004,
-   "supported": false
+   "boot_p_holm": 0.03,
+   "supported": false,
+   "supported_strict": false
   },
   {
    "n_units": 8,
@@ -129,6 +154,9 @@
    "rank_biserial": 0.2222222222222222,
    "median_delta": -0.02296024453445447,
    "rel_reduction": 0.03587037880241896,
+   "median_abs_err_a": 0.1899861325229594,
+   "median_abs_err_b": 0.16961587106101797,
+   "med_rel_reduction": -0.12009643516563016,
    "mean_delta": 0.005903917008208165,
    "delta_ci_lo": -0.006118314780905493,
    "delta_ci_hi": 0.017926148797321823,
@@ -139,10 +167,12 @@
    ],
    "dataset": "rice",
    "proposed": "knndm",
-   "baseline": "null",
-   "wilcoxon_p_holm": 1.0,
-   "boot_p_holm": 1.0,
-   "supported": false
+   "baseline": "null_mean",
+   "family": "null",
+   "wilcoxon_p_holm": 0.640625,
+   "boot_p_holm": 0.532,
+   "supported": false,
+   "supported_strict": false
   },
   {
    "n_units": 24,
@@ -153,6 +183,9 @@
    "rank_biserial": 0.48,
    "median_delta": 0.023786274711378563,
    "rel_reduction": 0.28609422730781225,
+   "median_abs_err_a": 0.12485559090304732,
+   "median_abs_err_b": 0.1869420753939371,
+   "med_rel_reduction": 0.3321161614369419,
    "mean_delta": 0.07776245936816524,
    "delta_ci_lo": 0.04264102181037858,
    "delta_ci_hi": 0.10898229372558049,
@@ -164,9 +197,11 @@
    "dataset": "soynam",
    "proposed": "knndm",
    "baseline": "rcv",
-   "wilcoxon_p_holm": 0.6317062377929688,
-   "boot_p_holm": 0.036000000000000004,
-   "supported": false
+   "family": "primary",
+   "wilcoxon_p_holm": 0.5132613182067871,
+   "boot_p_holm": 0.03,
+   "supported": false,
+   "supported_strict": false
   },
   {
    "n_units": 24,
@@ -177,6 +212,9 @@
    "rank_biserial": -0.2761904761904762,
    "median_delta": 0.0,
    "rel_reduction": -0.25028205800756353,
+   "median_abs_err_a": 0.12485559090304732,
+   "median_abs_err_b": 0.1382642449398594,
+   "med_rel_reduction": 0.09697846354019014,
    "mean_delta": -0.038843960581446686,
    "delta_ci_lo": -0.09288951432410292,
    "delta_ci_hi": 0.004289249513951043,
@@ -188,9 +226,11 @@
    "dataset": "soynam",
    "proposed": "knndm",
    "baseline": "ccv",
+   "family": "primary",
    "wilcoxon_p_holm": 1.0,
-   "boot_p_holm": 0.784,
-   "supported": false
+   "boot_p_holm": 0.672,
+   "supported": false,
+   "supported_strict": false
   },
   {
    "n_units": 24,
@@ -201,6 +241,9 @@
    "rank_biserial": -0.25333333333333335,
    "median_delta": -0.013984582437937487,
    "rel_reduction": -0.3970325470912474,
+   "median_abs_err_a": 0.12485559090304732,
+   "median_abs_err_b": 0.15135307904119655,
+   "med_rel_reduction": 0.17507069103587194,
    "mean_delta": -0.05514693400246783,
    "delta_ci_lo": -0.11596814087166334,
    "delta_ci_hi": 0.0027148100184998017,
@@ -212,9 +255,11 @@
    "dataset": "soynam",
    "proposed": "knndm",
    "baseline": "gcv",
+   "family": "primary",
    "wilcoxon_p_holm": 1.0,
-   "boot_p_holm": 0.784,
-   "supported": false
+   "boot_p_holm": 0.672,
+   "supported": false,
+   "supported_strict": false
   },
   {
    "n_units": 24,
@@ -225,6 +270,9 @@
    "rank_biserial": 0.4533333333333333,
    "median_delta": 0.03416508353325898,
    "rel_reduction": 0.3047488232512198,
+   "median_abs_err_a": 0.12485559090304732,
+   "median_abs_err_b": 0.20646959155922312,
+   "med_rel_reduction": 0.39528339277392277,
    "mean_delta": 0.0850554391008375,
    "delta_ci_lo": 0.040562402606879745,
    "delta_ci_hi": 0.12767892235995967,
@@ -236,9 +284,11 @@
    "dataset": "soynam",
    "proposed": "knndm",
    "baseline": "iwcv",
-   "wilcoxon_p_holm": 0.7896119356155396,
-   "boot_p_holm": 0.036000000000000004,
-   "supported": false
+   "family": "primary",
+   "wilcoxon_p_holm": 0.6316895484924316,
+   "boot_p_holm": 0.03,
+   "supported": false,
+   "supported_strict": false
   },
   {
    "n_units": 24,
@@ -249,6 +299,9 @@
    "rank_biserial": 0.5266666666666666,
    "median_delta": 0.07107225241635173,
    "rel_reduction": 0.28366946582713004,
+   "median_abs_err_a": 0.12485559090304732,
+   "median_abs_err_b": 0.1929746143567665,
+   "med_rel_reduction": 0.3529947380943199,
    "mean_delta": 0.07684239872592374,
    "delta_ci_lo": 0.0178358154829291,
    "delta_ci_hi": 0.12537616235088309,
@@ -260,9 +313,11 @@
    "dataset": "soynam",
    "proposed": "knndm",
    "baseline": "cd_theory",
-   "wilcoxon_p_holm": 0.3898448944091797,
-   "boot_p_holm": 0.036000000000000004,
-   "supported": false
+   "family": "primary",
+   "wilcoxon_p_holm": 0.3210487365722656,
+   "boot_p_holm": 0.03,
+   "supported": false,
+   "supported_strict": false
   },
   {
    "n_units": 24,
@@ -273,6 +328,9 @@
    "rank_biserial": -0.44666666666666666,
    "median_delta": -0.045549101635090156,
    "rel_reduction": -0.7111724928028038,
+   "median_abs_err_a": 0.12485559090304732,
+   "median_abs_err_b": 0.05731994403986912,
+   "med_rel_reduction": -1.1782224842404505,
    "mean_delta": -0.08064602132322689,
    "delta_ci_lo": -0.13516810489153838,
    "delta_ci_hi": -0.03229949024698659,
@@ -283,10 +341,12 @@
    ],
    "dataset": "soynam",
    "proposed": "knndm",
-   "baseline": "null",
-   "wilcoxon_p_holm": 0.7899730205535889,
-   "boot_p_holm": 0.036000000000000004,
-   "supported": false
+   "baseline": "null_mean",
+   "family": "null",
+   "wilcoxon_p_holm": 0.16927993297576904,
+   "boot_p_holm": 0.006,
+   "supported": false,
+   "supported_strict": false
   },
   {
    "n_units": 8,
@@ -297,6 +357,9 @@
    "rank_biserial": 0.5555555555555556,
    "median_delta": 0.014281774408714726,
    "rel_reduction": 0.26299931216188666,
+   "median_abs_err_a": 0.11400756163262597,
+   "median_abs_err_b": 0.2224749555929515,
+   "med_rel_reduction": 0.48754878350793573,
    "mean_delta": 0.051348449182985895,
    "delta_ci_lo": 0.0017370013673170329,
    "delta_ci_hi": 0.10095989699865475,
@@ -308,9 +371,11 @@
    "dataset": "wheat",
    "proposed": "knndm",
    "baseline": "rcv",
+   "family": "primary",
    "wilcoxon_p_holm": 1.0,
-   "boot_p_holm": 0.036000000000000004,
-   "supported": false
+   "boot_p_holm": 0.03,
+   "supported": false,
+   "supported_strict": false
   },
   {
    "n_units": 8,
@@ -321,6 +386,9 @@
    "rank_biserial": -0.6111111111111112,
    "median_delta": -0.07907140638654436,
    "rel_reduction": -0.4390585732233346,
+   "median_abs_err_a": 0.11400756163262597,
+   "median_abs_err_b": 0.11144988246060122,
+   "med_rel_reduction": -0.022949141942154284,
    "mean_delta": -0.04390203006123845,
    "delta_ci_lo": -0.06781921025517736,
    "delta_ci_hi": -0.019984849867299558,
@@ -332,9 +400,11 @@
    "dataset": "wheat",
    "proposed": "knndm",
    "baseline": "ccv",
+   "family": "primary",
    "wilcoxon_p_holm": 1.0,
-   "boot_p_holm": 0.036000000000000004,
-   "supported": false
+   "boot_p_holm": 0.03,
+   "supported": false,
+   "supported_strict": false
   },
   {
    "n_units": 8,
@@ -345,6 +415,9 @@
    "rank_biserial": 0.3333333333333333,
    "median_delta": 0.03208220011037951,
    "rel_reduction": 0.13761271278244575,
+   "median_abs_err_a": 0.11400756163262597,
+   "median_abs_err_b": 0.17136334885374946,
+   "med_rel_reduction": 0.33470276815186395,
    "mean_delta": 0.022961318492313774,
    "delta_ci_lo": 0.02153467674013559,
    "delta_ci_hi": 0.02438796024449196,
@@ -356,9 +429,11 @@
    "dataset": "wheat",
    "proposed": "knndm",
    "baseline": "gcv",
+   "family": "primary",
    "wilcoxon_p_holm": 1.0,
-   "boot_p_holm": 0.036000000000000004,
-   "supported": false
+   "boot_p_holm": 0.03,
+   "supported": false,
+   "supported_strict": false
   },
   {
    "n_units": 8,
@@ -369,6 +444,9 @@
    "rank_biserial": -0.1111111111111111,
    "median_delta": -0.007172657957120382,
    "rel_reduction": 0.12691992511271485,
+   "median_abs_err_a": 0.11400756163262597,
+   "median_abs_err_b": 0.18879206909759108,
+   "med_rel_reduction": 0.39612102257487963,
    "mean_delta": 0.020917816185325757,
    "delta_ci_lo": -0.017191682160336084,
    "delta_ci_hi": 0.0590273145309876,
@@ -380,9 +458,11 @@
    "dataset": "wheat",
    "proposed": "knndm",
    "baseline": "iwcv",
+   "family": "primary",
    "wilcoxon_p_holm": 1.0,
    "boot_p_holm": 1.0,
-   "supported": false
+   "supported": false,
+   "supported_strict": false
   },
   {
    "n_units": 8,
@@ -393,6 +473,9 @@
    "rank_biserial": 1.0,
    "median_delta": 0.08522931444293276,
    "rel_reduction": 0.3991985285643309,
+   "median_abs_err_a": 0.11400756163262597,
+   "median_abs_err_b": 0.2525005908318743,
+   "med_rel_reduction": 0.5484859609356831,
    "mean_delta": 0.09560895168646019,
    "delta_ci_lo": 0.06130867038243128,
    "delta_ci_hi": 0.12990923299048912,
@@ -404,9 +487,11 @@
    "dataset": "wheat",
    "proposed": "knndm",
    "baseline": "cd_theory",
-   "wilcoxon_p_holm": 0.140625,
-   "boot_p_holm": 0.036000000000000004,
-   "supported": false
+   "family": "primary",
+   "wilcoxon_p_holm": 0.1171875,
+   "boot_p_holm": 0.03,
+   "supported": false,
+   "supported_strict": false
   },
   {
    "n_units": 8,
@@ -417,6 +502,9 @@
    "rank_biserial": -0.6666666666666666,
    "median_delta": -0.048336841133739095,
    "rel_reduction": -1.2650183022718122,
+   "median_abs_err_a": 0.11400756163262597,
+   "median_abs_err_b": 0.07028532616772831,
+   "med_rel_reduction": -0.6220677607806683,
    "mean_delta": -0.08036476987863654,
    "delta_ci_lo": -0.09735482831252176,
    "delta_ci_hi": -0.06337471144475132,
@@ -427,10 +515,12 @@
    ],
    "dataset": "wheat",
    "proposed": "knndm",
-   "baseline": "null",
-   "wilcoxon_p_holm": 1.0,
-   "boot_p_holm": 0.036000000000000004,
-   "supported": false
+   "baseline": "null_mean",
+   "family": "null",
+   "wilcoxon_p_holm": 0.21875,
+   "boot_p_holm": 0.006,
+   "supported": false,
+   "supported_strict": false
   }
  ],
  "signed_error_vs_zero": [

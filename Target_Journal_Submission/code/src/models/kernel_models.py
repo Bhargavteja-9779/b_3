@@ -14,9 +14,9 @@ def he_heritability(K, y, lo=0.05, hi=0.95):
 class KernelRidge:
     """f(x) = mu + k(x, X) (K + lambda I)^-1 (y - mu); lambda = (1-h2)/h2 from HE (kernel normalised to mean diag 1)."""
     name = "kernel"
-    def fit(self, K_tt, y):
+    def fit(self, K_tt, y, h2=None):
         self.mu = float(y.mean()); self.scale = float(np.mean(np.diag(K_tt)))
-        self.h2 = he_heritability(K_tt, y)
+        self.h2 = he_heritability(K_tt, y) if h2 is None else float(h2)
         self.lam = (1 - self.h2) / self.h2
         A = K_tt / self.scale + self.lam * np.eye(len(y))
         self.c = cho_factor(A, lower=True, check_finite=False)

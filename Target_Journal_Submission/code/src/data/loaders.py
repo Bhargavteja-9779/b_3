@@ -36,6 +36,13 @@ def _backfit_line_means(df, trait, line_col="strain", env_col="environ", iters=3
         l = np.bincount(li, weights=y - mu - e[ei], minlength=ln) / np.maximum(np.bincount(li, minlength=ln), 1)
     return pd.Series(mu + l, index=lu)
 
+def load_soynam_long(raw):
+    """Plot-level SoyNAM records (used only by the environment-effect sensitivity analysis)."""
+    import pyreadr
+    d = pyreadr.read_r(str(pathlib.Path(raw) / "soynam" / "SoyNAM" / "data" / "soynam.RData"))["data.line"].copy()
+    d["strain"] = d["strain"].astype(str); d["environ"] = d["environ"].astype(str)
+    return d
+
 def load_soynam(raw):
     import pyreadr
     r = pyreadr.read_r(str(pathlib.Path(raw) / "soynam" / "SoyNAM" / "data" / "soynam.RData"))
