@@ -17,7 +17,7 @@ Manuscript prepared for **Frontiers in Plant Science** (Original Research; the s
 | `figures/`, `tables/` | the ten figures (300 dpi PNG) and the main and supplementary tables (CSV and Markdown) |
 | `supplementary/` | design document and deviation log (`experiment_design.md`), literature matrix, verified references, citation audit, claim audit, `claims_ledger.csv` (every number in the text with its source file) |
 | `REVIEW/` | the review rounds `review_01.md` … `review_10.md` (with 10a and 10b), `final_audit.md`, `rejection_risk_report.md`, `README.md` (persona map) and `checks/` |
-| `MANIFEST.json` | SHA-256 of every file in the package |
+| `MANIFEST.json` | SHA-256 of every deliverable file and of the source code (not of the downloaded data, caches or the quick-mode and duplicate output folders under `code/`) |
 
 ## Reproduce
 

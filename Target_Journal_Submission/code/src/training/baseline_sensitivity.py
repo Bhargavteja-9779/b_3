@@ -69,7 +69,7 @@ def iw_scenario(args):
 
 def run_baseline_sensitivity(cfg):
     res = ROOT / cfg["paths"]["results"]; log = get_logger("base_sens", str(ROOT / cfg["paths"]["logs"] / "baseline_sensitivity.log"))
-    cfg = copy.deepcopy(cfg); cfg["paths"]["bs_cache"] = cfg["paths"]["results"] + "/iw_sensitivity_cache"; sub = cfg["sensitivity"]; allrows = []
+    cfg = copy.deepcopy(cfg); cfg["paths"]["bs_cache"] = cfg["paths"]["results"] + "/baseline_sensitivity_cache"; sub = cfg["sensitivity"]; allrows = []
     ctx = mp.get_context("fork")
     for name in ["soynam", "rice", "wheat"]:
         s = sub.get(name)

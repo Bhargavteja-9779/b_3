@@ -25,7 +25,7 @@ Measured wall-clock times on that machine (4 cores, one BLAS thread per worker, 
 
 | Stage | Time |
 |---|---|
-| `--mode quick` (clean clone, data download excluded; two independent runs) | 433 s and 455 s |
+| `--mode quick` (clean clone, data download excluded; two independent runs) | 433 s and 455 s before the baseline-sensitivity step was added; 580 s (9 min 40 s) for commit da13114, including it |
 | `--mode full`, main study (278 scenarios, 26,437 result rows) | about 76 min (`results/experiment_logs/study.log`) |
 | `--mode full`, post-run (ladder, sensitivity, cluster/lambda checks, figures, tables) | about 19 min (`post_stdout.log`: 1,120 s) |
 | Timing benchmark `--cost` (kNNDM fold search at a pool of 1,000 lines / random 5-fold CV / CD-PEV) | 0.30 s / 0.11 s / 0.31 s |
@@ -35,6 +35,7 @@ Measured wall-clock times on that machine (4 cores, one BLAS thread per worker, 
 
 ## Reproducibility statement (checked, see `REVIEW/review_05.md`)
 * Two independent clean-clone runs of `python run_all.py --mode quick` produced bit-identical `raw_results.csv` (676 rows, maximum absolute difference 0).
+* A third clean-clone run of commit da13114 (the later changes are documentation and the name of one cache directory) (`pytest`: 22 passed; `run_all.py --mode quick`, exit 0) reproduced the committed `raw_results.csv`, `ladder_*.csv` and `diagnostics.csv` with maximum absolute difference 0 after sorting (the row order differs between runs because scenarios finish in a different order).
 * Three full-run scenarios (SoyNAM, rice, wheat; 592 stored GBLUP values) were recomputed from scratch in a fresh process with the cache disabled and matched the stored values exactly (maximum absolute difference 0).
 * The values depend on the pinned library versions (`requirements.txt`) and on one BLAS thread per worker; a different BLAS or a different number of threads can change the last digits of floating-point results, which is why the checks above are exact only on the same environment.
 * `results/experiment_logs/full_stdout.log` ends with a `KeyError` traceback: the first invocation of the full run finished all scenarios and then failed in the analysis stage; the analysis code was fixed and the analysis, ladder, sensitivity, figures and tables were re-run from the cached scenario results (`post_stdout.log`). No scenario result was recomputed (deviation 14 in `supplementary/experiment_design.md`).

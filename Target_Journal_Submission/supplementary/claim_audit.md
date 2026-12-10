@@ -118,7 +118,7 @@ Hard-coded numeric strings in prose: 213
 | 04_results.md | 30 | …n advance by the minimum-size rule (at least 30 phenotyped target lines and 150 po… |
 | 04_results.md | 150 | …ule (at least 30 phenotyped target lines and 150 pool lines, and non-zero phenotypi… |
 | 04_results.md | 1 | …in wheat from ⟦tok⟧ pedigree clusters; Table 1). The cell is the unit of all test… |
-| 04_results.md | 3.2 | …## 3.2 Random CV, importance-weighted CV … |
+| 04_results.md | 3.2 | …## 3.2 Random CV and importance-weighted … |
 | 04_results.md | 2 | …alised accuracy in all three datasets (Table 2, Figures 1 and 2). The mean signed… |
 | 04_results.md | 1 | …racy in all three datasets (Table 2, Figures 1 and 2). The mean signed error (est… |
 | 04_results.md | 2 | …n all three datasets (Table 2, Figures 1 and 2). The mean signed error (estimate … |
