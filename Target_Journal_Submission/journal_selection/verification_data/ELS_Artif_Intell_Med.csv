@@ -1,0 +1,251 @@
+pmid,received,accepted,days,title,pubtypes
+42372640,2025-08-19,2026-06-15,300,Real-time EEG-based epileptic seizure prediction using artificial intelligence: ,Systematic Review|Journal Article
+42361400,2025-05-26,2026-06-22,392,R-peak detection and ECG data compression scheme based on empirical mode decompo,Journal Article
+42361399,2025-11-30,2026-06-22,204,CastNet: A three-channel EEG-based deep learning model for cross-subject depress,Journal Article
+42361398,2025-08-06,2026-06-17,315,State-of-the-art TinyML approaches for colorectal cancer detection: Current adva,Journal Article|Review
+42349205,2026-01-18,2026-06-18,151,JRadiEvo: A Japanese radiology report generation model enhanced by evolutionary ,Journal Article
+42335637,2026-01-19,2026-06-15,147,Causally-informed deep learning towards explainable and generalizable outcome pr,Journal Article
+42330731,2025-07-24,2026-06-15,326,A self-supervised learning framework with hierarchical residual cross fusion net,Journal Article
+42330730,2025-04-09,2026-06-17,434,Artificial Intelligence and Machine Learning solutions-based oral cancer screeni,Journal Article|Scoping Review
+42330729,2025-10-10,2026-06-15,248,Mapping the landscape of AI-driven digital twins in medical diagnosis: A scoping,Scoping Review|Journal Article
+42330728,2025-08-26,2026-06-15,293,Anatomy consistent segmentation network for joint PET/CT tumor segmentation.,Journal Article
+42308864,2025-05-14,2026-06-07,389,Can one model fit all? Evaluating foundation models for time series forecasting ,Journal Article
+42263371,2025-11-14,2026-05-26,193,Self-tuned healthy homogeneous core: Addressing heterogeneities in biomedical da,Journal Article
+42250347,2025-12-22,2026-05-26,155,Deep learning for predicting cardiac procedure outcomes: A scoping review of rec,Journal Article|Scoping Review
+42247734,2026-02-21,2026-05-29,97,Contrastive adapter training and consensus knowledge distillation for multi-sour,Journal Article
+42247733,2025-12-30,2026-05-21,142,Whitening black boxes: Interpretable and explainable DL-based systems for trustw,Journal Article|Review
+42235350,2025-08-29,2026-05-23,267,Artificial intelligence based techniques for brain tumor analysis: A systematic ,Journal Article|Systematic Review
+42235349,2025-09-03,2026-05-11,250,Uncertainty quantification framework for AI-based survival models: Application t,Journal Article
+42229086,2025-05-19,2026-05-23,369,Annotator reliability and probabilistic consensus for semantic segmentation in d,Journal Article
+42224800,2026-01-26,2026-05-23,117,A critical perspective on finite sample conformal prediction theory in medical a,Journal Article
+42202565,2025-10-05,2026-05-23,230,Artificial intelligence in drug discovery for fungal diseases: a scoping review.,Journal Article|Scoping Review
+42190351,2025-07-15,2026-05-06,295,SiCLIP: An explainable multimodal framework for silicosis diagnosis.,Journal Article
+42167071,2025-01-23,2026-04-17,449,Mitigating bias in chest X-ray disease diagnosis via de-biased disentangled repr,"Journal Article|Research Support, Non-U.S. Gov't"
+42160993,2025-08-16,2026-05-15,272,Artificial intelligence in pain assessment and management for older adults: A sc,Journal Article|Scoping Review
+42155369,2025-05-23,2026-04-29,341,GHOSTS: Validated generation of synthetic hospital time series.,Journal Article
+42119431,2024-04-02,2026-04-29,757,MediCARE: Medical Collaborative Agents REasoning over Interpretable Heterogeneou,Journal Article
+42114397,2025-11-23,2026-05-04,162,Evidential reasoning-enabled deep learning for reliable treatment outcome predic,Journal Article
+42102644,2025-10-02,2026-04-18,198,EPPCMinerBen: A novel benchmark for evaluating large language models on electron,Journal Article
+42085854,2025-05-18,2026-04-22,339,DARE: A Deformable Adaptive Regularization Estimator for learning-based medical ,Journal Article
+42085853,2025-09-06,2026-04-27,233,Artificial intelligence language models for medical text analysis: A systematic ,Journal Article|Systematic Review
+42070542,2025-05-23,2026-04-27,339,Green artificial intelligence in health applications.,Journal Article|Systematic Review
+42066521,2026-01-02,2026-04-02,90,Centralized pooling and federated learning for Canadian patient-level data shari,"Journal Article|Scoping Review|Research Support, Non-U.S. Gov't"
+42066520,2025-06-06,2026-04-16,314,Patient preference analysis for online consultation based on user-generated cont,Journal Article
+42035594,2025-01-13,2026-04-22,464,Topo-UNet: A topology-aware multi-task network for pulmonary vessel segmentation,Journal Article
+42025393,2025-02-12,2026-04-16,428,Adaptive time-frequency decomposition informer for pathological rest tremor sequ,Journal Article
+42019107,2025-01-18,2026-04-08,445,Tackling small sample survival analysis via transfer learning: A study of colore,Journal Article
+41967286,2025-07-20,2026-04-08,262,Application research of dynamic chaotic sequence generation mechanism in pre-hos,Journal Article
+41967285,2025-08-01,2026-04-08,250,DMVHP-IBS: Dynamic feature-integrated multi-modal prediction of virus-host prote,Journal Article
+41966585,2024-12-31,2026-04-08,463,Multi-domain based heterogeneous network for drug-target interaction prediction.,Journal Article
+41955894,2025-12-17,2026-03-30,103,Measuring the quality of AI-generated clinical notes: A systematic review and ex,Journal Article|Systematic Review
+41932206,2025-10-31,2026-03-19,139,Reinforcement learning for real-time adaptive radiotherapy.,Journal Article
+41921464,2025-11-18,2026-02-26,100,Multimodal biomarker AI techniques for early neurocognitive disorder diagnosis: ,Journal Article|Systematic Review
+41886942,2025-05-15,2026-03-06,295,Identifying and timing patient outcomes in clinician notes using large language ,Journal Article
+41861439,2025-05-27,2026-03-13,290,Machine learning-based methods for predicting postpartum depression: A review.,Journal Article|Review
+41855728,2025-10-02,2026-03-13,162,An artificial intelligence approach to support adolescent suicide prevention ini,Journal Article
+41850098,2025-02-01,2026-02-19,383,PDAFormer 3+: A full-scale connected modified transformer with parallel dual att,Journal Article
+41844000,2025-09-12,2026-03-11,180,Systematic review of Artificial Intelligence-based methods for glycemic control ,Journal Article|Systematic Review
+41830733,2025-06-13,2026-03-02,262,PatientFlow: Learning to generate mixed-type longitudinal clinical data with flo,Journal Article
+41825437,2025-07-01,2026-03-02,244,TabulaTime: Novel multimodal deep learning for Acute Coronary Syndrome predictio,Journal Article
+41812385,2025-05-28,2026-03-02,278,Improving organizational processes in healthcare through simulation-driven resou,Journal Article
+41812384,2025-01-07,2026-03-02,419,A multi-feature alignment fusion neural network model for red blood cell aggrega,Journal Article
+41806520,2024-11-03,2026-03-02,484,Precise estimation of tissue microstructure with hybrid graph transformer.,Journal Article
+41806519,2025-06-16,2026-03-02,259,A systematic review of machine and deep learning techniques for acute lymphoblas,Journal Article|Systematic Review
+41806518,2025-06-22,2026-03-02,253,Twin cross contrastive learning with multi-modality fusion for drug-target affin,Journal Article
+41795506,2025-07-02,2026-03-02,243,Syndrome differentiation of Traditional Chinese Medicine via multiple knowledge ,Journal Article
+41785585,2025-11-30,2026-03-02,92,EvoPS: Evolutionary Patch Selection in the Training Embedding Space of Whole Sli,Journal Article
+41734640,2025-09-30,2026-02-17,140,CL-MHAD: Contrastive Learning-based Multi-Hypergraph Aggregation and Diffusion m,Journal Article
+41722536,2025-07-16,2026-02-10,209,TADynFed: Dynamic modality-adaptive federated learning with tissue-aware disenta,Journal Article
+41713110,2025-06-12,2026-02-10,243,GFASNet: Gait feature attention-driven deep sequential network for dementia-rela,Journal Article
+41713109,2025-07-23,2026-02-10,202,Size doesn't matter: Assessing the trustworthiness of large language models in m,Journal Article
+41707487,2024-11-18,2026-01-30,438,A Character-level Convolutional Recurrent Interaction Network for joint traditio,Journal Article
+41702310,2025-05-10,2026-02-03,269,Learning with less: A survey of deep learning in medical imaging under varying s,Journal Article|Systematic Review
+41671610,2025-01-20,2026-01-20,365,PreLora: A fine-tuning approach with low-rank matrix decomposition and prefix tu,Journal Article
+41655396,2025-10-03,2026-01-20,109,Calibration-informed metrics for instance-level predictive reliability in medica,Journal Article
+41655395,2025-01-23,2026-02-03,376,Towards more efficient and better multi-view and multi-modal retinopathy assiste,Journal Article
+41653675,2024-11-25,2026-01-27,428,A novel ECG QRS complex detection algorithm based on dynamic Bayesian network.,Journal Article
+41650580,2025-07-09,2026-02-02,208,Uncertainty in deep learning for EEG under dataset shifts.,Journal Article
+41633018,2025-04-09,2026-01-27,293,EEG-based epileptic seizure prediction with patient-tailored spectral-spatial-te,Journal Article
+41619515,2024-09-28,2026-01-15,474,Comprehensive review of heart disease prediction: A comparative study from 2019 ,Journal Article|Review|Comparative Study
+41619514,2024-11-23,2026-01-27,430,Double Graph Attention Network for predicting non-alcoholic fatty liver disease ,Journal Article
+41610818,2025-10-30,2026-01-24,86,From slides to AI-ready maps: Standardized multi-layer tissue maps as metadata f,Journal Article
+41604873,2025-06-03,2026-01-20,231,IKDP: Implicit Knowledge Enhanced Disease Prediction via heterogeneous admission,Journal Article
+41576486,2024-11-17,2026-01-15,424,BRLA-DDI: A novel framework for drug-drug interaction extraction.,Journal Article
+41558310,2025-03-07,2026-01-12,311,Rethinking U-Net architecture in medical imaging: Advancing the efficient and in,Journal Article
+41554188,2025-04-22,2026-01-05,258,Mitigating data center bias in cancer classification: Transfer bias unlearning a,Journal Article
+41529539,2024-12-20,2026-01-05,381,Siamese evolutionary masking: Enhancing the generalization of self-supervised me,Journal Article
+41518893,2025-01-05,2025-12-01,330,"The accuracy, validity and reliability of Theia3D markerless motion capture for ","Journal Article|Systematic Review|Research Support, Non-U.S. Gov't"
+41512598,2025-01-22,2026-01-05,348,Integrating probabilistic trees and causal networks for clinical and epidemiolog,Journal Article
+41506063,2025-06-03,2025-12-27,207,B2E-CDG: Conditional diffusion-based for label-free OCT angiography artifact rem,Journal Article
+41506062,2025-07-26,2025-12-28,155,Learning Health Systems provide a glide path to safe landing for AI in health.,Journal Article
+41506061,2025-01-05,2025-12-29,358,Smiling difficulties in Alzheimer's disease linked to reduced nucleus accumbens ,Journal Article
+41494363,2025-08-01,2025-12-29,150,Tackling data scarcity: Synthetic tumour and mask generation to improve image se,"Journal Article|Research Support, Non-U.S. Gov't"
+41478228,2024-11-15,2025-12-13,393,Seamless monitoring of stress levels leveraging a foundational model for time se,"Journal Article|Research Support, Non-U.S. Gov't"
+41478227,2025-06-16,2025-12-12,179,UniStain: A unified and organ-aware virtual H&E staining framework for label-fre,"Journal Article|Research Support, Non-U.S. Gov't"
+41475079,2025-07-05,2025-12-17,165,Multi-scale feature enhancement in multi-task learning for medical image analysi,"Journal Article|Research Support, Non-U.S. Gov't"
+41435806,2025-01-07,2025-12-13,340,Clinical decision support system for detecting right ventricular dysfunction in ,"Journal Article|Research Support, Non-U.S. Gov't"
+41421129,2024-08-17,2025-12-12,482,Intelligent sentiment analysis with Arabic patient feedback on healthcare servic,"Journal Article|Research Support, Non-U.S. Gov't"
+41385850,2025-01-12,2025-12-08,330,Regret theory-based clinical efficacy evaluation method with three-way decision.,"Journal Article|Research Support, Non-U.S. Gov't"
+41380307,2024-12-02,2025-11-29,362,TransFair: Transferring fairness from ocular disease classification to progressi,"Journal Article|Research Support, N.I.H., Extramural|Research Support, Non-U.S. Gov't"
+41352175,2024-07-16,2025-11-24,496,Leveraging artificial intelligence in advance care planning: A scoping review.,"Journal Article|Scoping Review|Research Support, Non-U.S. Gov't"
+41349237,2025-08-13,2025-11-27,106,ProtoRadNet: Prototypical patches of Convolutional Features for Radiology Image ,"Journal Article|Research Support, Non-U.S. Gov't"
+41349236,2025-01-07,2025-11-25,322,Development and validation of deep continual learning model to sequentially lear,"Journal Article|Validation Study|Research Support, Non-U.S. Gov't"
+41344072,2025-07-17,2025-11-27,133,QENNA: A quantum-enhanced neural network for early Alzheimer's detection using m,"Journal Article|Research Support, Non-U.S. Gov't"
+41338040,2025-01-18,2025-11-25,311,Artificial intelligence use and performance in detecting and predicting healthca,"Journal Article|Systematic Review|Research Support, Non-U.S. Gov't"
+41338039,2025-06-04,2025-11-25,174,Artificial intelligence in depression diagnostics: A systematic review of method,"Journal Article|Systematic Review|Research Support, Non-U.S. Gov't"
+41338038,2023-11-04,2025-11-24,751,Data Augmentation for Few-Shot Biomedical NER Using ChatGPT.,"Journal Article|Research Support, Non-U.S. Gov't"
+41330258,2025-06-23,2025-11-27,157,Geometric deep learning for local growth prediction on abdominal aortic aneurysm,"Journal Article|Research Support, Non-U.S. Gov't"
+41330257,2024-09-23,2025-11-24,427,Deep learning for autism detection using clinical notes: A comparison of transfe,"Journal Article|Comparative Study|Research Support, N.I.H., Extramural"
+41330256,2025-07-15,2025-11-13,121,SurgflowNet: Leveraging unannotated video for consistent endoscopic pituitary su,"Journal Article|Research Support, Non-U.S. Gov't"
+41319399,2025-07-08,2025-11-21,136,MedSumGraph: enhancing GraphRAG for medical QA with summarization and optimized ,"Journal Article|Research Support, Non-U.S. Gov't"
+41319398,2024-07-04,2025-11-24,508,Context-aware heterogeneous graph neural network for multi-level description and,"Journal Article|Research Support, Non-U.S. Gov't"
+41313968,2024-10-08,2025-11-24,412,Using artificial intelligence to predict patient wait times in the emergency dep,"Journal Article|Scoping Review|Research Support, Non-U.S. Gov't"
+41313967,2025-06-24,2025-11-13,142,Building trustworthy large language model-driven generative recommender system f,"Journal Article|Scoping Review|Research Support, Non-U.S. Gov't"
+41308506,2024-04-26,2025-11-21,574,Do machine learning methods make better predictions than conventional ones in ph,"Journal Article|Meta-Analysis|Network Meta-Analysis|Systematic Review|Research Support, Non-U.S. Gov't"
+41297151,2024-10-31,2025-11-24,389,A labeled ophthalmic ultrasound dataset with medical report generation based on ,"Journal Article|Research Support, Non-U.S. Gov't"
+41273806,2025-06-24,2025-11-02,131,Automated Machine Learning in medical research: A systematic literature mapping ,"Journal Article|Systematic Review|Research Support, Non-U.S. Gov't"
+41273805,2024-11-18,2025-11-13,360,Artificial intelligence in 4D flow MRI: Review of technological aspects and clin,"Journal Article|Review|Research Support, Non-U.S. Gov't"
+41265341,2024-10-14,2025-11-02,384,A deep representation learning algorithm on drug-target interaction to screen no,"Journal Article|Research Support, Non-U.S. Gov't"
+41265340,2025-06-18,2025-11-12,147,CA-OCL and CHAN: A novel diagnostic framework for rheumatoid arthritis integrati,"Journal Article|Research Support, Non-U.S. Gov't"
+41260195,2024-12-25,2025-11-12,322,Weakly-supervised ultrasound image segmentation with elliptical shape prior cons,"Journal Article|Research Support, Non-U.S. Gov't"
+41260194,2024-04-14,2025-11-02,567,Deformable phrase level attention: A flexible approach for improving AI based me,"Journal Article|Research Support, N.I.H., Extramural"
+41252887,2024-10-28,2025-11-11,379,Enhancing transformer-based architectures with geometric deep learning for colon,"Journal Article|Research Support, Non-U.S. Gov't"
+41241976,2024-11-12,2025-11-12,365,Detecting depression through speech and text from casual talks with fully automa,"Journal Article|Research Support, Non-U.S. Gov't"
+41240468,2025-05-05,2025-11-10,189,"Electrohysterography in modern obstetrics: Advances in signal processing, machin","Journal Article|Review|Research Support, Non-U.S. Gov't"
+41237464,2025-01-07,2025-10-21,287,Frequency-based boundary-guided attention network for domain generalizable polyp,"Journal Article|Research Support, Non-U.S. Gov't"
+41232152,2024-05-28,2025-11-02,523,Deep learning in acupuncture: A systematic review.,"Journal Article|Systematic Review|Research Support, Non-U.S. Gov't"
+41207085,2023-10-23,2025-11-02,741,Hierarchical classification for differential diagnosis of fever of unknown origi,"Journal Article|Research Support, Non-U.S. Gov't"
+41197439,2024-11-29,2025-10-23,328,Multi-annotation agreement and prediction consistency networks: Improving semi-s,"Journal Article|Research Support, Non-U.S. Gov't"
+41197438,2025-01-16,2025-10-31,288,LkaM-PTM: Predicting PTM sites through multimodal protein features from capturin,"Journal Article|Research Support, Non-U.S. Gov't"
+41175548,2024-09-21,2025-10-15,389,Investigation of synonym expansion and self-alignment pretraining for enhancing ,"Journal Article|Research Support, Non-U.S. Gov't"
+41172576,2024-08-18,2025-10-21,429,SpineCLUE: Automatic vertebrae identification using contrastive learning and unc,"Journal Article|Research Support, Non-U.S. Gov't"
+41166823,2025-05-28,2025-10-21,146,Multi-modal medical image synthesis via dual-branch wavelet encoding and deforma,"Journal Article|Research Support, Non-U.S. Gov't"
+41151346,2024-11-30,2025-10-21,325,An explainable three dimensional framework to uncover learning patterns: A unifi,"Journal Article|Research Support, Non-U.S. Gov't"
+41151345,2025-06-18,2025-10-16,120,Automation or augmentation? The impact of artificial intelligence's technologica,"Journal Article|Research Support, Non-U.S. Gov't"
+41125015,2025-06-22,2025-10-16,116,EEG super-resolution with Laplacian Regularized Coupled Matrix Decomposition: A ,"Journal Article|Research Support, Non-U.S. Gov't"
+41092863,2025-06-17,2025-09-11,86,Evaluating AI-driven characters in extended reality (XR) healthcare simulations:,"Journal Article|Systematic Review|Meta-Analysis|Research Support, Non-U.S. Gov't"
+41072367,2024-12-06,2025-10-05,303,Preprocessing narrative texts in electronic medical records to identify hospital,"Journal Article|Scoping Review|Research Support, Non-U.S. Gov't"
+41061579,2024-11-18,2025-09-28,314,SCLResNet and DSAF: A self-supervised contrastive learning and deep self-attenti,"Journal Article|Research Support, Non-U.S. Gov't"
+41061578,2024-09-30,2025-09-27,362,Mixture-attention Siamese transformer for video polyp segmentation.,"Journal Article|Research Support, Non-U.S. Gov't"
+41046788,2024-07-05,2025-09-28,450,TSFNet: A Temporal-Spectral Fusion Network for advanced speech emotion recogniti,"Journal Article|Research Support, Non-U.S. Gov't"
+41027107,2025-01-24,2025-09-15,234,BPINet: Synchronous blood pressure estimation and user authentication based on E,"Journal Article|Research Support, Non-U.S. Gov't"
+41005039,2024-07-01,2025-09-11,437,H-SynEx: Using synthetic images and ultra-high resolution ex vivo MRI for hypoth,"Journal Article|Research Support, N.I.H., Extramural"
+41005038,2024-06-20,2025-09-15,452,"Types, functions, and mechanisms of machine learning for personalizing smoking c","Journal Article|Scoping Review|Research Support, Non-U.S. Gov't"
+40997587,2025-01-09,2025-09-15,249,A novel memory interaction neural network for multi-label drug-drug interaction ,"Journal Article|Research Support, Non-U.S. Gov't"
+40997586,2024-09-20,2025-09-08,353,A survey for large language models in biomedicine.,"Journal Article|Review|Research Support, Non-U.S. Gov't"
+40992030,2024-09-19,2025-09-08,354,Improving prototypical parts abstraction for case-based reasoning explanations d,"Journal Article|Research Support, Non-U.S. Gov't"
+40987066,2024-02-21,2025-09-08,565,High-quality triage and diagnosis of gynecological diseases via artificial intel,"Journal Article|Research Support, Non-U.S. Gov't"
+40975956,2025-05-28,2025-09-15,110,AI-driven dynamic grouping for adaptive clinical trials: Rethinking randomizatio,"Journal Article|Research Support, Non-U.S. Gov't"
+40974874,2024-11-03,2025-09-11,312,Mining multi-electrode and multi-wave electroencephalogram based time-interval t,"Journal Article|Research Support, Non-U.S. Gov't"
+40974873,2024-11-21,2025-09-15,298,Decoding the cortical responses to mechanical wrist perturbations: A two-step sh,"Journal Article|Research Support, Non-U.S. Gov't"
+40972407,2024-08-22,2025-08-11,354,Pathway information on methylation analysis using deep neural network (PROMINENT,"Journal Article|Research Support, N.I.H., Extramural"
+40972406,2024-11-06,2025-09-15,313,The interpretable deep learning framework and validation for seizure detection i,"Journal Article|Validation Study|Research Support, Non-U.S. Gov't"
+40972405,2024-12-12,2025-09-05,267,Medical multimodal foundation models in clinical diagnosis and treatment: Applic,"Journal Article|Review|Research Support, Non-U.S. Gov't"
+40946684,2024-11-20,2025-09-03,287,An end-to-end solution for out-of-hospital emergency medical dispatch triage bas,"Journal Article|Research Support, Non-U.S. Gov't"
+40915278,2025-03-01,2025-08-21,173,MMSupcon: An image fusion-based multi-modal supervised contrastive method for br,"Journal Article|Research Support, Non-U.S. Gov't"
+40912142,2024-07-18,2025-08-29,407,LoRA-PT: Low-rank adapting UNETR for hippocampus segmentation using principal te,"Journal Article|Research Support, Non-U.S. Gov't"
+40896874,2025-04-25,2025-08-13,110,Privacy-preserving federated transfer learning for enhanced liver lesion segment,"Journal Article|Research Support, Non-U.S. Gov't"
+40886660,2025-02-21,2025-08-20,180,Physical foundations for trustworthy medical imaging: A survey for artificial in,"Journal Article|Review|Research Support, Non-U.S. Gov't"
+40886659,2024-09-29,2025-08-17,322,TIPs: Tooth instance and pulp segmentation based on hierarchical extraction and ,"Journal Article|Research Support, Non-U.S. Gov't"
+40876380,2025-04-28,2025-08-13,107,EvidenceMap: Learning evidence analysis to unleash the power of small language m,"Journal Article|Research Support, Non-U.S. Gov't"
+40858060,2025-03-28,2025-08-11,136,Multiplex aggregation combining sample reweight composite network for pathology ,"Journal Article|Research Support, Non-U.S. Gov't"
+40850235,2025-06-03,2025-08-21,79,Unprepared and overwhelmed: A case for clinician-focused AI education.,"Journal Article|Research Support, Non-U.S. Gov't"
+40845541,2025-05-03,2025-08-11,100,BIGPN: Biologically informed graph propagational network for plasma proteomic pr,"Journal Article|Research Support, Non-U.S. Gov't"
+40839960,2024-10-11,2025-08-11,304,Leveraging explainable artificial intelligence for transparent and trustworthy c,"Journal Article|Systematic Review|Research Support, Non-U.S. Gov't"
+40839959,2025-04-30,2025-08-11,103,Difficulty-aware coupled contour regression network with IoU loss for efficient ,"Journal Article|Research Support, Non-U.S. Gov't"
+40834547,2024-10-12,2025-08-11,303,Diagnostic performance of artificial intelligence in detecting and subtyping ped,"Journal Article|Systematic Review|Research Support, Non-U.S. Gov't"
+40834546,2025-03-11,2025-07-15,126,Improving wearable-based seizure prediction by feature fusion using an explainab,"Journal Article|Research Support, Non-U.S. Gov't"
+40819607,2024-07-27,2025-08-11,380,Pandemic transition: A review of social media text mining for pandemic transitio,"Journal Article|Review|Research Support, Non-U.S. Gov't"
+40819606,2024-09-27,2025-08-11,318,CCLDA: prediction of lncRNA-disease associations based on Convolutional Block At,"Journal Article|Research Support, Non-U.S. Gov't"
+40818357,2025-01-19,2025-08-11,204,Applications of artificial intelligence in liver cancer: A scoping review.,"Journal Article|Scoping Review|Research Support, Non-U.S. Gov't"
+40763409,2024-11-06,2025-07-22,258,IHE-Net:Hidden feature discrepancy fusion and triple consistency training for se,"Journal Article|Research Support, Non-U.S. Gov't"
+40753040,2025-06-11,2025-07-09,28,Reporting guideline for chatbot health advice studies: The CHART statement.,"Guideline|Journal Article|Research Support, Non-U.S. Gov't"
+40743887,2024-03-06,2025-07-19,500,The role of natural language processing in improving cancer care: A scoping revi,"Journal Article|Scoping Review|Research Support, Non-U.S. Gov't"
+40720922,2024-11-11,2025-07-14,245,KGDB-DDI:Knowledge graph-based drug background data fusion model for drug-drug i,"Journal Article|Research Support, Non-U.S. Gov't"
+40706109,2024-09-25,2025-07-09,287,AMOTS: Partially supervised framework for abdominal multi-organ and tumor segmen,"Journal Article|Research Support, Non-U.S. Gov't"
+40706108,2025-03-18,2025-07-08,112,AI-based methods for diagnosing and grading diabetic retinopathy: A comprehensiv,"Journal Article|Review|Research Support, Non-U.S. Gov't"
+40706107,2024-04-02,2025-06-29,453,LLM-based approaches for automated vocabulary mapping between SIGTAP and OMOP CD,"Journal Article|Research Support, Non-U.S. Gov't"
+40700865,2024-11-14,2025-07-15,243,Ontology-based student testing through clinical guidelines: An AI approach.,"Journal Article|Research Support, Non-U.S. Gov't"
+40700864,2025-04-10,2025-07-09,90,Identifying signatures of image phenotypes to track treatment response in liver ,"Journal Article|Research Support, Non-U.S. Gov't"
+40700863,2025-02-25,2025-07-08,133,Mapping the brain: AI-driven radiomic approaches to mental disorders.,"Journal Article|Review|Research Support, Non-U.S. Gov't"
+40700862,2024-06-03,2025-07-08,400,Medical radiology report generation: A systematic review of current deep learnin,"Journal Article|Systematic Review|Research Support, Non-U.S. Gov't"
+40690805,2024-04-02,2025-06-29,453,A generalized LLMs framework to support public health financing through probabil,"Journal Article|Research Support, Non-U.S. Gov't"
+40684613,2024-07-12,2025-07-03,356,Adapting language models for mental health analysis on social media.,"Journal Article|Research Support, Non-U.S. Gov't"
+40680485,2025-03-23,2025-07-03,102,Toward fair medical advice: Addressing and mitigating bias in large language mod,"Journal Article|Research Support, Non-U.S. Gov't"
+40674899,2024-05-08,2025-06-01,389,HMEA: A hierarchical medical knowledge graph entity alignment model fusing multi,"Journal Article|Research Support, Non-U.S. Gov't"
+40674898,2024-12-11,2025-07-07,208,AI-based mining of biomedical literature: Applications for drug repurposing for ,"Journal Article|Research Support, N.I.H., Extramural"
+40664094,2024-03-26,2025-06-01,432,"Deep learning for automatic ICD coding: Review, opportunities and challenges.","Journal Article|Systematic Review|Research Support, Non-U.S. Gov't"
+40617062,2024-02-06,2025-06-26,506,DDintensity: Addressing imbalanced drug-drug interaction risk levels using pre-t,"Journal Article|Research Support, Non-U.S. Gov't"
+40617061,2024-10-15,2025-06-03,231,Uncovering the genetic basis of glioblastoma heterogeneity through multimodal an,"Journal Article|Research Support, Non-U.S. Gov't"
+40614372,2024-09-14,2025-06-10,269,ContraDTI: Improved drug-target interaction prediction via multi-view contrastiv,"Journal Article|Research Support, Non-U.S. Gov't"
+40602231,2024-01-30,2025-05-10,466,Zero- and few-shot Named Entity Recognition and Text Expansion in medication pre,"Journal Article|Research Support, Non-U.S. Gov't"
+40602230,2024-09-16,2025-06-10,267,GraphCF: Drug-target interaction prediction via multi-feature fusion with contra,Journal Article
+40592053,2024-11-21,2025-06-12,203,Discovering multiple antibiotic resistance phenotypes using diverse top-k subgro,"Journal Article|Research Support, Non-U.S. Gov't"
+40587926,2024-06-14,2025-05-28,348,A prior knowledge-supervised fusion network predicts survival after radiotherapy,"Journal Article|Research Support, Non-U.S. Gov't"
+40582254,2024-06-16,2025-06-10,359,Online continuous learning of users suicidal risk on social media.,"Journal Article|Research Support, Non-U.S. Gov't"
+40577946,2024-10-01,2025-06-10,252,RobustEMD: Domain robust matching for cross-domain few-shot medical image segmen,"Journal Article|Research Support, Non-U.S. Gov't"
+40577945,2024-08-31,2025-06-04,277,Your turn: At home turning angle estimation for Parkinson's disease severity ass,"Journal Article|Research Support, Non-U.S. Gov't"
+40555075,2024-06-23,2025-06-01,343,An anxiety screening framework integrating multimodal data and graph node correl,Journal Article
+40554318,2023-04-27,2025-06-03,768,Toward responsible artificial intelligence in medicine: Reflections from the Aus,"Journal Article|Research Support, Non-U.S. Gov't"
+40544699,2023-11-16,2025-05-29,560,Predicting drug-drug interactions: A deep learning approach with GCN-based colla,"Journal Article|Research Support, Non-U.S. Gov't"
+40544698,2024-07-16,2025-05-26,314,Interactive prototype learning and self-learning for few-shot medical image segm,"Journal Article|Research Support, Non-U.S. Gov't"
+40540756,2024-04-12,2025-06-10,424,VAE-GANMDA: A microbe-drug association prediction model integrating variational ,Journal Article
+40513289,2024-01-09,2025-05-23,500,Probabilistic emotion and sentiment modelling of patient-reported experiences.,"Journal Article|Research Support, Non-U.S. Gov't"
+40505180,2024-04-16,2025-05-23,402,Label-independent framework for objective evaluation of cosmetic outcome in brea,"Journal Article|Research Support, Non-U.S. Gov't"
+40482437,2024-07-04,2025-06-02,333,Lesion boundary detection for skin lesion segmentation based on boundary sensing,"Journal Article|Research Support, Non-U.S. Gov't"
+40472749,2024-04-02,2025-04-24,387,"Creating, anonymizing and evaluating the first medical language model pre-traine","Journal Article|Research Support, Non-U.S. Gov't"
+40472748,2025-04-18,2025-05-29,41,Combining structural equation modeling analysis with machine learning for early ,"Journal Article|Research Support, Non-U.S. Gov't"
+40460597,2024-05-14,2025-05-08,359,ECG synthesis for cardiac arrhythmias: Integrating self-supervised learning and ,Journal Article
+40450966,2024-10-08,2025-05-21,225,Enhancing colorectal polyp segmentation with TCFMA-Net: A transformer-based cros,"Journal Article|Research Support, Non-U.S. Gov't"
+40450965,2024-07-16,2025-05-21,309,Quantitative computed tomography imaging classification of cement dust-exposed p,"Journal Article|Research Support, Non-U.S. Gov't"
+40449145,2024-04-16,2025-05-10,389,A cell-interacting and multi-correcting method for automatic circulating tumor c,"Journal Article|Research Support, Non-U.S. Gov't"
+40449144,2024-10-02,2025-05-23,233,Integrated analysis of differential intra-chromosomal community interactions: A ,"Journal Article|Research Support, N.I.H., Extramural|Research Support, Non-U.S. Gov't"
+40449143,2023-11-08,2025-05-01,540,Large scale gene set ranking for survival-related gene sets.,"Journal Article|Research Support, Non-U.S. Gov't"
+40449142,2024-06-18,2025-04-21,307,An AI system for continuous knee osteoarthritis severity grading: An anomaly det,"Journal Article|Research Support, Non-U.S. Gov't"
+40446592,2024-11-16,2025-05-22,187,From black box to clarity: Strategies for effective AI informed consent in healt,"Journal Article|Review|Research Support, Non-U.S. Gov't"
+40446591,2024-10-04,2025-05-01,209,Symbolic and hybrid AI for brain tissue segmentation using spatial model checkin,Journal Article
+40446590,2024-07-19,2025-05-22,307,Mitigating patient harm risks: A proposal of requirements for AI in healthcare.,Journal Article
+40446589,2023-11-30,2025-05-23,540,PhenoLinker: Phenotype-gene link prediction and explanation using heterogeneous ,"Journal Article|Research Support, Non-U.S. Gov't"
+40446588,2024-04-27,2025-05-08,376,ICD code mapping model based on clinical text tree structure.,"Journal Article|Research Support, Non-U.S. Gov't"
+40412270,2024-02-25,2025-05-01,431,Causal inference model for accurate medical diagnosis in Coronary Artery Bypass ,"Journal Article|Research Support, Non-U.S. Gov't"
+40381580,2024-04-01,2025-04-24,388,Speech translation for multilingual medical education leveraged by large languag,"Journal Article|Research Support, Non-U.S. Gov't"
+40349664,2024-07-27,2025-05-01,278,Surgery scheduling based on large language models.,"Journal Article|Research Support, Non-U.S. Gov't"
+40347843,2024-11-06,2025-05-01,176,Deep learning for early detection of chronic kidney disease stages in diabetes p,"Journal Article|Research Support, Non-U.S. Gov't"
+40344999,2024-02-07,2025-04-15,433,CATI: A medical context-enhanced framework for diagnosis code assignment in the ,"Journal Article|Research Support, Non-U.S. Gov't"
+40334525,2023-11-14,2025-05-01,534,Multi-modal signal integration for enhanced sleep stage classification: Leveragi,Journal Article
+40334524,2024-08-31,2025-03-26,207,Machine learning and clinical EEG data for multiple sclerosis: A systematic revi,Journal Article|Systematic Review
+40311152,2024-09-23,2025-04-21,210,An informed machine learning based environmental risk score for hypertension in ,"Journal Article|Research Support, Non-U.S. Gov't"
+40305920,2023-11-17,2025-04-06,506,Machine learning approaches for fine-grained symptom estimation in schizophrenia,"Journal Article|Review|Research Support, Non-U.S. Gov't"
+40305919,2024-10-13,2025-04-22,191,Developing novel dynamic prediction methods for survival time to analyze short-t,"Journal Article|Research Support, Non-U.S. Gov't"
+40300340,2023-11-07,2025-04-06,516,Generalized aggregation index based collaborative fusion for medical diagnosis.,"Journal Article|Research Support, Non-U.S. Gov't"
+40300339,2024-08-28,2025-04-13,228,Reconstruction-based approach for chest X-ray image segmentation and enhanced mu,Journal Article
+40300338,2023-06-13,2025-03-29,655,A comprehensive review of ICU readmission prediction models: From statistical me,"Journal Article|Review|Research Support, Non-U.S. Gov't"
+40286587,2024-06-04,2025-04-12,312,Healing with hierarchy: Hierarchical attention empowered graph neural networks f,"Journal Article|Research Support, Non-U.S. Gov't"
+40286586,2024-10-16,2025-04-21,187,Are AI-based surveillance systems for healthcare-associated infections ready for,"Journal Article|Systematic Review|Meta-Analysis|Research Support, Non-U.S. Gov't"
+40279876,2024-12-15,2025-04-10,116,Human visual perception-inspired medical image segmentation network with multi-f,"Journal Article|Research Support, Non-U.S. Gov't"
+40279875,2024-09-12,2025-04-09,209,Cascade learning in multi-task encoder-decoder networks for concurrent bone segm,"Journal Article|Research Support, Non-U.S. Gov't"
+40273827,2023-10-25,2025-04-06,529,Deep generative models for physiological signals: A systematic literature review,Journal Article|Systematic Review
+40258308,2024-09-25,2025-04-10,197,Advances in artificial intelligence for diabetes prediction: insights from a sys,"Journal Article|Systematic Review|Research Support, Non-U.S. Gov't"
+40253926,2024-04-28,2025-04-09,346,Exploring trade-offs in equitable stroke risk prediction with parity-constrained,"Journal Article|Research Support, N.I.H., Extramural|Research Support, Non-U.S. Gov't"
+40250132,2024-05-17,2025-03-29,316,Fuzzy-DDI: A robust fuzzy logic query model for complex drug-drug interaction pr,"Journal Article|Research Support, Non-U.S. Gov't"
+40174354,2024-05-21,2025-03-14,297,Advances in kidney biopsy lesion assessment through dense instance segmentation.,"Journal Article|Research Support, Non-U.S. Gov't"
+40174353,2024-07-26,2025-03-14,231,Weakly supervised nuclei segmentation based on pseudo label correction and uncer,"Journal Article|Research Support, Non-U.S. Gov't"
+40168944,2024-05-16,2025-03-14,302,Utilizing semantically enhanced self-supervised graph convolution and multi-head,"Journal Article|Research Support, Non-U.S. Gov't"
+40168943,2024-07-01,2025-03-18,260,IdenBAT: Disentangled representation learning for identity-preserved brain age t,"Journal Article|Research Support, Non-U.S. Gov't"
+40132400,2024-08-13,2025-03-10,209,Voice analysis in Parkinson's disease - a systematic literature review.,"Journal Article|Systematic Review|Research Support, Non-U.S. Gov't"
+40107120,2024-09-14,2025-03-14,181,Deep learning method for malaria parasite evaluation from microscopic blood smea,"Journal Article|Systematic Review|Research Support, Non-U.S. Gov't"
+40107119,2024-06-23,2025-03-14,264,Histopathology image classification based on semantic correlation clustering dom,"Journal Article|Research Support, Non-U.S. Gov't"
+40086407,2023-06-01,2025-03-09,647,Comparing neural language models for medical concept representation and patient ,"Journal Article|Comparative Study|Research Support, Non-U.S. Gov't"
+40073713,2024-05-22,2025-02-19,273,Deep learning based estimation of heart surface potentials.,"Journal Article|Research Support, Non-U.S. Gov't"
+40068484,2024-05-30,2025-02-23,269,Enhancing diagnosis prediction with adaptive disease representation learning.,"Journal Article|Research Support, Non-U.S. Gov't"
+40058310,2024-05-04,2025-02-19,291,Digital phenotyping for mental health based on data analytics: A systematic lite,"Journal Article|Systematic Review|Research Support, Non-U.S. Gov't"
+40056540,2024-07-14,2025-02-23,224,DRExplainer: Quantifiable interpretability in drug response prediction with dire,"Journal Article|Research Support, Non-U.S. Gov't"
+40049058,2024-05-15,2025-02-21,282,Rethinking mitosis detection: Towards diverse data and feature representation fo,"Journal Article|Research Support, Non-U.S. Gov't"
+40037056,2024-01-22,2025-02-23,398,TDMFS: Tucker decomposition multimodal fusion model for pan-cancer survival pred,"Journal Article|Research Support, Non-U.S. Gov't"
+40022810,2024-02-26,2025-02-19,359,Unsupervised learning from EEG data for epilepsy: A systematic literature review,Journal Article|Systematic Review
+40022809,2024-06-18,2025-02-23,250,Sum of similarity-regularized squared correlations for enhancing SSVEP detection,"Journal Article|Research Support, Non-U.S. Gov't"
+40015211,2023-12-06,2025-02-14,436,A multi-stage multi-modal learning algorithm with adaptive multimodal fusion for,Journal Article
+40015210,2023-10-19,2025-02-18,488,SDMentor: A virtual reality-based intelligent tutoring system for surgical decis,"Journal Article|Randomized Controlled Trial|Research Support, Non-U.S. Gov't"
+39999658,2024-05-30,2025-02-19,265,Joint segmentation of retinal layers and fluid lesions in optical coherence tomo,"Journal Article|Research Support, Non-U.S. Gov't"
+39988547,2024-09-17,2025-02-11,147,Artificial Intelligence non-invasive methods for neonatal jaundice detection: A ,"Journal Article|Review|Research Support, Non-U.S. Gov't"
+39987777,2024-07-06,2025-02-11,220,Improving unified information extraction in Chinese mental health domain with in,"Journal Article|Research Support, Non-U.S. Gov't"

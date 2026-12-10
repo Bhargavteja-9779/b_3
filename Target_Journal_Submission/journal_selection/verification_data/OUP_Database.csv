@@ -1,0 +1,163 @@
+pmid,received,accepted,days,title,pubtypes
+43127993,2026-03-08,2026-10-16,222,Achieving reliable biomedical QA through selective multi-hop reasoning and conte,Journal Article
+43096989,2026-08-28,2026-09-21,24,Brendo: an open resource for uniquely transcribed genes in brain endothelial cel,Journal Article
+43042457,2026-05-25,2026-10-08,136,RESIST: an integrative resource for systematic characterization of cancer drug r,Journal Article
+43033086,2026-04-20,2026-10-16,179,"Cardio2share: a web-based database of human, animal and cell resources to share ",Journal Article
+43033085,2026-04-15,2026-10-20,188,BactMentha: a database of annotated bacteria-host protein interactions.,Journal Article
+43007660,2025-11-23,2026-10-16,327,CAcnesDB: a database of Cutibacterium acnes with integrated functional insights ,Journal Article
+42912464,2025-08-21,2026-08-02,346,"Exploring protein glycosylation across GlyGen, UniProtKB, and related knowledgeb",Journal Article
+42912463,2026-06-22,2026-09-30,100,"MERS-CoV-3D: integrating whole-genome variation, proteome mapping, and structura",Journal Article|Dataset
+42848415,2026-03-03,2026-08-21,171,Ensemble multi-retrieval methodologies with reasoning model decision in multi-st,Journal Article
+42841320,2026-04-08,2026-09-19,164,GeneReL: a large language model-powered platform for gene regulatory relationshi,Journal Article
+42788683,2026-03-01,2026-07-21,142,I-NOWJ: adaptive context selection and knowledge-guided learning for substance u,Journal Article
+42788682,2026-03-12,2026-08-21,162,The future is FAIR: a community framework for enhanced data management and data ,Journal Article
+42788681,2026-03-05,2026-08-28,176,ARTS-DB 2.0: an expanded database for target-directed genome mining across bacte,Journal Article
+42768721,2025-04-04,2026-04-09,370,Enhancing the SIB Literature Services (SIBiLS) with annotations to support biocu,Journal Article
+42765505,2025-10-29,2026-08-28,303,U-Plant and U-Plant DISCOVER: an open-source database for botanic garden collect,Journal Article
+42742456,2026-04-30,2026-08-21,113,MedHopQA: a disease-centred multi-hop reasoning benchmark and evaluation framewo,Journal Article
+42742455,2026-06-05,2026-08-21,77,An integrated culturomic and genomic database and analysis platform for methanog,Journal Article
+42725858,2026-04-28,2026-08-02,96,Design and implementation of a web-based platform for biodiversity valorization ,Journal Article
+42704702,2026-03-24,2026-08-09,138,The INSDC specifications-foundations for a FAIR and global INSDC.,Journal Article
+42704701,2025-09-19,2026-08-09,324,IFNIKB: a type I interferon database for antitumuor immunity studies.,Journal Article
+42639803,2026-03-25,2026-08-02,130,Developing a web-based platform for Eragrostis tef resource management and analy,Journal Article
+42639802,2025-11-18,2026-07-03,227,"Improving annotation, access, and comparison of nutritional composition data for",Journal Article
+42594270,2026-02-28,2026-07-21,143,MedHopper: an agentic RAG-LLM system for multi-hop biomedical QA.,Journal Article
+42554202,2025-09-09,2026-07-22,316,scRiskDB: a single-cell epigenomic resource linking complex traits to regulatory,Journal Article
+42535890,2026-03-15,2026-07-14,121,The Asparaginase Database: a comprehensive resource and classification of l-aspa,Journal Article
+42519883,2026-01-22,2026-05-07,105,STING-ExositeDB: An AI-assisted curated database of protein exosites for drug di,Journal Article
+42519882,2026-03-03,2026-07-14,133,RUM/FILH: a standardized operational capability model for biodiversity databases,Journal Article
+42496189,2025-09-19,2026-07-03,287,OzButterflies - a high quality open database of multispectral images and spectra,Journal Article|Dataset
+42496188,2026-03-15,2026-07-09,116,TogoMCP: natural language querying of life-science knowledge graphs via schema-g,Journal Article
+42483875,2026-03-19,2026-07-03,106,Application of large language models to the annotation of cell lines and mouse s,Journal Article
+42446388,2026-01-27,2026-06-17,141,Goals and strategies for the indexing of publication types and study designs.,Journal Article
+42435333,2024-07-23,2025-03-12,232,NORG - Nitrogen ORGanizer: a novel web-based system for cryopreservation and fre,Journal Article
+42429463,2026-02-10,2026-06-15,125,IBDkb: an AI-enhanced integrative knowledge base for inflammatory bowel disease ,Journal Article
+42423370,2026-01-26,2026-06-15,140,GIDISdb: a gene expression database for exploring human immune responses in infe,Journal Article
+42371860,2026-01-24,2026-06-05,132,"Development of CypriSSR: a genome-wide, chromosome-level microsatellite database",Journal Article
+42283206,2025-10-16,2026-05-01,197,"KitBase Expanded: An Integrated Genomic and Phenotypic Resource for 3,268 Fast-N",Journal Article
+42247592,2026-02-06,2026-05-16,99,PhaLP 2.0: extending the community-oriented phage lysin database with a SUBLYME ,Journal Article
+42247591,2026-01-30,2026-05-01,91,"A similarity metric, rubric, and unified hierarchy for biomedical publication ty",Journal Article
+42233252,2025-11-25,2026-05-07,163,GUTAID: a curated database linking gut microbial antigens to autoimmune mechanis,Journal Article
+42227308,2025-04-09,2026-05-07,393,Rosetta Statements: simplifying FAIR knowledge graph construction with a user-ce,Journal Article
+42216956,2025-11-05,2026-05-16,192,Quantitative analysis of growth and diversification in venom data using database,Journal Article
+42200360,2025-06-17,2026-05-01,318,FAD: a comprehensive database merging information about food allergens.,Journal Article
+42172141,2025-10-13,2026-05-07,206,Large-scale manual curation and harmonization of metadata from metagenomic and c,Journal Article
+42153346,2025-09-08,2026-05-01,235,FuNGI: Fungal Nucleolar Genomic Inventory-a comprehensive database of fungal pro,Journal Article
+42153345,2025-04-02,2026-05-01,394,TEITbase: a database for transposable element (TE)-initiated transcripts in huma,Journal Article
+42153344,2025-09-09,2026-05-01,234,MetaCancerDB: a database of site-specific RNA-miRNA correlations in cancer metas,Journal Article
+42117294,2025-11-30,2026-04-16,137,CysDBase: a comprehensive database of cysteine post-translational modifications ,Journal Article
+42037558,2025-05-04,2026-01-05,246,MOKCa-3D database: functional and structural analysis of missense mutations in c,Journal Article
+41990227,2025-10-27,2026-03-12,136,Desert Plant Endophyte Genome Database: a curated repository of endophytic bacte,Journal Article
+41987665,2025-11-19,2026-03-29,130,TCMToxDB: a comprehensive database for the toxicological analysis of traditional,Journal Article
+41968113,2025-12-21,2026-03-12,81,Dataset of xenobiotics human renal clearance values.,Journal Article|Dataset
+41968112,2025-09-25,2026-03-12,168,VarStack2-an interactive web tool for somatic variant interpretation in cancer.,Journal Article
+41925140,2025-11-24,2026-03-12,108,BDCD: a comprehensive Brain Disease Cell-cell communication Database.,Journal Article
+41925139,2025-07-11,2026-02-21,225,MASH-GA: a manually curated cross-species transcriptomic database for metabolic-,Journal Article
+41885242,2025-12-05,2026-02-28,85,IsoProDB: an integrated map of human protein isoforms for accelerated research.,Journal Article
+41873668,2025-05-30,2026-02-28,274,PaVarDB: a database and web platform for missense variant analysis in Pseudomona,Journal Article
+41841455,2025-08-14,2026-02-21,191,The Portuguese Beacon: sharing genomic variant data safely.,Journal Article
+41755741,2025-07-30,2026-01-12,166,BEDB: a comprehensive binding energy database for molecular docking and dynamics,Journal Article
+41755740,2025-06-05,2026-01-26,235,Mapping of EFO terms from the GWAS catalog data to multiple ontologies at the Ra,Journal Article
+41719584,2025-10-23,2026-02-03,103,scDrugAtlas: an integrative single-cell drug response database for dissecting tu,Journal Article
+41719583,2025-08-10,2026-01-26,169,"huSA: a comprehensive database for multi-dimensional resolution of bulk, single ",Journal Article
+41719582,2025-09-11,2026-01-26,137,The Sickle Africa Data Coordinating Centre (SADaCC): a data science hub for inte,Journal Article
+41697974,2025-07-10,2026-01-12,186,Epilepsy disease classification: a community effort to enhance the Mondo Disease,Journal Article
+41676903,2025-08-17,2026-01-12,148,neomerDB: a comprehensive database of neomer biomarkers in cancer.,Journal Article
+41657093,2025-07-21,2026-01-12,175,ProteoformDB: an integrative database for functional roles of proteoforms.,Journal Article
+41627811,2025-05-29,2026-01-06,222,predicTox: an integrated database of clinical risk frequencies and human gene ex,Journal Article
+41574459,2025-04-26,2026-01-05,254,CysDuF database: annotation and characterization of cysteine residues in domain ,Journal Article
+41556498,2024-12-06,2025-12-15,374,A comprehensive database for biological data derived from sewage in five Europea,Journal Article
+41550075,2025-08-29,2025-12-09,102,A comprehensive morphological database of hognose Porthidium pitvipers (Viperida,Journal Article|Dataset
+41540914,2025-06-03,2025-12-18,198,Tear fluid database: a reference website for tear fluid proteomics.,Journal Article
+41540913,2025-05-08,2025-12-09,215,Panorama: a database for the oncogenic evaluation of somatic mutations in pan-ca,Journal Article|Dataset
+41537192,2025-07-11,2025-12-15,157,GdbMTB: a manually curated genomic database of magnetotactic bacteria.,Journal Article
+41537191,2025-07-11,2025-11-30,142,H-SPAR DB: human spaceflight platform for analysis and research-an integrative o,Journal Article
+41537190,2025-05-28,2025-11-30,186,ePerturbDB: enhancer's experimental perturbation database.,Journal Article
+41537189,2025-06-18,2025-12-09,174,SynVectorDB: embedding-based retrieval system for synthetic biology parts.,Journal Article
+40607815,2024-08-12,2025-06-24,316,CAS: enhancing implicit constrained data augmentation with semantic enrichment f,"Journal Article|Research Support, Non-U.S. Gov't"
+40448683,2024-09-28,2025-03-26,179,"Protein Sequence Analysis landscape: A Systematic Review of Task Types, Database",Journal Article|Systematic Review
+40402771,2024-03-08,2024-12-12,279,Enhancing biomedical relation extraction through data-centric and preprocessing-,"Journal Article|Research Support, Non-U.S. Gov't"
+40392751,2024-04-26,2025-01-27,276,An exploratory study combining Virtual Reality and Semantic Web for life science,"Journal Article|Research Support, Non-U.S. Gov't"
+40343712,2024-09-20,2025-04-09,201,GenDiS3 database: census on the prevalence of protein domain superfamilies of kn,"Journal Article|Research Support, Non-U.S. Gov't"
+40338521,2024-09-07,2025-03-31,205,CancerPPD2: an updated repository of anticancer peptides and proteins.,"Journal Article|Research Support, Non-U.S. Gov't"
+40338520,2024-10-18,2025-04-08,172,A longitudinal analysis of function annotations of the human proteome reveals co,"Journal Article|Research Support, N.I.H., Extramural"
+40315246,2024-10-16,2025-04-02,168,STCDB4ND: a signal transduction classification database for neurological disease,"Journal Article|Research Support, Non-U.S. Gov't"
+40261741,2024-10-24,2025-03-18,145,Mapping assays to the key characteristics of carcinogens to support decision-mak,"Journal Article|Research Support, N.I.H., Extramural"
+40261733,2024-10-10,2025-04-01,173,CPDMS: a database system for crop physiological disorder management.,"Journal Article|Research Support, U.S. Gov't, Non-P.H.S.|Research Support, Non-U.S. Gov't"
+40257906,2024-08-29,2025-04-01,215,"MIPD: Molecules, Imagings, and Clinical Phenotype Integrated Database.","Journal Article|Research Support, Non-U.S. Gov't"
+40257905,2024-06-27,2025-04-07,284,Localizatome: a database for stress-dependent subcellular localization changes i,"Journal Article|Research Support, Non-U.S. Gov't"
+40250417,2024-11-22,2025-03-31,129,"AFED, a comprehensive resource for Aspergillus flavus gene expression profiling.","Journal Article|Research Support, U.S. Gov't, Non-P.H.S."
+40214100,2024-10-11,2025-03-27,167,"GrameneOryza: a comprehensive resource for Oryza genomes, genetic variation, and","Journal Article|Research Support, N.I.H., Extramural|Research Support, U.S. Gov't, Non-P.H.S."
+40186419,2024-08-07,2025-03-13,218,mirTarCLASH: a comprehensive miRNA target database based on chimeric read-based ,"Journal Article|Research Support, N.I.H., Extramural|Research Support, Non-U.S. Gov't"
+40117331,2024-09-25,2025-02-20,148,Post-composing ontology terms for efficient phenotyping in plant breeding.,"Journal Article|Research Support, U.S. Gov't, Non-P.H.S."
+40118779,2024-05-01,2025-02-18,293,A comprehensive experimental comparison between federated and centralized learni,Journal Article|Comparative Study
+40067792,2024-10-07,2025-02-20,136,VarGuideAtlas: a repository of variant interpretation guidelines.,"Journal Article|Research Support, Non-U.S. Gov't"
+40056431,2024-10-18,2025-02-19,124,Pipeline to explore information on genome editing using large language models an,"Journal Article|Research Support, Non-U.S. Gov't"
+40052362,2024-09-20,2025-02-18,151,gymnotoa-db: a database and application to optimize functional annotation in gym,"Journal Article|Research Support, Non-U.S. Gov't"
+40037615,2024-07-31,2025-02-21,205,ForestForward: visualizing and accessing integrated world forest data from the l,Journal Article
+40036846,2024-10-22,2025-02-08,109,TcEVdb: a database for T-cell-derived small extracellular vesicles from single-c,"Journal Article|Research Support, Non-U.S. Gov't"
+39985759,2024-10-04,2025-02-11,130,PotatoBSLnc: a curated repository of potato long noncoding RNAs in response to b,"Journal Article|Research Support, Non-U.S. Gov't"
+39985319,2024-09-10,2025-02-03,146,MANUDB: database and application to retrieve and visualize mammalian NUMTs.,"Journal Article|Research Support, Non-U.S. Gov't"
+39982792,2024-11-14,2025-02-10,88,Integrating AI-powered text mining from PubTator into the manual curation workfl,"Journal Article|Research Support, N.I.H., Extramural"
+39980225,2024-09-26,2025-01-14,110,LICEDB: light industrial core enzyme database for industrial applications and AI,"Journal Article|Research Support, Non-U.S. Gov't"
+39963877,2024-06-18,2025-01-31,227,Assessing the performance of generative artificial intelligence in retrieving in,"Journal Article|Research Support, U.S. Gov't, Non-P.H.S."
+39968950,2024-11-14,2025-01-31,78,TumorAgDB1.0: tumor neoantigen database platform.,"Journal Article|Research Support, Non-U.S. Gov't"
+39937662,2024-10-07,2025-01-17,102,Building resource-efficient community databases using open-source software.,"Journal Article|Research Support, U.S. Gov't, Non-P.H.S."
+39937661,2024-07-25,2025-02-07,197,AnnCovDB: a manually curated annotation database for mutations in SARS-CoV-2 spi,"Journal Article|Research Support, Non-U.S. Gov't"
+39937660,2024-08-12,2025-01-08,149,Working in biocuration: contemporary experiences and perspectives.,Journal Article
+39908113,2024-10-07,2025-01-17,102,LitSumm: large language models for literature summarization of noncoding RNAs.,"Journal Article|Research Support, Non-U.S. Gov't"
+39888724,,,,Expression of Concern: DisGeNet: a disease-centric interaction database among di,Journal Article|Expression of Concern
+39879563,2024-04-19,2024-08-28,131,Helping authors produce FAIR taxonomic data: evaluation of an author-driven phen,"Journal Article|Research Support, U.S. Gov't, Non-P.H.S."
+39879562,2024-01-12,2024-11-21,314,The TOXIN knowledge graph: supporting animal-free risk assessment of cosmetics.,"Journal Article|Research Support, Non-U.S. Gov't"
+39874126,2024-08-23,2025-01-10,140,BbGSD: Black-boned Sheep Genome SNP Database.,"Journal Article|Research Support, Non-U.S. Gov't"
+39854213,2024-08-12,2024-12-16,126,BuffExDb: web-based tissue-specific gene expression resource for breeding and co,"Journal Article|Research Support, Non-U.S. Gov't"
+39841813,2024-09-20,2024-12-30,101,A change language for ontologies and knowledge graphs.,"Journal Article|Research Support, U.S. Gov't, Non-P.H.S.|Research Support, N.I.H., Extramural|Research Support, Non-U.S. Gov't"
+39841812,2024-05-14,2024-12-30,230,Standardized pipelines support and facilitate integration of diverse datasets at,"Journal Article|Research Support, N.I.H., Extramural"
+41480880,2025-04-09,2025-11-03,208,An approach to making life sciences FAIR-FAIR-DS as a tool for Aspergillus fumig,"Journal Article|Research Support, Non-U.S. Gov't"
+41473966,2025-05-22,2025-12-09,201,CyExpDB: a web-based multi-species tissue-specific gene expression platform for ,Journal Article
+41432923,2025-05-15,2025-10-31,169,"The Odonata of China: a data-driven, open-access resource for biodiversity resea","Journal Article|Research Support, Non-U.S. Gov't"
+41364066,2025-08-13,2025-10-31,79,From library to landscape: integrative annotation workflows for compound librari,"Journal Article|Research Support, Non-U.S. Gov't"
+41294290,2025-01-24,2025-10-28,277,MoPSeq-DB: a user-friendly web application for genomic data management and analy,"Journal Article|Research Support, Non-U.S. Gov't"
+41294289,2025-05-14,2025-11-03,173,"HCoVDB: a comprehensive database encompassing viral genomes, drug targets, and t","Journal Article|Research Support, Non-U.S. Gov't"
+41294288,2025-08-05,2025-11-03,90,Automated annotation and validation of human respiratory virus sequences using V,"Journal Article|Research Support, N.I.H., Extramural|Research Support, N.I.H., Intramural"
+41273198,2025-05-14,2025-10-28,167,CircAI: a comprehensive database of CircRNA associated with A-to-I RNA editing.,"Journal Article|Research Support, Non-U.S. Gov't"
+41273197,2025-05-28,2025-10-03,128,Enhancing statistical analysis of real world data.,Journal Article
+41263451,2025-07-23,2025-10-28,97,PolED: a manually curated database of functional studies of POLE and POLD1 varia,"Journal Article|Research Support, N.I.H., Extramural"
+41243822,2025-02-19,2025-10-13,236,Genomic Predicted cross performance: a tool for optimizing parental combinations,"Journal Article|Research Support, Non-U.S. Gov't"
+41230635,2025-05-02,2025-10-08,159,PASS2: update of database of structure-based sequence alignments.,"Journal Article|Research Support, Non-U.S. Gov't"
+41171289,2025-02-21,2025-06-05,104,Liposomal Cancer Drug Database (LCDD): a comprehensive resource for liposome res,"Journal Article|Research Support, Non-U.S. Gov't"
+41171288,2025-03-18,2025-10-03,199,InTxDB: interaction data between gram-negative bacteria secreted effectors and h,"Journal Article|Research Support, Non-U.S. Gov't"
+41171287,2024-12-19,2025-10-03,288,ROSBASE1.0: a comprehensive database of reactive oxygen species (ROS): categoriz,"Journal Article|Research Support, Non-U.S. Gov't"
+41158063,2025-02-25,2025-10-03,220,ENcyclopedia of TRAnscription Factors in Bacteria and Archaea genomes (ENTRAF) v,"Journal Article|Research Support, Non-U.S. Gov't"
+41158062,2024-07-16,2025-10-03,444,SEND: a suite of tools for the easy sharing of linked biological data.,"Journal Article|Research Support, Non-U.S. Gov't"
+41092272,2025-06-06,2025-09-21,107,Review of autism spectrum disorder databases for the identification of candidate,"Journal Article|Review|Research Support, Non-U.S. Gov't"
+41092271,2025-04-07,2025-08-20,135,Zoonosis: a comprehensive database of zoonotic pathogens.,"Journal Article|Dataset|Research Support, Non-U.S. Gov't"
+41031637,2024-12-02,2025-06-17,197,CobVar-a comprehensive resource of vitamin B12-associated genomic variants.,"Journal Article|Research Support, Non-U.S. Gov't"
+41026497,2025-01-10,2025-08-20,222,Characterization and automated classification of sentences in the biomedical lit,"Journal Article|Research Support, N.I.H., Extramural"
+41026496,2025-01-15,2025-09-09,237,Navigating open-source waters: the pharmaceutical industry's role in bioontology,Journal Article
+41014096,2025-01-17,2025-07-14,178,VineColD: an integrative database for global historical tracing and real-time mo,"Journal Article|Research Support, Non-U.S. Gov't"
+40996719,2024-12-23,2025-05-14,142,An open-source multi-semantic annotation dataset and automated recognition tool ,"Journal Article|Dataset|Research Support, Non-U.S. Gov't"
+40996718,2025-03-28,2025-08-05,130,A novel taxonomic database for eukaryotic mitochondrial cytochrome oxidase subun,"Journal Article|Research Support, Non-U.S. Gov't"
+40996717,2024-12-23,2025-06-05,164,DrugCombo: an informatics bridge for anticancer drug combination Phase I trial d,"Journal Article|Research Support, N.I.H., Extramural"
+40996716,2025-02-26,2025-06-09,103,The state of the human coding gene catalogues.,"Journal Article|Research Support, N.I.H., Extramural"
+40996715,2025-04-17,2025-07-22,96,"A new database of chestnut DNA fingerprints for genetic diversity assessment, pr","Journal Article|Research Support, Non-U.S. Gov't"
+40996714,2024-12-16,2025-06-09,175,GExplore 1.5: a comprehensive Caenorhabditis elegans database for the analysis o,"Journal Article|Research Support, Non-U.S. Gov't"
+40996713,2025-02-05,2025-06-13,128,BrAPI v2: real-world applications for data integration and collaboration in the ,"Journal Article|Research Support, U.S. Gov't, Non-P.H.S.|Research Support, Non-U.S. Gov't"
+40996712,2025-02-25,2025-07-30,155,StrainInfo-the central database for linked microbial strain identifiers.,"Journal Article|Research Support, Non-U.S. Gov't"
+40996711,2024-12-08,2025-06-11,185,ScLineageAtlas: a comprehensive single-cell genomics database for characterizing,"Journal Article|Research Support, Non-U.S. Gov't"
+40996710,2024-06-27,2025-06-13,351,Biomedical literature-based clinical phenotype definition discovery using large ,"Journal Article|Research Support, N.I.H., Extramural|Research Support, U.S. Gov't, Non-P.H.S."
+40996709,2025-05-26,2025-08-20,86,Gene Loss DB: a curated database for gene loss in mammals-the cetacean collectio,"Journal Article|Research Support, Non-U.S. Gov't"
+40996708,2025-03-03,2025-07-03,122,"Empirical substitution models of protein evolution: database, relationships, and","Journal Article|Research Support, Non-U.S. Gov't"
+40996707,2025-05-03,2025-07-12,70,MRdb: a comprehensive database of univariate and multivariate Mendelian randomiz,"Dataset|Journal Article|Research Support, Non-U.S. Gov't"
+40996706,2024-09-26,2025-07-06,283,p53motifDB: integration of genomic information and tumour suppressor p53 binding,"Journal Article|Research Support, N.I.H., Extramural"
+40996705,2025-01-29,2025-08-20,203,The impact of curation errors in the PDBBind Database on machine learning predic,"Journal Article|Research Support, Non-U.S. Gov't"
+40996704,2024-10-17,2025-07-07,263,Automatic genetic phenotype normalization from dysmorphology physical examinatio,"Journal Article|Review|Research Support, N.I.H., Extramural"
+40996703,2024-10-24,2025-08-15,295,The Microbe Directory: a centralized database for biological interpretation of m,"Journal Article|Research Support, N.I.H., Extramural|Research Support, Non-U.S. Gov't|Research Support, U.S. Gov't, Non-P.H.S."
+40996702,2025-04-24,2025-07-30,97,A review on Gene Ontology evaluations.,"Journal Article|Review|Research Support, Non-U.S. Gov't"
+40996701,2025-04-03,2025-08-20,139,Integrated data-driven biotechnology research environments.,Journal Article|Review
+40625169,2024-07-21,2025-05-06,289,PLoV: a comprehensive database of genetic variants leading to pregnancy loss.,"Journal Article|Research Support, Non-U.S. Gov't"
+40625145,2025-01-09,2025-05-11,122,BgDB: a comprehensive genomic resource information system of bitter gourd for ac,"Journal Article|Research Support, Non-U.S. Gov't"
+40625129,2025-03-21,2025-06-01,72,A database on the historical and current occurrences of snakes in Eswatini.,Journal Article|Dataset
+39824652,2024-09-03,2024-12-09,97,LSD600: the first corpus of biomedical abstracts annotated with lifestyle-diseas,"Journal Article|Research Support, Non-U.S. Gov't"
+39797570,2024-05-15,2024-12-10,209,DisGeNet: a disease-centric interaction database among diseases and various asso,"Journal Article|Research Support, Non-U.S. Gov't"
+39797569,2024-02-13,2024-09-30,230,HoloFood Data Portal: holo-omic datasets for analysing host-microbiota interacti,"Journal Article|Dataset|Research Support, Non-U.S. Gov't"

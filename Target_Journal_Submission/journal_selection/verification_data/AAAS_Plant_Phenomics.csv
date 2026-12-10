@@ -1,0 +1,202 @@
+pmid,received,accepted,days,title,pubtypes
+42644070,2026-01-13,2026-06-11,149,MoCoProto: Enhancing few-shot pest image classification with self-supervised rep,Journal Article
+42571360,2026-03-10,2026-06-18,100,A UAV-based semi-supervised segmentation framework for pine wilt disease via veg,Journal Article
+42571348,2025-12-31,2026-05-30,150,Dynamic sparse point voxel transformer for 3D point cloud instance segmentation ,Journal Article
+42571293,2026-01-21,2026-06-11,141,High-resolution UAV imagery-based instance segmentation for automatic counting o,Journal Article
+42490990,2025-12-26,2026-04-02,97,High-throughput screening of heat stress response in Chinese cabbage (,Journal Article
+42440991,2026-03-24,2026-06-11,79,,Journal Article
+42394827,2026-03-26,2026-06-11,77,UAV-based temporal synergistic estimation of multiple alfalfa qualities integrat,Journal Article
+42388382,2025-06-18,2026-05-15,331,Machine learning to predict genotypes and genotype-environment interaction assoc,Journal Article
+42388381,2025-06-12,2026-04-11,303,FQGR-net: Morphology-based litchi flower quantification and gender recognition.,Journal Article
+42388380,2025-07-21,2026-04-11,264,Thermal image segmentation in weedy fields via synthetic RGB-trained models and ,Journal Article
+42388379,2025-12-26,2026-06-08,164,Unlocking almond breeding for nutritional composition with hyperspectral imaging,Journal Article
+42388378,2025-12-07,2026-04-28,142,"From plots to commercial fields: scalable, transferable cotton morphology and pr",Journal Article
+42382727,2025-11-01,2026-06-08,219,Deep learning-driven automatic counting of petal number in cut chrysanthemum inf,Journal Article
+42369808,2026-02-22,2026-06-11,109,Phenotyping seasonal photosynthetic energy-partitioning states in temperate ever,Journal Article
+42369807,2026-02-15,2026-06-02,107,Deciphering the genetic basis of yield components in wheat by integrating hypers,Journal Article
+42369806,2026-02-02,2026-05-11,98,Hyperspectral imaging reveals early drought stress and associated molecular resp,Journal Article
+42326761,2026-01-23,2026-05-12,109,A knowledge-driven unified framework for plant disease classification and severi,Journal Article
+42326760,2025-12-10,2026-05-28,169,Accurate 3D recording: Integrating ground-based LiDAR data and 3D segmentation n,Journal Article
+42326759,2026-03-30,2026-06-02,64,LViM: Language-Infused Visual Mamba for apple leaf pests and diseases precise se,Journal Article
+42326758,2025-12-26,2026-05-21,146,PhenoRob-P: An autonomous robotic system for high-throughput phenotyping of pott,Journal Article
+42326757,2026-01-27,2026-05-24,117,BN-NeRF: A fast 3D reconstruction and phenotyping framework for banana plants us,Journal Article
+42254597,2026-03-04,2026-05-19,76,Multimodal collaborative UAV framework for single rubber tree parsing.,Journal Article
+42254596,2026-01-19,2026-05-11,112,Improving pear fruit quality without yield loss through 3D point cloud-based est,Journal Article
+42254595,2026-01-30,2026-05-12,102,Rapid modeling of 3D rice canopy structure considering vertical heterogeneity an,Journal Article
+42206258,2026-02-28,2026-04-28,59,Multi-scale spatial-temporal remote sensing fusion for phenology identification ,Journal Article
+42368862,2026-02-26,2026-06-02,96,Physiology-informed LSTM framework integrating crop model and Sentinel-2 time se,Journal Article
+42339478,2026-01-16,2026-06-05,140,Variability in crop responses as a function of environment affects the NDVI rela,Journal Article
+42368863,2026-02-23,2026-05-21,87,Transpiration responds linearly to Penman-Monteith reference evapotranspiration ,Journal Article
+42382254,2025-09-07,2026-02-10,156,DBGCN: Dual-branch Graph Convolutional Network for organ instance inference on s,Journal Article
+42382253,2025-09-03,2026-01-07,126,Spatially resolved analysis of growth dynamics in pome and drupe fruits of Rosac,Journal Article
+42382252,2025-11-25,2026-03-16,111,VE-MLM: A variable endmember-based multilinear mixing framework for crop FAPAR e,Journal Article
+42382251,2025-08-12,2026-01-30,171,Remote sensing data and machine learning models estimate sorghum grain yield in ,Journal Article
+42382250,2025-09-17,2026-01-21,126,Unraveling plant phenotype to genotype associations with daily hyperspectral tra,Journal Article
+42382249,2025-07-22,2026-02-24,217,Low-annotation apple flower counting: A color-SAM enhanced and uncertainty-guide,Journal Article
+42382248,2025-11-18,2026-02-27,101,A parallel resnet-transformer and cross-modal attention network for identificati,Journal Article
+42382247,2025-06-10,2026-02-18,253,Quantification of lettuce leaf DUS test traits and phenotypic fingerprint constr,Journal Article
+42382246,2025-10-06,2026-02-23,140,Pubescence color classification in soybean breeding using aerial images and the ,Journal Article
+42382245,2025-06-27,2026-01-17,204,CLIP-TLNet: Canopy light interception prediction with Transformer-LSTM network t,Journal Article
+42382244,2025-09-02,2026-03-15,194,Plant3R: Fusing 3D feature learning with Gaussian splatting to enhance wheat pla,Journal Article
+42382243,2025-09-02,2026-02-27,178,Contrastive multi-view representation learning for multi-camera plant phenotypin,Journal Article
+42382242,2025-07-11,2026-03-07,239,High-throughput phenotyping of wheat ear surface area and ear density in the fie,Journal Article
+42382241,2025-10-16,2026-03-04,139,Hyperspectral imaging meets 3D Gaussian Splatting: A novel approach beyond 3D pl,Journal Article
+42382240,2025-06-29,2026-01-21,206,Fine-grained 3D rice phenotyping via multi-scale NeRF and multimodal segmentatio,Journal Article
+42382239,2025-11-24,2026-03-23,119,Leaf to Root: Harnessing leaf spectral signatures for non-destructive monitoring,Journal Article
+42382238,2025-09-03,2026-02-24,174,InspectGaussian: Large-scale coarse-to-fine Gaussian reconstruction for orchard ,Journal Article
+42382237,2025-05-09,2025-09-15,129,Edge computing-based computer vision and deep transfer learning for high-through,Journal Article
+42382236,2025-10-30,2026-02-23,116,Hyperbolic topological data analysis mapper reveals dynamic trait-environment pa,Journal Article
+42382235,2025-10-15,2026-03-15,151,3D point cloud driven organ semantic segmentation to assess maize structural res,Journal Article
+42382234,2025-09-22,2026-01-30,130,Synchronized UAV multi-angle inversion of canopy structure parameters in wheat b,Journal Article
+42382233,2025-11-03,2026-02-24,113,Early screening of salt-tolerant and high-yielding rice varieties via cost-effec,Journal Article
+42382232,2025-06-21,2026-02-18,242,Leveraging time-series point clouds for dynamic crop canopy monitoring: Quantify,Journal Article
+42382231,2025-10-20,2026-02-27,130,Synthetic-augmented multimodal deep learning fuses dual-angle RGB images and phe,Journal Article
+42382230,2025-12-19,2026-02-18,61,Atlas-based spatiotemporal MRI phenotyping of 3D fungal spread in grapevine wood,Journal Article
+42375339,2025-11-14,2026-04-24,161,Deep learning-based 3D morphological segmentation and quantitative growth analys,Journal Article
+42125717,2025-11-03,2026-04-11,159,GrowScreen-Rhizo 3 - automated large-scale high throughput greenhouse phenotypin,Journal Article
+42112109,2025-12-11,2026-03-20,99,MSDDG: Multi-scale dual-discriminator GAN for point cloud completion of plant.,Journal Article
+42087926,2026-01-12,2026-04-11,89,BloomSight: An ultra-high-frequency phenotyping framework for diurnal flowering ,Journal Article
+42064238,2026-01-13,2026-03-27,73,OPAL-Flow: Orientation-aware rice panicle detection and minute-scale anthesis rh,Journal Article
+42038811,2025-04-16,2025-10-05,172,PlantIF: Multimodal semantic interactive fusion via graph learning for plant dis,Journal Article
+42038810,2025-09-15,2026-01-10,117,Weakly supervised forest canopy extraction and multi-dimensional joint canopy en,Journal Article
+42038809,2025-03-08,2025-09-15,191,MaizeField3D: A curated 3D point cloud and procedural model dataset of field-gro,Journal Article
+42038808,2025-08-19,2026-01-30,164,Branch architecture reconstruction and phenotypic trait analysis of poplar trees,Journal Article
+42038807,2025-08-11,2025-12-17,128,The Rapid Anatomics Tool (RAT): A low-cost root anatomical phenotyping platform ,Journal Article
+42038806,2025-04-29,2025-12-27,242,UAV-based spatial sampling bridges ground measurements and satellite data for mu,Journal Article
+42038805,2025-09-01,2026-02-18,170,Conditional reliability of chlorophyll fluorescence for inferring photosynthesis,Journal Article
+42038804,2025-11-10,2026-01-10,61,Genetic constraints on in-situ reflectance spectral variation in bermudagrass po,Journal Article
+42038803,2025-08-14,2026-01-10,149,Multi-sensor phenotyping of yield and yield stability for genotype selection in ,Journal Article
+42038802,2025-06-28,2026-01-28,214,Leaf-DETR: Progressive adaptive network with lower matching cost for dense leave,Journal Article
+42038801,2025-06-03,2025-12-17,197,High-throughput estimation of sugarcane phenotypic traits using UAV multispectra,Journal Article
+42038800,2025-06-19,2026-01-30,225,Dual-guided asymmetric MP-former for rice root instance segmentation.,Journal Article
+42038799,2025-09-14,2026-01-31,139,3D-OGT: 3D organ growth tracking with minimum segmentation.,Journal Article
+42038798,2025-04-17,2025-12-27,254,Integration of LLMs and VLMs in plant stress phenotyping: From trait recognition,Journal Article|Review
+42038797,2025-06-14,2025-12-28,197,In-season estimation of aboveground biomass and yield in winter wheat with a UAV,Journal Article
+42038796,2025-07-05,2026-01-03,182,Revealing hierarchical structure of leaf venations via diffusion-refined label-e,Journal Article
+42038795,2025-09-18,2026-02-10,145,Climate-robust evaluation of alfalfa seed maturity via an EMD-guided deep learni,Journal Article
+42038794,2025-07-17,2025-12-17,153,Img2Variety: Image-based intraspecific varieties identification across the whole,Journal Article
+42038793,2025-03-18,2025-10-15,211,Leveraging UAV hyperspectral imaging for crop physiology and biochemistry: A com,Journal Article|Review
+42038792,2025-10-28,2026-01-17,81,Cross-modal data integration and spectral optimization for enhanced individual a,Journal Article
+42038791,2025-07-26,2026-01-19,177,Innovative 3D photosynthetic trait assessment of slash pine using drone-LiDAR fu,Journal Article
+42038790,2025-08-04,2026-01-17,166,Species-specific tree structural parameters extraction via UAV RGB-LiDAR data an,Journal Article
+42038789,2025-06-12,2026-01-07,209,SOY3DSEG: A high-precision universal point cloud segmentation model for soybean ,Journal Article
+42038788,2025-05-08,2025-10-20,165,Deep learning for sorghum yield forecasting using uncrewed aerial systems and la,Journal Article
+42038787,2025-11-03,2025-12-17,44,PlantSpecLab: A comprehensive open-source platform for high-throughput plant spe,Journal Article
+42038786,2025-08-19,2025-12-03,106,Leaf Analyzer: A fully automated and open-source tool for high-throughput leaf t,Journal Article
+42038785,2025-06-30,2026-01-03,187,3D reconstruction analysis of maize-soybean intercropping competition under wate,Journal Article
+42038784,2025-09-21,2025-12-17,87,Predictions of wheat phenotypic variability by integrating high-throughput pheno,Journal Article
+42038783,2025-09-10,2025-12-27,108,Combining RGB imaging with a two-stage deep learning method to reveal genetic va,Journal Article
+41938273,2025-09-18,2025-12-07,80,Root segmentation beyond species boundaries: A generalizable framework for anato,Journal Article
+42041010,2025-02-18,2025-10-08,232,DeepSpecN: A new hybrid method combining PROSPECT-PRO and Conv-Transformer to es,Journal Article
+42041021,2025-07-24,2025-12-07,136,3D reconstruction of root system architecture in urban forest parks based on gro,Journal Article
+42041001,2025-06-06,2025-12-03,180,WPDSI: A deep learning method for wheat phenology detection from single-temporal,Journal Article
+42041020,2025-02-07,2025-11-03,269,UAV-LiDAR high-throughput time-series phenotyping and genome-wide association an,Journal Article
+42041019,2025-01-23,2025-10-04,254,The role of a novel normalized dynamically adjusted vegetation index (NDAVI) bas,Journal Article
+42041018,2025-05-19,2025-09-05,109,From leaf to canopy: Inversion of lettuce pigment distribution using hyperspectr,Journal Article
+42041017,2025-05-31,2025-09-02,94,IPENS: Interactive unsupervised framework for rapid plant phenotyping extraction,Journal Article
+42041016,2024-12-30,2025-09-07,251,Design of a binocular multispectral stereo imaging system and its application in,Journal Article
+42041015,2025-05-26,2025-09-24,121,3DPotatoTwin: a paired potato tuber dataset for 3D multi-sensory fusion.,Journal Article
+42041014,2025-07-23,2025-11-03,103,Rapid acquisition of ionomic and morphological data from plant seeds through fas,Journal Article
+42041013,2025-05-24,2025-09-02,101,SegPPD-FS: Segmenting plant pests and diseases in the wild using few-shot learni,Journal Article
+42041012,2025-04-14,2025-10-05,174,CornPheno: Phenotyping corn ear kernels in the wild via point query transformer.,Journal Article
+42041011,2024-11-28,2025-07-17,231,LeafGen: Structure-aware Leaf Image Generation for Annotation-free Leaf Instance,Journal Article
+42041009,2025-07-23,2025-09-29,68,Combining rEW-2DCOS and mechanism-guided adaptive ensemble learning to improve t,Journal Article
+42041008,2025-05-09,2025-11-11,186,Multi-trait spectral modeling for estimating grapevine leaf traits and nutrients,Journal Article
+42041007,2025-04-17,2025-09-28,164,panomiX: Investigating mechanisms of trait emergence through multi-omics data in,Journal Article
+42041006,2025-04-24,2025-10-30,189,Structural parameter determination and pruning pattern analysis of pear tree sho,Journal Article
+42041005,2025-05-02,2025-10-23,174,Grading evaluation of haploid fertility restoration traits based on inception-Re,Journal Article
+42041004,2025-02-10,2025-05-30,109,Deep learning in plant phenotyping: the first ten years.,Journal Article|Review
+42041003,2025-04-30,2025-11-03,187,A survey on 3D reconstruction techniques in plant phenotyping: From classical me,Journal Article|Review
+42041002,2025-06-30,2025-10-23,115,Leaf bidirectional reflectance distribution function (BRDF) prediction with phen,Journal Article
+42041000,2025-04-25,2025-09-17,145,Establishment of a high-throughput field defoliation data survey strategy combin,Journal Article
+42040999,2024-09-22,2025-10-20,393,Comparing statistical 'phenomic prediction' models for remote-sensing-based phen,Journal Article
+42040998,2024-11-06,2025-08-19,286,Deep learning for three-dimensional (3D) plant phenomics.,Journal Article|Review
+42040997,2025-01-11,2025-09-15,247,Nondestructive individual tree aboveground biomass estimation using a hierarchic,Journal Article
+42040996,2025-05-11,2025-10-10,152,Aerial imagery and Segment Anything Model for architectural trait phenotyping to,Journal Article
+42040995,2025-03-26,2025-09-15,173,Three-dimensional reconstruction of densely planted rice seedlings based on Mult,Journal Article
+42040994,2025-03-31,2025-11-15,229,RootXplorer: A computer vision-based 3D phenotyping platform for high-throughput,Journal Article
+42040993,2025-03-04,2025-10-10,220,Detecting nematodes in potato plants an explainable machine learning approach fo,Journal Article
+42040992,2025-06-16,2025-09-29,105,High-throughput plant phenotyping identifies and discriminates biotic and abioti,Journal Article
+41416201,2025-04-18,2025-09-02,137,LenRuler: a rice-centric method for automated radicle length measurement with mu,Journal Article
+41416202,2025-01-15,2025-08-19,216,Exploring the depth of the maize canopy LAI detected by spectroscopy based on si,Journal Article
+41416200,2024-12-29,2025-09-06,251,Development of an automated phenotyping platform and identification of a novel Q,Journal Article
+41416186,2025-04-01,2025-08-24,145,Precise Image Color Correction Based on Dual Unmanned Aerial Vehicle Cooperative,Journal Article
+41416182,2025-04-01,2025-08-22,143,Global rice multiclass segmentation dataset (RiceSEG): comprehensive and diverse,Journal Article
+41416208,2025-01-29,2025-07-08,160,Seeing the unseen: A novel approach to extract latent plant root traits from dig,Journal Article
+41416207,2025-03-18,2025-07-12,116,RsegNet: An Advanced Methodology for Individual Rubber Tree Segmentation and Str,Journal Article
+41416206,2025-01-09,2025-06-22,164,CitrusGAN: sparse-view X-ray CT reconstruction for citrus based on generative ad,Journal Article
+41416205,2025-01-25,2025-07-16,172,ChatLeafDisease: a chain-of-thought prompting approach for crop disease classifi,Journal Article
+41416204,2025-03-11,2025-06-08,89,The Global Wheat Full Semantic Organ Segmentation (GWFSS) dataset.,Journal Article
+41416203,2025-03-15,2025-06-22,99,PhenoRob-F: An autonomous ground-based robot for high-throughput phenotyping of ,Journal Article
+41416199,2025-04-10,2025-06-08,59,Generation of labeled leaf point clouds for plants trait estimation.,Journal Article
+41416198,2025-03-13,2025-07-04,113,Panoptic segmentation for complete labeling of fruit microstructure in 3D micro-,Journal Article
+41416197,2025-03-30,2025-08-12,135,Analysis of Wheat Spike Morphological Traits by 2D Imaging.,Journal Article
+41416196,2024-12-17,2025-07-17,212,Multi-modal few-shot learning for anthesis prediction of individual wheat plants,Journal Article
+41416195,2025-02-24,2025-06-06,102,Bayesian adaptive sampling: A smart approach for affordable germination phenotyp,Journal Article
+41416194,2025-03-26,2025-05-30,65,Performance of stacking machine learning and volume model for improving corn abo,Journal Article
+41416193,2024-04-25,2025-05-27,397,Automatic 3D Plant Organ Instance Segmentation Method Based on PointNeXt and Qui,Journal Article
+41416192,2025-01-01,2025-06-05,155,Integrating 3D Canopy Reconstruction to Assess Photosynthetic and Carbon Sequest,Journal Article
+41416191,2025-03-20,2025-08-17,150,De-occlusion models and diffusion-based data augmentation for size estimation of,Journal Article
+41416190,2025-05-01,2025-08-12,103,Volumetric Deep Learning-Based Precision Phenotyping of Gene-Edited Tomato for V,Journal Article
+41416189,2024-12-30,2025-06-24,176,FSEA: Incorporating domain-specific prior knowledge for few-shot weed detection.,Journal Article
+41416188,2024-12-27,2025-07-12,197,"Predictive modeling, pattern recognition, and spatiotemporal representations of ",Journal Article|Review
+41416187,2025-04-28,2025-06-22,55,Field phenotyping for soybean density tolerance using time-series prediction and,Journal Article
+41416185,2025-03-03,2025-05-30,88,A keypoint-based method for detecting weed growth points in corn field environme,Journal Article
+41416184,2025-05-15,2025-08-17,94,KDOSS-net: Knowledge distillation-based outpainting and semantic segmentation ne,Journal Article
+41416183,2025-05-08,2025-08-01,85,TM-WSNet: A precise segmentation method for individual rubber trees based on UAV,Journal Article
+41416181,2024-12-16,2025-06-05,171,Near-infrared spectroscopy as a high-throughput phenotyping method for fusiform ,Journal Article
+41416180,2024-10-08,2025-03-24,167,Rapid diagnosis of herbicidal activity and mode of action using spectral image a,Journal Article
+41416179,2024-11-25,2025-05-13,169,Assessment of Forest Loss Following Snow and Ice Storms Using the LiDAR Forest S,Journal Article
+41415170,2024-10-08,2025-04-21,195,Automated 3D Segmentation of Plant Organs via the Plant-MAE: A Self-Supervised L,Journal Article
+41415159,2024-12-26,2025-05-30,155,Limit and enhancing potential of canopy photosynthesis for greenhouse tomato: a ,Journal Article
+41415179,2025-01-18,2025-05-27,129,An unsupervised semantic segmentation network for wood-leaf separation in 3D poi,Journal Article
+41415186,2025-02-17,2025-05-26,98,A novel constrained spectral matching approach for extending UAV multispectral r,Journal Article
+41415174,2024-12-24,2025-06-01,159,Influence of fertilization on the dynamics of energy use in wheat.,Journal Article
+41415185,2024-06-18,2025-01-17,213,VRoot: A VR-Based application for manual root system architecture reconstruction,Journal Article
+41415184,2025-01-14,2025-04-28,104,XFruitSeg-A general plant fruit segmentation model based on CT imaging.,Journal Article
+41415183,2024-11-01,2025-04-23,173,Analysis of variance and its sources in UAV-based multi-view thermal imaging of ,Journal Article
+41415182,2024-09-29,2025-03-28,180,MADI: A multispectral automated dynamic imager to monitor plant health.,Journal Article
+41415181,2024-08-30,2025-03-22,204,Monitoring and Risk Prediction of Low-Temperature Stress in Strawberries through,Journal Article
+41415180,2024-11-07,2025-04-21,165,TPDNet: Triple phenotype deepen networks for monocular 3D object detection of me,Journal Article
+41415178,2024-11-20,2025-03-17,117,Winter wheat yield prediction using UAV-based multivariate time series data and ,Journal Article
+41415177,2024-08-06,2025-03-22,228,Drought stress responses deconstructed: A comprehensive approach for Norway spru,Journal Article
+41415176,2025-03-12,2025-05-26,75,Self-adaptive individual tree modeling based on skeleton graph optimization and ,Journal Article
+41415175,2024-10-29,2025-05-14,197,"Syndrome ""basses richesses"" disease induced structural deformations and sectoria",Journal Article
+41415173,2024-09-05,2025-03-28,204,Insights of freshness phenotype detection for postharvest fruit and vegetables.,Journal Article|Review
+41415172,2024-08-28,2025-04-01,216,SSP-MambaNet: An automated system for detection and counting of missing seedling,Journal Article
+41415171,2024-09-23,2025-03-18,176,Spotibot: Rapid scoring of ,Journal Article
+41415169,2024-11-25,2025-05-03,159,PodNet: Pod real-time instance segmentation in pre-harvest soybean fields.,Journal Article
+41415168,2024-12-18,2025-05-13,146,Boosting leaf trait estimation from reflectance spectra by elucidating the trans,Journal Article
+41415167,2025-01-15,2025-05-07,112,A scalable and efficient UAV-based pipeline and deep learning framework for phen,Journal Article
+41415166,2024-09-18,2025-02-02,137,Design and implementation of a high-throughput field phenotyping robot for acqui,Journal Article
+41415165,2024-12-20,2025-04-23,124,High-Throughput Field Phenotyping Using Unmanned Aerial Vehicles (UAVs) for Rapi,Journal Article
+41415164,2025-01-22,2025-05-20,118,FreezeNet: A Lightweight Model for Enhancing Freeze Tolerance Assessment and Gen,Journal Article
+41415163,2024-12-01,2025-05-20,170,Location-guided lesions representation learning via image generation for assessi,Journal Article
+41415162,2024-12-20,2025-04-23,124,PhenoGazer: A high-throughput phenotyping system to track plant stress responses,Journal Article
+41415161,2024-09-22,2025-04-19,209,RGB imaging and computer vision-based approaches for identifying spike number lo,Journal Article
+41415160,2024-11-14,2025-05-14,181,SMICGS: A novel snapshot multispectral imaging sensor for quantitative monitorin,Journal Article
+41415158,2024-07-25,2025-02-02,192,Soybean yield estimation and lodging discrimination based on lightweight UAV and,Journal Article
+41415157,2024-10-28,2025-04-19,173,Determination of optimal sampling time of grape embryo rescue based on near infr,Journal Article
+41415960,2024-07-16,2025-03-09,236,IMP,Journal Article
+41415961,2024-10-04,2025-02-25,144,3D reconstruction enables high-throughput phenotyping and quantitative genetic a,Journal Article
+41415952,2024-09-13,2025-02-08,148,Retrieving the chlorophyll content of individual apple trees by reducing canopy ,Journal Article
+41415950,2024-10-20,2025-02-08,111,RGB imaging-based evaluation of waterlogging tolerance in cultivated and wild ch,Journal Article
+41415965,2024-11-04,2025-02-12,100,Combining UAV multisensor field phenotyping and genome-wide association studies ,Journal Article
+41415964,2024-06-07,2024-12-23,199,LKNet: Enhancing rice canopy panicle counting accuracy with an optimized point-b,Journal Article
+41415963,2024-08-05,2025-01-18,166,A hybrid method for water stress evaluation of rice with the radiative transfer ,Journal Article
+41415962,2024-09-02,2024-12-07,96,,Journal Article
+41415959,2024-06-24,2025-01-04,194,Genetic resolution of multi-level plant height in common wheat using the 3D cano,Journal Article
+41415958,2024-08-21,2024-11-30,101,Identification of phenotypic and transcriptomic signatures underpinning maize cr,Journal Article
+41415957,2024-07-19,2025-01-10,175,PlantCaFo: An efficient few-shot plant disease recognition method based on found,Journal Article
+41415956,2024-06-30,2024-12-12,165,Multi-granularity alignment for crop diseases detection.,Journal Article
+41415955,2024-07-29,2024-11-19,113,Integrating UAV remote sensing and semi-supervised learning for early-stage maiz,Journal Article
+41415954,2024-09-04,2024-12-10,97,The blessing of Depth Anything: An almost unsupervised approach to crop segmenta,Journal Article
+41415953,2024-07-14,2024-12-09,148,"Integrating crop models, single nucleotide polymorphism, and climatic indices to",Journal Article
+41415951,2024-09-27,2025-02-08,134,CVRP: A rice image dataset with high-quality annotations for image segmentation ,Journal Article
+41415949,2024-09-30,2024-12-12,73,Targeted integrating hyperspectral and metabolomic data with spectral indices an,Journal Article
+41415948,2024-08-28,2025-02-02,158,A deep learning-based micro-CT image analysis pipeline for nondestructive quanti,Journal Article
+41415947,2024-09-15,2024-11-24,70,Pre-symptomatic diagnosis of rice blast and brown spot diseases using chlorophyl,Journal Article
+41415946,2024-08-31,2025-01-15,137,Fitting maximum crown width height of Chinese fir through ensemble learning comb,Journal Article
+41415945,2024-09-18,2025-01-03,107,3D-NOD: 3D new organ detection in plant growth by a spatiotemporal point cloud d,Journal Article
+41415944,2024-06-12,2025-02-16,249,Segmenting vegetation from UAV images via spectral reconstruction in complex fie,Journal Article
+41415943,2024-08-06,2024-12-10,126,Dynamic maize true leaf area index retrieval with KGCNN and TL and integrated 3D,Journal Article

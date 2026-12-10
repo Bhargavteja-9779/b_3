@@ -1,0 +1,32 @@
+# PROGRESS / RESUME FILE (read this first after any restart)
+
+Constraint from user: acceptance (submission->acceptance) <= 72 days max; prefer OUP/Frontiers/Springer/Elsevier/Wiley etc (NOT MDPI); Q1 JCR; high JIF.
+Environment: CPU only (4 cores, 15GB), no GPU. venv at /home/user/venv (pip install of ML stack; torch cpu).
+Reachable: pypi, pytorch cpu, UCI, zenodo, huggingface, openalex, crossref, arxiv, frontiers, springer, nature, openml, physionet.
+Blocked (403/418): sciencedirect, academic.oup.com, ieeexplore, scimago, doaj. JCR site needs login (JIF from publisher pages only).
+
+## Status log (append newest at bottom)
+- [2026-12-09] Session start. Repo empty. Created Target_Journal_Submission/ skeleton.
+- [2026-12-09] ML stack installed in /home/user/venv (torch 2.15 cpu, sklearn, lightgbm, xgboost, statsmodels). Use /home/user/venv/bin/python.
+- [2026-12-09] PHASE 0 journal sweep: built timeline tool (scratchpad j/timeline.py; copy in journal_selection/verification_data/tools). Measures REAL submission->acceptance
+  from PubMed history dates (received/accepted) & Crossref assertions (Springer) for articles pub 2025-01..2026-06.
+  FINDINGS: ALL OUP journals tested median 106-224d (Bioinformatics 157, BiB 127, GigaScience 187, JAMIA 127) -> fail 72d cap.
+  Springer/Nature ML journals median 100-290d -> fail (J Big Data 209, CIS 150, Sci Rep 146, npj DM 148). JKSU-CIS 76d (46%<=72).
+  Frontiers Q1 (2026 JCR via frontiersin.org/about/impact): Plant Sci JIF5.9 med58d 71%<=72; Bioeng Biotech 5.8 med68; Microbiol 5.8 med59;
+  Endocrinol 5.7 med58; Cell Dev Biol 5.3 med58; Pharmacol 5.4 med61; Nutr 5.5 med68; Immunol 7.0 med74; Artif Intell 6.7 Q1 med82(41%<=72) ; Digit Health 5.2 med71.
+  Tentative target: Frontiers in Plant Science (OrigRes <=12000 words; IMRaD; 5-8 keywords; replication note). Sweep3 (Elsevier/JMIR/PLOS/Wiley/plant) pending -> scratchpad j/sweep3.out
+  JCR JIF source = publisher-reported (Frontiers official page, JCR 2025 data released June 2026); JCR itself needs login -> state as "publisher-reported; not independently verified in JCR".
+- [PRIOR ART HIT] Kumar et al. 2026 Front Plant Sci doi:10.3389/fpls.2026.2021142 "Calibrated genomic selection: split-conformal PIs for deep & linear GP in simulated sesame" (pub 2026-11-30).
+  => REJECT topic "conformal intervals for GP" (occupied in target journal, 9 days ago). Only possible residual: real data + shift-aware, thin -> avoid.
+- [2026-12-10] SWEEP3 DONE. Only OUP journals w/ median<=72d: GENETICS (n=237 med69 q25 42 q75 113 q90 156; 52%<=72d; OUP/GSA; JIF 2025=6.5 per OUP About page; Genetics&Heredity rank 19/192 => Q1 by rank (quartile inferred from rank, JCR not directly accessible)) and G3 (med68 but JIF 2.4 rank 107/192 => Q3 -> REJECT).
+  Others all >72d median: Elsevier (CBM 139, AIIM 298, CMPB 163, JBI 146, CSBJ 91, IJMI 92, NeuralNet 218), JMIR 148-187, PLOS CB 198, PLOS One 160, Wiley (Adv Sci 105, PBJ 133, PCE 130, NewPhytol 113), OUP plant (HortRes 134, PlantPhysiol 145, JXB 127), Plant Phenomics 147, BMC Plant Biol 109, TAG 138, Nat Commun 240.
+  Frontiers also: Bioinform 65 (JIF3.6 Q1), Vet Sci 64.
+  CANDIDATE TARGETS: (A) GENETICS (OUP; hybrid OA; sections incl. Statistical Genetics&Genomics, Genomic Prediction; data+code must be in public 3rd-party repo; DAS required) ; (B) Frontiers in Plant Science (fallback; med58, JIF5.9 Q1).
+  Genetics APC unverified (aggregators say ~$3.2-3.4k hybrid OA, optional). Acceptance rate unverified.
+- [2026-12-10] **JOURNAL DECIDED: Frontiers in Plant Science** (JIF 5.9 Q1 publisher-reported; measured med 58d, 71%<=72d). Runner-up GENETICS (OUP; med 69d; JIF 6.5). Docs written in journal_selection/{selected_journal,journal_comparison,journal_verification}.md (+verification_data/).
+- [2026-12-10] **TOPIC DECIDED**: Genomic-distance-matched (NNDM/kNNDM-style) validation to estimate DEPLOYMENT accuracy of genomic prediction vs. random CV / cluster CV / group-CV / CD-PEV theory; ground truth = realized accuracy on held-out deployment scenarios.
+  Datasets (all public): SoyNAM (CRAN SoyNAM_1.6.2, 5546 RILs, 4611 SNP, 40 fam), Rice Diversity 44K (ricediversity.org/data/sets/44kgwas/: Genotypes_PLINK.zip, 34 traits, germplasm.csv), CIMMYT wheat (CRAN BGLR_1.1.4 wheat.RData 599x1279). Optional mice.
+  Prior art to cite/differentiate: Rincent 2017 TAG (CD criteria NAM), Dekkers 2021 GSE, Runcie 2026 bioRxiv (CV overestimates GS value), Milà 2022 MEE (NNDM LOO CV), Linnenbrink 2024 GMD (kNNDM), Wadoux 2021 (spatial CV critique), Kumar 2026 FPS (conformal GS, simulated), Sugiyama 2007 IWCV.
+  REJECTED topics: conformal GP (Kumar 2026 FPS), plant-disease image classification (saturated), generic GP DL benchmark (Agronomy 2026 perspective + many).
+  Helper scripts in scratchpad: oa.py (OpenAlex search), abs.py (abstracts). Data downloads in scratchpad/data (re-download via scripts/download_data.py once written).
+- NEXT: Phase 5-8 (RQs, experimental design doc, leakage audit), then build code at Target_Journal_Submission/code/ (config, src/, run_all.py quick/full).

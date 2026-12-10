@@ -1,0 +1,251 @@
+pmid,received,accepted,days,title,pubtypes
+42475759,2025-12-14,2026-06-05,173,Establishing the robustness metric as a scalable proxy for clinical relevance in,Journal Article
+42425052,2025-12-17,2026-06-11,176,TomoGraphView: 3D medical image classification with omnidirectional slice repres,Journal Article
+42425049,2025-12-02,2026-05-23,172,Deformable image registration for self-supervised cardiac phase detection in car,Journal Article
+42398342,2026-01-12,2026-06-29,168,MBAS2024: A large-scale benchmark for multi-class bi-atrial segmentation in mult,Journal Article
+42398341,2025-09-26,2026-06-25,272,Respiratory motion augmentation for personalized super-resolution (RMApSR) of 3D,Journal Article
+42398340,2025-01-22,2026-06-17,511,"Biom3d, a modular framework to host and develop 3D segmentation methods.",Journal Article
+42391738,2025-11-01,2026-06-21,232,Real-time patient-specific microwave ablation zone prediction via a unified bioh,Journal Article
+42385278,2026-04-07,2026-06-13,67,Generative morphodynamic forecasting enables robust zero-shot volumetric medical,Journal Article
+42372667,2025-12-24,2026-06-19,177,ContiMorph: An unsupervised learning framework for cardiac motion tracking with ,Journal Article
+42372666,2025-11-03,2026-06-22,231,MedP-CLIP: Medical CLIP with region-aware prompt integration.,Journal Article
+42372665,2025-07-10,2026-06-13,338,Multi-organ guided diagnosis of mild cognitive impairment via hierarchical align,Journal Article
+42364292,2025-10-29,2026-06-13,227,SUDA: Simultaneous unsupervised knowledge distillation and adaptation of foundat,Journal Article
+42361771,2025-07-13,2026-06-13,335,Beyond the LUMIR challenge: The pathway to foundational registration models.,Journal Article
+42361770,2025-09-22,2026-05-23,243,Annotation-efficient medical image segmentation via cross-latent graphs and vect,Journal Article
+42349242,2025-07-25,2026-06-02,312,HyperCOCO: Multi-sensory HyperCOgnitive COmputing for learning population level ,Journal Article
+42349241,2026-02-20,2026-06-18,118,PANTHER Challenge Report: Cross-Domain Pancreatic Tumor Segmentation in Magnetic,Journal Article
+42349240,2026-03-06,2026-06-17,103,DGCD-3D: Difference-guided conditional diffusion model for low-field 3D MRI enha,Journal Article
+42341389,2025-11-11,2026-06-16,217,Leveraging modality-guided pre-training for dual-prompt-driven multi-cancer PET-,Journal Article
+42335604,2025-08-15,2026-06-13,302,MICLEAR: Intelligent molecular cytology for intraoperative margin assessment of ,Journal Article
+42335603,2025-08-25,2026-06-13,292,Rethinking the detail-preserved completion of complex tubular structures based o,Journal Article
+42335602,2025-07-17,2026-06-17,335,Accurate full segmentation of organs-at-risk in head and neck cancer based on mu,Journal Article
+42330836,2025-10-26,2026-06-06,223,Adaptive distribution-aware transformer for multi-scale visual representation le,Journal Article
+42330835,2025-05-27,2026-06-05,374,A plug-and-play method for guided multi-contrast MRI reconstruction based on con,Journal Article
+42322802,2025-11-26,2026-06-10,196,LMGDM: A Lesion-aware Mutual Guidance Diffusion Model with attenuation prior con,Journal Article
+42320451,2025-11-10,2026-06-03,205,Reconstructing shared visual experiences from human brain activity across indivi,Journal Article
+42308684,2026-02-08,2026-06-06,118,FlowLet: Conditional 3D brain MRI synthesis using wavelet flow matching.,Journal Article
+42302475,2025-10-02,2026-05-31,241,Adaptive feature unlearning for trustworthy medical imaging privacy.,Journal Article
+42302474,2025-06-10,2026-05-20,344,PIVOTS: Aligning unseen structures using preoperative to intraoperative volume-t,Journal Article
+42296862,2025-11-13,2026-05-30,198,Two-stage robust 3D CTA-2D DSA alignment via vascular-aware rigid and pyramid-ba,Journal Article
+42287840,2025-05-31,2026-06-05,370,A false discovery rate control method using a fully connected hidden Markov rand,Journal Article
+42269199,2025-02-27,2026-05-26,453,A spatiotemporal dependency-aware lightweight CNN-ViT network for 3D MRF with a ,Journal Article
+42269198,2026-02-18,2026-06-02,104,Topology-guided hard example mining for cell detection.,Journal Article
+42269197,2025-12-17,2026-05-31,165,Towards a universal JPEG lossless recompression foundation model for pathology i,Journal Article
+42269196,2025-12-11,2026-06-01,172,ViGNet: A clinical data-supported deep learning approach for NSCLC immunotherapy,Journal Article
+42263498,2026-02-26,2026-05-28,91,Beyond attention heatmaps: How to get better explanations for multiple instance ,Journal Article
+42259178,2025-05-04,2026-05-31,392,From pixels to polygons: A survey of deep learning approaches for medical image-,Journal Article|Systematic Review
+42250383,2025-06-24,2026-05-24,334,AWPAUNet: An advanced surrogate for real-time simultaneous modeling of multiple ,Journal Article
+42242081,2025-08-14,2026-05-23,282,KGT: Knowledge-guided graph transformer for neurodegenerative disease diagnosis ,Journal Article
+42242080,2025-09-07,2026-05-29,264,CardioMorphNet: Cardiac motion prediction using a shape-guided Bayesian recurren,Journal Article
+42263351,2025-11-18,2026-05-20,183,Diffusion-based cross-staining feature transformation for whole slide image anal,"Journal Article|Research Support, Non-U.S. Gov't"
+42235113,2025-12-20,2026-05-18,149,3D craniofacial generative model for surgical planning in mandibular reconstruct,"Journal Article|Research Support, Non-U.S. Gov't"
+42229212,2025-04-05,2026-04-27,387,Autodidactic dense anatomical models.,"Journal Article|Research Support, N.I.H., Extramural"
+42229211,2025-11-09,2026-05-23,195,Adapting SAM to nuclei instance segmentation and classification via Cooperative ,"Journal Article|Research Support, Non-U.S. Gov't"
+42229210,2025-10-05,2026-05-21,228,TD loss: Taylor expansion of Dice loss for robust medical image segmentation.,"Journal Article|Research Support, Non-U.S. Gov't"
+42217335,2025-09-02,2026-05-16,256,From noisy labels to intrinsic structure: A geometric-structural dual-guided fra,"Journal Article|Research Support, Non-U.S. Gov't"
+42214247,2025-06-09,2026-05-23,348,High-fidelity three-dimensional reconstruction of musculoskeletal tissues via di,"Journal Article|Research Support, Non-U.S. Gov't"
+42214246,2025-10-07,2026-05-18,223,ViTAE-HGOT: Vision Transformer-based Autoencoder with Hypergraph Optimal Transpo,"Journal Article|Research Support, Non-U.S. Gov't"
+42208454,2025-09-29,2026-05-18,231,WBCAtt+: Fine-grained pixel-level morphological annotations for white blood cell,"Journal Article|Research Support, Non-U.S. Gov't"
+42191418,2025-12-03,2026-05-10,158,MRIgRT real-time target tracking: TrackRAD2025 challenge report.,"Journal Article|Research Support, Non-U.S. Gov't"
+42191417,2025-11-08,2026-05-17,190,NeuralBoneReg: An instance-specific label-free point cloud-based method for mult,"Journal Article|Research Support, Non-U.S. Gov't"
+42184597,2025-12-03,2026-05-16,164,Spatio-temporal reconstruction of early brain developmental trajectories via sel,"Journal Article|Research Support, Non-U.S. Gov't"
+42176461,2025-06-17,2026-04-20,307,MoHD: Multi-mOdal survival prediction through Hierarchical Decoupling of whole-s,"Journal Article|Research Support, Non-U.S. Gov't"
+42172939,2025-11-10,2026-05-16,187,Electrophysiologically-informed digital twins for atrial fibrillation.,"Journal Article|Research Support, Non-U.S. Gov't"
+42172938,2025-03-24,2026-05-13,415,Clinical knowledge constrained multi-task learning framework for breast cancer d,"Journal Article|Research Support, Non-U.S. Gov't"
+42172937,2025-07-15,2026-04-23,282,MADCrowner: Margin Aware Dental Crown design with template deformation and refin,"Journal Article|Research Support, Non-U.S. Gov't"
+42172936,2025-06-27,2026-05-08,315,CLIS: Causality-inspired Longitudinal Image Synthesis and its application to Alz,"Journal Article|Research Support, Non-U.S. Gov't"
+42166865,2025-12-17,2026-05-10,144,AsyCMST: Asymmetric cross-modal spatio-temporal learning for multimodal ultrasou,"Journal Article|Research Support, Non-U.S. Gov't"
+42155271,2025-11-28,2026-04-27,150,Simultaneous multi-slice Cardiac Diffusion Tensor Imaging with variable CAIPIRIN,"Journal Article|Research Support, Non-U.S. Gov't"
+42143993,2025-10-01,2026-05-10,221,STAGE challenge: Structural-Functional Transition in Glaucoma Assessment.,"Journal Article|Research Support, Non-U.S. Gov't"
+42142513,2024-11-01,2026-04-27,542,Effective registration-free dual-phase segmentation for pancreas and pancreatic ,"Journal Article|Research Support, Non-U.S. Gov't"
+42140102,2025-08-19,2026-04-28,252,Low-complexity reconstruction of low-dose spectral CT via double low-rank tensor,"Journal Article|Research Support, Non-U.S. Gov't"
+42140101,2025-11-10,2026-05-08,179,Rank-aware agglomeration of foundation models for immunohistochemistry image cel,"Journal Article|Research Support, Non-U.S. Gov't"
+42134284,2025-02-23,2026-05-04,435,VQ-DoseNet: A vector quantized model for stochastic radiotherapy dose prediction,"Journal Article|Research Support, Non-U.S. Gov't"
+42134283,2025-11-03,2026-05-04,182,Continuous-time causal distribution learning with identifiability for brain dyna,"Journal Article|Research Support, Non-U.S. Gov't"
+42114199,2026-01-27,2026-05-02,95,SegRap2025: A benchmark of gross tumor volume and lymph node clinical target vol,"Journal Article|Research Support, Non-U.S. Gov't"
+42107353,2025-08-13,2026-04-21,251,No modality left behind: Adapting to missing modalities via knowledge distillati,"Journal Article|Research Support, Non-U.S. Gov't"
+42102640,2025-12-27,2026-04-20,114,Multi-structure segmentation in CBCT volumes: The ToothFairy2 challenge.,"Journal Article|Research Support, Non-U.S. Gov't"
+42096955,2024-12-20,2026-04-27,493,Unsupervised single-domain generalization for tissue classification via progress,"Journal Article|Research Support, Non-U.S. Gov't"
+42096954,2025-09-04,2026-05-03,241,Disentangled generative uncertainty-aware multi-modal diffusion segmentation of ,"Journal Article|Research Support, Non-U.S. Gov't"
+42091036,2025-07-09,2026-04-20,285,Adversarial-consistency enhanced implicit segmentation field for weakly supervis,"Journal Article|Research Support, Non-U.S. Gov't"
+42091035,2024-11-13,2026-04-25,528,BundleWarp: Enhancing white matter tractometry and morphometry with precise neur,"Journal Article|Research Support, N.I.H., Extramural"
+42085921,2025-11-19,2026-04-20,152,E,"Journal Article|Research Support, Non-U.S. Gov't"
+42085920,2026-01-24,2026-04-28,94,Medical hierarchical image classification via dual-geometry image-text learning.,Journal Article
+42066424,2025-08-21,2026-04-10,232,Decoding the surgical scene: A scoping review of scene graphs in surgery.,"Journal Article|Scoping Review|Research Support, Non-U.S. Gov't"
+42061118,2025-02-06,2026-04-08,426,Future cardiovascular events prediction from invasive coronary angiography: A gr,"Journal Article|Research Support, Non-U.S. Gov't"
+42054886,2025-03-04,2026-04-16,408,Advancing federated semi-supervised medical image segmentation: A duo of interac,"Journal Article|Research Support, Non-U.S. Gov't"
+42054885,2025-10-29,2026-04-17,170,Calibration-free 3D-2D surface registration for image guided intervention.,"Journal Article|Research Support, Non-U.S. Gov't"
+42048960,2025-09-23,2026-04-17,206,YoloSeg: You only label once for medical image segmentation.,"Journal Article|Research Support, Non-U.S. Gov't"
+42048959,2025-11-03,2026-04-20,168,Diffusion-based generative fiber orientation restoration from severe signal loss,"Journal Article|Research Support, N.I.H., Extramural"
+42048958,2025-11-05,2026-04-23,169,GiTNet: A graph-based trajectory-informed network for gaze-supervised medical im,"Journal Article|Research Support, Non-U.S. Gov't"
+42048957,2024-08-20,2026-04-14,602,FKDNuSeg: Flawless knowledge distillation for lightweight and fast nuclei instan,"Journal Article|Research Support, Non-U.S. Gov't"
+42035561,2025-11-11,2026-04-20,160,Learning dual-scale context with overlap awareness for keypoint-driven partial-o,"Journal Article|Research Support, Non-U.S. Gov't"
+42035560,2025-08-12,2026-04-20,251,From structural complexity to causal representation: A dynamic fractal-attention,"Journal Article|Research Support, Non-U.S. Gov't"
+42035559,2025-10-02,2026-04-13,193,BundleParc: Consistent white matter bundle parcellation without tractography.,"Journal Article|Research Support, Non-U.S. Gov't"
+42030629,2025-10-16,2026-04-13,179,3D vessel reconstruction from sparse-view dynamic DSA images via vessel probabil,"Journal Article|Research Support, Non-U.S. Gov't"
+42030628,2025-01-13,2026-04-20,462,FedSemiDG: Domain generalized federated semi-supervised medical image segmentati,"Journal Article|Research Support, Non-U.S. Gov't"
+42025031,2025-09-09,2026-04-12,215,ISDR-Net: Interpretable Self-Supervised Differentiable Rendering Network for mon,"Journal Article|Research Support, Non-U.S. Gov't"
+42025030,2025-10-30,2026-04-12,164,X2Shape: CT-free 3D multi-organ reconstruction with biplanar X-rays.,"Journal Article|Research Support, Non-U.S. Gov't"
+42025029,2025-10-10,2026-04-07,179,ZScribbleSeg: A comprehensive segmentation framework with modeling of efficient ,"Journal Article|Research Support, Non-U.S. Gov't"
+42013616,2025-12-04,2026-04-07,124,SPACT: A clustering-driven multi-modal framework for survival prediction using g,"Journal Article|Research Support, Non-U.S. Gov't"
+42013615,2025-09-24,2026-04-15,203,UniSurf: Universal lifespan cortical surface reconstruction.,"Journal Article|Research Support, Non-U.S. Gov't"
+42013614,2025-09-01,2026-03-30,210,A hierarchical prompt and prototype learning framework for brain disorder classi,"Journal Article|Research Support, Non-U.S. Gov't"
+42001680,2025-09-25,2026-04-10,197,M2OTCA: Multiple-magnification optimal transport-based cross-attention learning ,"Journal Article|Research Support, Non-U.S. Gov't"
+42000691,2025-06-26,2026-03-30,277,Advancing radiograph representation learning via cascading graph alignment for v,Journal Article
+42000690,2025-08-31,2026-04-13,225,Multimodal structure-guided diffusion model for Magnetic Particle Imaging recons,"Journal Article|Research Support, Non-U.S. Gov't"
+41997087,2024-04-30,2026-04-07,707,A review of deep learning-based Unsupervised Anomaly Detection in brain MRI.,"Journal Article|Review|Research Support, Non-U.S. Gov't"
+41997086,2025-11-02,2026-04-09,158,Geo-Mamba: Geometry-informed state-space learning of functional brain organizati,"Journal Article|Research Support, Non-U.S. Gov't"
+42128594,,,,"Expression of concern ""Accelerating cardiac radial-MRI: Fully polar based techni",Journal Article|Expression of Concern
+41990528,2024-12-17,2026-04-07,476,Read like a radiologist: Efficient vision-language model for 3D medical imaging ,"Journal Article|Research Support, Non-U.S. Gov't"
+41980302,2025-07-30,2026-04-08,252,SSMamba: A self-supervised hybrid state space model for pathological image class,"Journal Article|Research Support, Non-U.S. Gov't"
+41967143,2025-05-17,2026-04-07,325,Fine-grained and multi-pattern anti-nuclear antibody recognition: A new dataset ,Journal Article
+41967142,2025-06-03,2026-04-06,307,Incorporating modality-specific intensity prior as text prompt for multimodal my,"Journal Article|Research Support, Non-U.S. Gov't"
+41965169,2025-05-29,2026-03-20,295,Neural implicit heart coordinates: 3D cardiac shape reconstruction from sparse s,"Journal Article|Research Support, Non-U.S. Gov't"
+41965168,2024-12-14,2026-03-30,471,Towards generalizable pathology reports via a multimodal LLM with the multicente,"Journal Article|Multicenter Study|Research Support, Non-U.S. Gov't"
+41965167,2025-05-13,2026-03-30,321,MorphoNet: Morphological sub-region-based structure learning for WSI analysis.,"Journal Article|Research Support, Non-U.S. Gov't"
+41965166,2024-01-09,2026-03-30,811,UniPET: A universal network for high-quality PET image denoising across varied d,"Journal Article|Research Support, Non-U.S. Gov't"
+41965165,2024-10-09,2026-04-05,543,VCC-DSA: A novel vascular consistency constrained DSA imaging model for motion a,"Journal Article|Research Support, Non-U.S. Gov't"
+41955906,2025-11-16,2026-03-28,132,OphMatcher: Uncertainty-aware self-training on ophthalmic surgical videos for an,"Journal Article|Research Support, Non-U.S. Gov't"
+41955905,2025-04-18,2026-04-06,353,Point2SSM++: Self-supervised learning of anatomical shape models from point clou,"Journal Article|Research Support, N.I.H., Extramural"
+41955904,2025-06-02,2026-03-30,301,Learning with less supervision: A survey of label-efficient learning for medical,"Journal Article|Review|Research Support, Non-U.S. Gov't"
+41950543,2024-08-08,2026-03-31,600,Foundational model-based geometric consistency monocular depth estimation framew,"Journal Article|Research Support, Non-U.S. Gov't"
+41946234,2025-09-08,2026-03-29,202,PRIME: Phase reversed interleaved multi-Echo acquisition enables highly accelera,"Journal Article|Research Support, N.I.H., Extramural|Research Support, Non-U.S. Gov't"
+41946233,2025-02-18,2026-03-30,405,Prediction of post-stroke brain swelling using biomechanical modelling and deep ,Journal Article
+41946232,2024-11-02,2026-03-14,497,OOD-SEG: Exploiting out-of-distribution detection techniques for learning image ,"Journal Article|Research Support, Non-U.S. Gov't"
+41946231,2025-10-26,2026-03-30,155,NeuroGT: Biophysically grounded graph transformers for self-supervised represent,"Journal Article|Research Support, Non-U.S. Gov't"
+41936201,2025-07-01,2026-03-30,272,"Harmonization in magnetic resonance imaging: A survey of acquisition, image-leve","Journal Article|Review|Research Support, N.I.H., Extramural"
+41934741,2025-08-08,2026-04-01,236,Predicting neoadjuvant therapy response in breast cancer from preoperative biops,"Journal Article|Research Support, Non-U.S. Gov't"
+41934740,2025-07-25,2026-03-24,242,Ultrasound Localization Microscopy Learned from power doppler by uncertainty fre,"Journal Article|Research Support, Non-U.S. Gov't"
+41932134,2025-10-04,2026-03-12,159,Functional imaging constrained diffusion for brain PET synthesis from structural,Journal Article
+41932133,2025-08-05,2026-03-16,223,GCN combined with snake convolution for enhanced topological perception in throm,Journal Article
+41930496,2025-08-09,2026-03-09,212,Dose-aware diffusion model for 3D PET image denoising: Multi-institutional valid,"Journal Article|Multicenter Study|Validation Study|Research Support, N.I.H., Extramural"
+41921260,2025-03-13,2026-03-23,375,A speech-to-video synthesis approach using spatio-temporal diffusion for vocal t,"Journal Article|Research Support, N.I.H., Extramural|Research Support, Non-U.S. Gov't"
+41921259,2025-09-10,2026-03-24,195,DDS-UDA: Dual-domain synergy for unsupervised domain adaptation in joint segment,"Journal Article|Research Support, N.I.H., Extramural|Research Support, Non-U.S. Gov't"
+41921258,2025-01-13,2026-03-13,424,MOTDNet: Multi organ task decoupling network for cell segmentation.,"Journal Article|Research Support, Non-U.S. Gov't"
+41916103,2025-07-29,2026-03-14,228,SEQUAL: Self-refining and effective querying active learning with pseudo label d,"Journal Article|Research Support, Non-U.S. Gov't"
+41903259,2025-04-15,2026-03-18,337,ViFIT-assisted histopathology: From H&E style standardization to virtual fiber i,"Journal Article|Research Support, Non-U.S. Gov't"
+41903258,2025-09-23,2026-03-10,168,Clinical priors-inspired privileged knowledge distillation for reliable pancreat,"Journal Article|Research Support, Non-U.S. Gov't"
+41895183,2025-07-02,2026-03-09,250,PASS-Tr: PAtch-wise swin slice attention to leverage generalization of 2D large ,"Journal Article|Research Support, Non-U.S. Gov't"
+41889036,2024-10-15,2026-03-14,515,SparseXMIL: Leveraging sparse convolutions for context-aware and memory-efficien,"Journal Article|Research Support, Non-U.S. Gov't"
+41865530,2025-07-15,2026-03-11,239,Beyond benchmarks of IUGC: Rethinking requirements of deep learning method for i,"Journal Article|Research Support, Non-U.S. Gov't"
+41865529,2025-04-10,2026-03-09,333,Translating MRI to PET through conditional diffusion models with enhanced pathol,"Journal Article|Research Support, Non-U.S. Gov't"
+41855719,2025-09-21,2026-03-03,163,FreqConvMamba: Frequency-guided hierarchical hybrid SSM-CNN for medical image se,"Journal Article|Research Support, Non-U.S. Gov't"
+41849943,2025-04-01,2026-02-23,328,Quantification of thyroid nodules in multiple ultrasonography systems.,"Journal Article|Research Support, Non-U.S. Gov't"
+41849942,2025-10-27,2026-03-09,133,ACE-ProtoNet: Adaptive covariance eigen-gate and uncertainty-aware prototype lea,"Journal Article|Research Support, Non-U.S. Gov't"
+41849941,2025-07-02,2026-03-01,242,PTCMIL: multiple instance learning via prompt token clustering for whole slide i,"Journal Article|Research Support, Non-U.S. Gov't"
+41849940,2024-12-13,2026-03-09,451,Establishing a relationship between iron-based blood measures and structural bra,"Journal Article|Research Support, Non-U.S. Gov't"
+41846147,2025-07-19,2026-03-09,233,Eliminating domain-related confounding factors in cross-domain one-shot medical ,"Journal Article|Research Support, Non-U.S. Gov't"
+41846146,2024-12-16,2026-03-09,448,PCa-Mamba: Spatiotemporal state space models for prostate cancer detection in mu,"Journal Article|Research Support, N.I.H., Extramural"
+41846145,2025-04-09,2026-03-07,332,MG-3D: Multi-grained knowledge-enhanced vision-language pre-training for 3D medi,"Journal Article|Research Support, Non-U.S. Gov't"
+41833171,2025-07-21,2026-03-09,231,Memory like the human brain: A framework for decoding multimodal learning of bra,"Journal Article|Research Support, Non-U.S. Gov't"
+41833170,2024-02-22,2026-03-09,746,Explicable intensity-aware 3D cerebrovascular segmentation with planar represent,"Journal Article|Research Support, Non-U.S. Gov't"
+41831268,2025-08-19,2026-02-23,188,HOI-brain: A novel multi-channel transformers framework for brain disorder diagn,"Journal Article|Research Support, Non-U.S. Gov't"
+41830658,2025-12-05,2026-03-01,86,MedSapiens: Taking a pose to rethink medical imaging landmark detection.,"Journal Article|Research Support, Non-U.S. Gov't"
+41825197,2024-03-13,2026-02-16,705,Two -stage contrastive learning framework for vertebral compression fracture scr,"Journal Article|Research Support, Non-U.S. Gov't"
+41818863,2024-09-03,2026-02-15,530,Explicit differentiable slicing and global deformation for cardiac mesh reconstr,"Journal Article|Research Support, Non-U.S. Gov't"
+41818862,2025-12-01,2026-03-02,91,Artificial intelligence in microscopic hair imaging for scalp disorders: From im,"Journal Article|Review|Research Support, Non-U.S. Gov't"
+41812368,2025-06-26,2026-02-26,245,AMA-SAM: Adversarial multi-Domain alignment of segment anything model for high-F,Journal Article
+41806470,2025-11-04,2026-03-02,118,A content-aware variable-rate framework for pathology learned image compression ,"Journal Article|Research Support, Non-U.S. Gov't"
+41802384,2025-08-13,2026-03-01,200,FADFNet: A fine-tunable and adaptive decomposition-fusion network for cross-data,"Journal Article|Research Support, Non-U.S. Gov't"
+41797202,2025-06-24,2026-03-01,250,PHIVE: A physics-informed variational encoder enables rapid spectral fitting of ,"Journal Article|Research Support, Non-U.S. Gov't"
+41793845,2025-07-23,2026-02-27,219,Multimodal medical endoscopic image analysis via progressive disentangle-aware c,"Journal Article|Research Support, Non-U.S. Gov't"
+41793844,2024-11-02,2026-02-16,471,Efficient self-supervised Barlow Twins from limited tissue slide cohorts for col,"Journal Article|Research Support, Non-U.S. Gov't"
+41780319,2025-10-22,2026-02-23,124,Enhancing feature fusion of U-like networks with dynamic skip connections.,"Journal Article|Research Support, Non-U.S. Gov't"
+41775138,2025-04-14,2026-02-23,315,PH2ST: Prompt-guided hypergraph learning for spatial transcriptomics prediction ,"Journal Article|Research Support, Non-U.S. Gov't"
+41771198,2025-08-21,2026-02-23,186,Robust fine-grained echocardiographic view classification with supervised contra,"Journal Article|Research Support, Non-U.S. Gov't"
+41762944,2025-09-16,2026-02-20,157,Dual selective gleason pattern-aware multiple instance learning with uncertainty,"Journal Article|Research Support, Non-U.S. Gov't"
+41747528,2025-07-05,2026-02-16,226,BCIRT: Backscattering-corrected implicit representation tomography.,"Journal Article|Research Support, Non-U.S. Gov't"
+41747527,2025-08-02,2026-02-13,195,Enhancing uncertainty assessment in dynamic PET imaging with residual permutatio,"Journal Article|Research Support, Non-U.S. Gov't"
+41747526,2025-06-04,2026-02-16,257,Unsupervised domain adaptation for medical image segmentation using adaptogen-pe,"Journal Article|Research Support, Non-U.S. Gov't"
+41747525,2025-03-30,2026-02-09,316,Incorporating global-local tissue changes to predict future breast cancer from l,"Journal Article|Research Support, Non-U.S. Gov't"
+41740303,2025-07-16,2026-02-05,204,MICCAI STS 2024 challenge: Semi-supervised instance-level tooth segmentation in ,"Journal Article|Research Support, Non-U.S. Gov't"
+41724054,2025-11-28,2026-02-16,80,DSFNet: Dual-source and spatiotemporal-feature fusion network for bedside diagno,"Journal Article|Research Support, Non-U.S. Gov't"
+41724053,2025-11-10,2026-02-14,96,Context-enriched contrastive auto-encoder with topology learning for medical hyp,"Journal Article|Research Support, Non-U.S. Gov't"
+41719834,2025-08-16,2026-02-09,177,4D monocular surgical reconstruction under arbitrary camera motions.,"Journal Article|Research Support, Non-U.S. Gov't"
+41719833,2025-09-03,2026-02-04,154,SurgLaVi: Large-scale hierarchical dataset for surgical vision-language represen,Journal Article
+41719832,2025-06-30,2026-02-02,217,SAM-driven cross prompting with adaptive sampling consistency for semi-supervise,"Journal Article|Research Support, Non-U.S. Gov't"
+41707469,2025-09-09,2026-02-09,153,Cellflow: Advancing pathological image augmentation from spatial views to tempor,"Journal Article|Research Support, Non-U.S. Gov't"
+41707468,2025-08-16,2026-02-09,177,Neurobridge: Bridging functional and structural brain networks via neural coupli,"Journal Article|Research Support, Non-U.S. Gov't"
+41707467,2025-04-03,2026-02-09,312,Generative data-engine foundation model for universal few-shot 2D vascular image,"Journal Article|Research Support, Non-U.S. Gov't"
+41702180,2025-09-16,2026-01-28,134,Asymmetric fiber orientation distribution estimation via unsupervised deep learn,"Journal Article|Research Support, Non-U.S. Gov't"
+41702179,2024-07-10,2026-02-07,577,Deformation-Recovery diffusion model (DRDM): Instance deformation for image mani,Journal Article
+41702178,2025-06-28,2026-02-09,226,"Vision foundation model for 3D magnetic resonance imaging segmentation, classifi","Journal Article|Research Support, N.I.H., Extramural"
+41702177,2025-05-22,2026-02-09,263,A hypergraph-based model for tumor prognosis using local and global information ,"Journal Article|Research Support, Non-U.S. Gov't"
+41702176,2025-09-08,2026-02-09,154,Quality-label-free fetal brain MRI quality control based on image orientation re,"Journal Article|Research Support, Non-U.S. Gov't"
+41691917,2025-10-22,2026-01-21,91,Channel-wise joint disentanglement representation learning for B-mode and super-,"Journal Article|Research Support, Non-U.S. Gov't"
+41691916,2025-05-07,2026-02-04,273,"An efficient, scalable, and adaptable plug-and-play temporal attention module fo","Journal Article|Research Support, Non-U.S. Gov't"
+41689982,2025-10-15,2026-02-08,116,Artifact-suppressed 3D retinal microvascular segmentation via multi-scale topolo,"Journal Article|Research Support, Non-U.S. Gov't"
+41689981,2025-08-31,2026-01-31,153,Diversity-driven MG-MAE: Multi-granularity representation learning for non-salie,"Journal Article|Research Support, Non-U.S. Gov't"
+41687411,2025-03-10,2026-02-02,329,Physics-informed graph neural networks for flow field estimation in carotid arte,"Journal Article|Research Support, Non-U.S. Gov't"
+41679076,2025-01-24,2026-01-31,372,Slot-BERT: Self-supervised object discovery in surgical video.,"Journal Article|Research Support, Non-U.S. Gov't"
+41653532,2025-07-22,2026-01-30,192,WSISum: WSI summarization via dual-level semantic reconstruction.,"Journal Article|Research Support, Non-U.S. Gov't"
+41650794,2025-03-16,2026-01-24,314,Revisiting lesion tracking in 3D total body photography.,"Journal Article|Research Support, U.S. Gov't, Non-P.H.S.|Research Support, N.I.H., Intramural"
+41650793,2025-09-18,2026-01-27,131,DDTracking: A diffusion model-based deep generative framework with local-global ,"Journal Article|Research Support, Non-U.S. Gov't"
+41643362,2025-06-24,2026-01-27,217,Multimodal sparse fusion transformer network with spatio-temporal decoupling for,"Journal Article|Research Support, Non-U.S. Gov't"
+41638061,2025-05-27,2026-01-28,246,ESM-AnatTractNet: Advanced deep learning model of true positive eloquent white m,"Journal Article|Research Support, N.I.H., Extramural"
+41633130,2024-08-13,2026-01-22,527,Towards boundary confusion for volumetric medical image segmentation.,"Journal Article|Research Support, Non-U.S. Gov't"
+41633129,2025-07-15,2026-01-24,193,A navigation-guided 3D breast ultrasound scanning and reconstruction system for ,"Journal Article|Research Support, Non-U.S. Gov't"
+41621207,2025-04-21,2026-01-22,276,MADAT: Missing-aware dynamic adaptive transformer model for medical prognosis pr,"Journal Article|Research Support, Non-U.S. Gov't"
+41619503,2025-02-26,2026-01-16,324,Reliable uncertainty quantification for 2D/3D anatomical landmark localization u,"Journal Article|Research Support, Non-U.S. Gov't"
+41619502,2025-04-11,2026-01-22,286,Fundus image quality assessment in retinopathy of prematurity via multi-label gr,"Journal Article|Research Support, Non-U.S. Gov't"
+41619501,2025-10-19,2026-01-24,97,DPFR: Semi-supervised gland segmentation via density perturbation and feature re,"Journal Article|Research Support, Non-U.S. Gov't"
+41616643,2025-04-03,2026-01-20,292,Anatomy-guided prompting with cross-modal self-alignment for whole-body PET-CT b,"Journal Article|Research Support, Non-U.S. Gov't"
+41616642,2025-04-03,2026-01-24,296,MIL-Adapter: Coupling multiple instance learning and vision-language adapters fo,"Journal Article|Research Support, Non-U.S. Gov't"
+41616641,2025-07-31,2026-01-09,162,Robust non-rigid image-to-patient registration for contactless dynamic thoracic ,"Journal Article|Research Support, Non-U.S. Gov't"
+41610784,2025-05-08,2026-01-09,246,Fréchet radiomic distance (FRD): A versatile metric for comparing medical imagin,"Journal Article|Research Support, Non-U.S. Gov't|Research Support, N.I.H., Extramural"
+41610783,2025-05-28,2026-01-09,226,Generating synthetic MRI scans for improving Alzheimer's disease diagnosis.,"Journal Article|Research Support, Non-U.S. Gov't"
+41604896,2024-05-02,2025-11-30,577,AtlasMorph: Learning conditional deformable templates for brain MRI.,"Journal Article|Research Support, U.S. Gov't, Non-P.H.S.|Research Support, N.I.H., Extramural"
+41604895,2024-06-07,2026-01-06,578,Knowledge-guided multi-geometric window transformer for cardiac cine MRI reconst,"Journal Article|Research Support, Non-U.S. Gov't"
+41604894,2025-10-31,2026-01-22,83,IUGC: A benchmark of landmark detection in end-to-end intrapartum ultrasound bio,"Journal Article|Research Support, Non-U.S. Gov't"
+41579487,2025-01-23,2026-01-16,358,Hippocampal surface morphological variation-based genome-wide association analys,"Journal Article|Research Support, Non-U.S. Gov't"
+41579486,2025-06-23,2026-01-16,207,VHU-Net: Variational hadamard U-Net for body MRI bias field correction.,"Journal Article|Research Support, N.I.H., Extramural"
+41576825,2025-08-11,2026-01-09,151,CATERPillar: a flexible framework for generating white matter numerical substrat,"Journal Article|Research Support, Non-U.S. Gov't"
+41576824,2024-08-12,2026-01-11,517,Transfer learning from 2D natural images to 4D fMRI brain images via geometric m,"Journal Article|Research Support, Non-U.S. Gov't"
+41570473,2025-03-17,2026-01-16,305,UNISELF: A unified network with instance normalization and self-ensembled lesion,"Journal Article|Research Support, N.I.H., Intramural|Research Support, U.S. Gov't, Non-P.H.S.|Research Support, N.I.H., Extramural"
+41564638,2025-08-23,2026-01-08,138,C2HFusion: Clinical context-driven hierarchical fusion of multimodal data for pe,"Journal Article|Research Support, Non-U.S. Gov't"
+41564637,2025-05-07,2026-01-09,247,Advances in automated fetal brain MRI segmentation and biometry: Insights from t,"Journal Article|Research Support, Non-U.S. Gov't"
+41564636,2025-04-19,2025-11-20,215,Quasi-multimodal-based pathophysiological feature learning for retinal disease d,"Journal Article|Research Support, Non-U.S. Gov't"
+41564635,2024-07-12,2026-01-15,552,AEM: An interpretable multi-task multi-modal framework for cardiac disease predi,"Journal Article|Research Support, Non-U.S. Gov't"
+41564634,2025-05-19,2026-01-14,240,Rethinking fairness in medical imaging: Maximizing group-specific performance wi,"Journal Article|Research Support, U.S. Gov't, Non-P.H.S.|Research Support, N.I.H., Extramural"
+41564633,2025-07-22,2026-01-09,171,"Comparative validation of surgical phase recognition, instrument keypoint estima","Journal Article|Comparative Study|Validation Study|Research Support, Non-U.S. Gov't"
+41564632,2025-05-07,2026-01-09,247,Predicting diabetic macular edema treatment responses using OCT: Dataset and met,"Journal Article|Research Support, Non-U.S. Gov't"
+41564631,2025-03-12,2026-01-09,303,Depth-induced prompt learning for laparoscopic liver landmark detection.,"Journal Article|Research Support, Non-U.S. Gov't"
+41558246,2025-01-23,2026-01-09,351,U,"Journal Article|Research Support, Non-U.S. Gov't"
+41548463,2025-06-14,2026-01-05,205,MegaSeg: Towards scalable semantic segmentation for megapixel images.,"Journal Article|Research Support, Non-U.S. Gov't"
+41547064,2025-06-17,2026-01-09,206,Unlocking 2D/3D+T myocardial mechanics from cine MRI: a mechanically regularized,"Journal Article|Research Support, Non-U.S. Gov't"
+41544325,2025-06-30,2026-01-05,189,Rapid spatio-temporal MR fingerprinting using physics-informed implicit neural r,"Journal Article|Research Support, Non-U.S. Gov't"
+41544324,2025-06-28,2026-01-05,191,Facial appearance prediction for orthognathic surgery with diffusion models.,"Journal Article|Research Support, N.I.H., Extramural"
+41538951,2025-01-17,2026-01-09,357,UTMorph: A hybrid CNN-transformer network for weakly-supervised multimodal image,"Journal Article|Research Support, Non-U.S. Gov't"
+41534153,2025-05-06,2026-01-05,244,Latent diffusion autoencoders: Toward efficient and meaningful unsupervised repr,"Journal Article|Research Support, Non-U.S. Gov't"
+41529560,2025-09-24,2025-12-31,98,NeuroDetour: A neural pathway transformer for uncovering structural-functional c,"Journal Article|Research Support, N.I.H., Extramural"
+41520605,2025-03-11,2025-12-06,270,SupReMix: Supervised contrastive learning for medical imaging regression with mi,Journal Article
+41518764,2023-09-14,2025-12-13,821,DTG: Dual transformers-based generative adversarial networks for retinal 2D/3D O,Journal Article
+41518763,2024-07-16,2025-12-26,528,UDV-Net: A hybrid CNN and transformer vein segmentation network with vascular pr,"Journal Article|Research Support, Non-U.S. Gov't"
+41506054,2025-08-03,2025-12-29,148,DVAP-Reg: Dual-view anatomical prior-driven cross-dimensional registration for s,"Journal Article|Research Support, Non-U.S. Gov't"
+41500063,2025-06-27,2025-12-23,179,STCMT-Net: A spatiotemporal consistency motion transfer network for enhancing ca,"Journal Article|Research Support, Non-U.S. Gov't"
+41494314,2024-10-01,2025-12-26,451,FDA-Recon: Feature and data alignment reconstruction for sparse-view CBCT.,"Journal Article|Research Support, Non-U.S. Gov't"
+41494313,2025-01-15,2025-12-23,342,Multi-cancer framework with cancer-aware attention and adversarial mutual-inform,Journal Article
+41494312,2025-07-17,2025-12-22,158,Spatial-frequency dual-constrained Mamba diffusion model for cross-modal generat,"Journal Article|Research Support, Non-U.S. Gov't"
+41478083,2025-04-09,2025-12-19,254,Unsupervised anomaly detection in brain MRI via disentangled anatomy learning.,"Journal Article|Research Support, Non-U.S. Gov't"
+41468639,2025-10-14,2025-12-17,64,Segmentation-enhanced multi-scale deep hashing for chest X-ray image retrieval.,"Journal Article|Research Support, N.I.H., Extramural"
+41468638,2025-11-07,2025-12-19,42,DFuse-Net: Disentangled feature fusion with uncertainty-aware learning for relia,"Journal Article|Research Support, Non-U.S. Gov't"
+41468637,2025-01-07,2025-12-19,346,MPLDM: Multi-modal prosthetic loosening diagnostic model for total hip arthropla,"Journal Article|Research Support, Non-U.S. Gov't"
+41468636,2025-05-05,2025-12-17,226,GloW-VSNet: A scribble-based weakly supervised framework for global-view vitilig,"Journal Article|Research Support, Non-U.S. Gov't"
+41468635,2025-02-02,2025-12-21,322,Non-contrast CT esophageal varices grading through clinical prior-enhanced multi,"Journal Article|Research Support, Non-U.S. Gov't"
+41456554,2025-01-24,2025-12-14,324,Interpretable classification of endomicroscopic brain data via saliency consiste,Journal Article
+41455219,2025-06-06,2025-12-17,194,CHAP: Channel-spatial hierarchical adversarial perturbation for semi-supervised ,"Journal Article|Research Support, Non-U.S. Gov't"
+41435447,2023-11-05,2025-12-14,770,Template-guided reconstruction of pulmonary segments with neural implicit functi,"Journal Article|Research Support, Non-U.S. Gov't"
+41429081,2025-05-15,2025-12-11,210,Complex wavelet-based Transformer for neurodevelopmental disorder diagnosis via ,"Journal Article|Research Support, Non-U.S. Gov't"
+41421267,2025-07-24,2025-11-16,115,Extreme cardiac MRI analysis under respiratory motion: Results of the CMRxMotion,Journal Article
+41421266,2024-09-29,2025-12-06,433,CLIP-Guided Generative network for pathology nuclei image augmentation.,"Journal Article|Research Support, Non-U.S. Gov't"
+41421265,2024-12-05,2025-11-30,360,Unsupervised anomaly detection in medical imaging using aggregated normative dif,"Journal Article|Research Support, Non-U.S. Gov't"
+41412023,2025-04-25,2025-12-06,225,Reason like a radiologist: Chain-of-thought and reinforcement learning for verif,Journal Article
+41412022,2025-06-17,2025-12-06,172,Segmentation of the right ventricular myocardial infarction in multi-centre card,"Journal Article|Multicenter Study|Research Support, Non-U.S. Gov't"
+41412021,2025-04-06,2025-12-09,247,BIASNet: A bidirectional feature alignment and semantics-guided network for weak,"Journal Article|Research Support, Non-U.S. Gov't"
+41412020,2024-12-14,2025-11-14,335,A Multi-instance Learning Network with Prototype-instance Adversarial Contrastiv,"Journal Article|Research Support, Non-U.S. Gov't"
+41406672,2024-10-29,2025-12-05,402,SAM-Swin: SAM-driven dual-swin transformers with adaptive lesion enhancement for,"Journal Article|Research Support, Non-U.S. Gov't"
+41406671,2024-08-26,2025-12-05,466,CIA-net: Cross-modality interaction and aggregation network for ovarian tumor se,"Journal Article|Research Support, Non-U.S. Gov't"
+41401638,2025-07-10,2025-12-06,149,MIRAGE: Medical image-text pre-training for robustness against noisy environment,"Journal Article|Research Support, Non-U.S. Gov't"
+41401637,2025-03-15,2025-11-26,256,GEM-pRF: GPU-empowered mapping of population receptive fields for large-scale fM,"Journal Article|Research Support, Non-U.S. Gov't"
+41401636,2025-01-15,2025-12-04,323,Immunocto: A massive immune cell database auto-generated for histopathology.,"Journal Article|Research Support, Non-U.S. Gov't"

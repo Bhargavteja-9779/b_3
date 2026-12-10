@@ -1,0 +1,94 @@
+pmid,received,accepted,days,title,pubtypes
+43156670,2026-07-30,2026-11-03,96,Participant identity and evaluation leakage in EEG-based emotion recognition.,Journal Article
+43141328,2026-04-17,2026-08-11,116,Extending the NeuroML ontology with EDEN to support modern experiments.,Journal Article
+43094887,2026-05-27,2026-09-14,110,Reporting framework for event-based model diagnostics.,Journal Article
+43080386,2026-09-06,2026-10-25,49,An explainable deep learning framework for differentiating idiopathic normal pre,Journal Article
+42996304,2026-05-07,2026-09-29,145,Altered interictal alpha-band organization in childhood absence epilepsy.,Journal Article
+42978696,2026-08-18,2026-09-29,42,EEG emotion-recognition datasets for neuroarchitecture: an appraisal of openness,Journal Article|Systematic Review
+42947719,2025-12-31,2026-08-17,229,Computational approaches to deep learning-driven EEG analysis for neurological d,Journal Article|Systematic Review
+42923510,2026-07-14,2026-09-24,72,Digital health meets Parkinson's disease: a bibliometric exploration of wearable,Journal Article|Review
+42909262,2026-04-30,2026-09-17,140,Transformers for fMRI analysis: from spatiotemporal modeling to brain foundation,Journal Article|Review
+42908880,2026-07-01,2026-09-27,88,BVLab-analyzer: a unified visual toolbox for terabyte-scale whole-brain cell det,Journal Article
+42908804,2026-06-25,2026-09-22,89,Natural language processing for suicidal behavior detection in short Spanish cli,Journal Article
+42890205,2026-08-24,2026-09-17,24,Safety of lecanemab in real-world patients with Alzheimer's disease: a prospecti,Journal Article
+42889779,2026-01-17,2026-07-20,184,From pose estimation accuracy to motor biomarker reliability: a reliability-cent,Journal Article
+42876682,2026-05-22,2026-09-09,110,CLSP-REQA: a real-time quality-aware closed-loop seizure prediction framework wi,Journal Article
+42871220,2026-07-07,2026-09-10,65,Window leakage in clinical EEG machine learning: matched subject-independent eva,Journal Article
+42865450,2026-06-12,2026-08-31,80,Irreversible functional network deformation induced by preprocessing scheme orde,Journal Article
+42818752,2026-06-12,2026-08-17,66,"NeuroFAIR curator: an AI-assisted framework for metadata enrichment, quality scr",Journal Article
+42746135,2026-07-19,2026-08-14,26,Montage-guided fusion network for long-term scalp electroencephalography seizure,Journal Article
+42746007,2026-04-28,2026-06-05,38,Toward FIAP,Journal Article
+42725030,2026-06-03,2026-07-28,55,Interpretable self-supervised transformers for resting-state EEG analysis in Alz,Journal Article
+42723800,2026-06-07,2026-08-03,57,Interpretable AI for neural signal decoding in dementia: an EEG ensemble approac,Journal Article
+42666405,2026-04-17,2026-07-14,88,ABCDscores: an R package for computing summary scores in the ABCD Study®.,Journal Article
+42657163,2026-05-29,2026-07-23,55,EEG-fNIRS self-supervised emotion recognition method based on dual-stream Siames,Journal Article
+42656600,2026-04-13,2026-07-10,88,The role of inhibition in modeling decision making with spiking neural networks.,Journal Article
+42564896,2026-04-11,2026-07-06,86,Automatic coarse-to-fine AC-PC localization on CT using registration-guided 3D-U,Journal Article
+42529075,2026-02-12,2026-06-23,131,Explainable 3D vision transformer framework for detecting brain anomalies in neu,Journal Article
+42416353,2026-01-19,2026-05-12,113,ASCT: a pipeline for standardized analysis of MEG/EEG directional connectivity. ,Journal Article
+42338487,2025-11-06,2026-05-04,179,Predicting vasovagal syncope during head-up tilt test: three machine learning ap,Journal Article
+42312129,2026-02-21,2026-04-29,67,Decoding basal ganglia motor circuit dysfunction from handwriting: a physics-inf,Journal Article
+42292927,2026-01-29,2026-05-04,95,FUSION-AD: interpretable AI framework for risk assessment and subgroup discovery,Journal Article
+42292926,2025-04-16,2026-04-08,357,A 3D-printed phantom to validate subject orientation in 3D imaging and recording,Journal Article
+42255115,2025-11-25,2026-03-23,118,IntegriLAB: a blockchain-enabled electronic lab notebook for reproducible neuroi,Journal Article
+42245765,2026-03-05,2026-04-17,43,Long-range correlations in alpha-band of electroencephalogram: a nonlinear embed,Journal Article
+42239933,2026-02-11,2026-04-29,77,A high-resolution dataset of mouse brain vasculature for deep learning-based rec,Journal Article
+42211832,2026-03-02,2026-04-17,46,Reliability and diagnostic performance of an automated MRI-based classifier comp,Journal Article
+42079335,2026-01-24,2026-04-01,67,A deep learning based NeuroFusionNet approach for automated brain tumor diagnosi,Journal Article
+42064643,2025-12-04,2026-03-17,103,"BrainInsights: a comprehensive framework for pre-processing, analysis, and inter",Journal Article
+41958705,2025-12-10,2026-02-25,77,Discrete wavelet transform-driven optimized deep learning-based framework for dy,Journal Article
+41908698,2025-12-08,2026-02-24,78,CycleGAN models show consistent brain MRI synthesis across datasets supporting d,Journal Article
+41788860,2025-11-17,2026-01-20,64,A Physics Informed Neural Network (PINN) framework for fractional order modeling,Journal Article
+41705209,2025-10-16,2025-12-15,60,Macular: a multi-scale simulation platform for the retina and the primary visual,Journal Article
+41675461,2025-10-21,2026-01-12,83,"On the need for abstract, deep reinforcement learning models in neuroscience.",Journal Article
+41669565,2025-05-05,2025-12-11,220,Computational reconstruction of evolutionary selection in human brain networks.,Journal Article
+41480190,2025-06-18,2025-11-24,159,SynSpine: an automated workflow for the generation of longitudinal spinal cord s,Journal Article
+41458292,2025-07-17,2025-11-20,126,Assessing the eligibility of Brainomix e-ASPECTS for acute stroke imaging.,Journal Article
+41424457,2025-08-04,2025-11-03,91,Enhancing dementia and cognitive decline detection with large language models an,Journal Article
+41357770,2025-09-15,2025-10-27,42,CNN-based framework for Alzheimer's disease detection from EEG via dynamic mode ,Journal Article
+41346493,2025-08-04,2025-10-28,85,Cross-modal privacy-preserving synthesis and mixture-of-experts ensemble for rob,Journal Article
+41244304,2025-09-06,2025-10-14,38,Information-theoretic gradient flows in mouse visual cortex.,Journal Article
+41211058,2025-06-15,2025-10-06,113,Speech pattern disorders in verbally fluent individuals with autism spectrum dis,Journal Article
+41103806,2025-06-27,2025-08-01,35,Early heart disease prediction using LV-PSO and Fuzzy Inference Xception Convolu,Journal Article
+41090153,2025-05-16,2025-08-07,83,Super-resolution microscopy and deep learning methods: what can they bring to ne,Journal Article|Review
+41069395,2025-05-15,2025-08-29,106,Software and pipelines for registration and analyses of rodent brain image data ,Journal Article
+41018545,2024-12-29,2025-08-11,225,"VAE deep learning model with domain adaptation, transfer learning and harmonizat",Journal Article
+40988654,2025-05-22,2025-08-07,77,Generation of synthetic TSPO PET maps from structural MRI images.,Journal Article
+40950952,2025-07-08,2025-08-12,35,Epileptic brain imaging by source localization CLARA supported by ictal-based se,Journal Article
+40917465,2025-05-14,2025-07-29,76,A correlation-based tool for quantifying membrane periodic skeleton associated p,Journal Article
+40909182,2025-04-09,2025-07-28,110,Large language models can extract metadata for annotation of human neuroimaging ,Journal Article
+40904894,2025-01-09,2025-07-04,176,Leveraging neuroinformatics to understand cognitive phenotypes in elite athletes,Journal Article
+40904893,2025-04-25,2025-07-28,94,Improving EEG classification of alcoholic and control subjects using DWT-CNN-BiG,Journal Article
+40896735,2025-04-23,2025-07-28,96,The BrainHealth Databank: a systems approach to data-driven mental health care a,Journal Article
+40874066,2025-05-08,2025-07-21,74,Motor imagery-based brain-computer interfaces: an exploration of multiclass moto,Journal Article
+40851783,2025-02-07,2025-06-25,138,Decoupling model descriptions from execution: a modular paradigm for extensible ,Journal Article
+40837216,2025-05-13,2025-07-21,69,A neuronal imaging dataset for deep learning in the reconstruction of single-neu,Journal Article
+40771353,2025-03-10,2025-07-04,116,Sensitivity analysis of a mathematical model of Alzheimer's disease progression ,Journal Article
+40740546,2025-04-09,2025-06-16,68,Breaking barriers: broadening neuroscience education via cloud platforms and cou,Journal Article
+40697956,2025-01-20,2025-06-17,148,Decoding event-related potentials: single-dose energy dietary supplement acts on,Journal Article
+40665990,2024-12-22,2025-06-09,169,Digitoids: a novel computational platform for mimicking oxygen-dependent firing ,Journal Article
+40655558,2025-02-25,2025-05-30,94,From pronounced to imagined: improving speech decoding with multi-condition EEG ,Journal Article
+40606656,2025-01-15,2025-05-20,125,Bridging neuroscience and AI: a survey on large language models for neurological,Journal Article|Review
+40586110,2025-01-28,2025-05-15,107,Evaluating machine learning pipelines for multimodal neuroimaging in small cohor,Journal Article
+40535463,2024-12-12,2025-03-19,97,NESTML: a generic modeling language and code generation tool for the simulation ,Journal Article
+40438771,2024-10-18,2025-04-23,187,Modeling of whole brain sleep electroencephalogram using deep oscillatory neural,Journal Article
+40395367,2024-10-23,2025-04-07,166,Net2Brain: a toolbox to compare artificial vision models with human brain respon,Journal Article
+40385089,2025-01-08,2025-03-17,68,Advancements in deep learning for early diagnosis of Alzheimer's disease using m,Journal Article|Review
+40313917,2024-12-23,2025-03-24,91,Radiomics-driven neuro-fuzzy framework for rule generation to enhance explainabi,Journal Article
+40290520,2025-01-20,2025-03-17,56,Large-scale EM data reveals myelinated axonal changes and altered connectivity i,Journal Article
+40270987,2025-01-12,2025-03-06,53,Recognition of MI-EEG signals using extended-LSR-based inductive transfer learni,Journal Article
+40176961,2025-02-03,2025-03-10,35,The quest to share data.,Journal Article
+40162160,2024-12-07,2025-02-05,60,Developing a multiscale neural connectivity knowledgebase of the autonomic nervo,Journal Article
+40098921,2024-11-18,2025-02-12,86,FAIR African brain data: challenges and opportunities.,Journal Article
+40092299,2024-10-29,2025-02-13,107,Impact of interferon-β and dimethyl fumarate on nonlinear dynamical characterist,Journal Article
+40083893,2024-11-02,2025-02-13,103,Effect of natural and synthetic noise data augmentation on physical action class,Journal Article
+40046085,2024-11-11,2025-01-30,80,An action decoding framework combined with deep neural network for predicting th,Journal Article
+40034453,2024-11-13,2025-01-17,65,Contrastive self-supervised learning for neurodegenerative disorder classificati,Journal Article
+40012766,2024-12-12,2025-01-28,47,Quantitative evaluation method of stroke association based on multidimensional g,Journal Article
+39995596,2024-10-18,2025-01-21,95,The classification of absence seizures using power-to-power cross-frequency coup,Journal Article
+39975842,2024-05-27,2024-11-18,175,Identifying natural inhibitors against FUS protein in dementia through machine l,Journal Article
+39944753,2024-11-18,2025-01-15,58,Enhanced heart sound anomaly detection via WCOS: a semi-supervised framework int,Journal Article
+39882027,2024-07-29,2024-12-18,142,Power spectral analysis of voltage-gated channels in neurons.,Journal Article
+39845347,2024-10-07,2024-12-09,63,Deep CNN ResNet-18 based model with attention and transfer learning for Alzheime,Journal Article
+39839853,2024-10-08,2024-12-23,76,The Multicentre Acute ischemic stroke imaGIng and Clinical data (MAGIC) reposito,Journal Article
+39829439,2024-09-11,2024-12-02,82,Leveraging deep learning for robust EEG analysis in mental health monitoring.,Journal Article

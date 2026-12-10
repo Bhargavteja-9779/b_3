@@ -1,0 +1,201 @@
+pmid,received,accepted,days,title,pubtypes
+43115710,2026-09-21,2026-10-22,31,Building accessible resources to empower communities: the case of the Lupus Mexi,Journal Article
+43141672,2026-09-24,2026-11-09,46,SynthProteomics: a probabilistic fuzzy rule-based framework for synthetic clinic,Journal Article
+43116044,2026-07-01,2026-11-15,137,HostSweep: a modular dual-pass workflow for reducing human read content in Illum,Journal Article
+43081167,2026-09-07,2026-10-20,43,GPCRVS in the detection of target-selective molecular scaffolds based on deep le,Journal Article
+43129504,2026-06-01,2026-11-04,156,BGC-QUAST: a quality assessment tool for genome mining software.,Journal Article
+43115712,2026-07-10,2026-10-31,113,"Biological network organization, not generic graph topology, drives graph-based ",Journal Article
+43081162,2026-06-17,2026-10-28,133,OmicsBridge: a shiny-based interface for bridging omics datasets and exploring c,Journal Article
+43054624,2026-05-16,2026-09-16,123,DreamAI2: an imputation tool for data-independent acquisition proteomics data.,Journal Article
+43036760,2026-08-10,2026-10-29,80,scICER: clustering stability assessment for integrated single-cell analyses.,Journal Article
+43135872,2025-10-02,2026-07-02,273,Ridge redundancy analysis for high-dimensional omics data.,Journal Article
+43054786,2026-06-11,2026-10-31,142,A model context protocol-enabled framework for LLM-driven somatic mutation analy,Journal Article
+43066507,2026-07-17,2026-10-29,104,ToxiFusion: integrating contextual and compositional sequence representations fo,Journal Article
+43081210,2026-09-03,2026-10-28,55,Enumerating and exploring the space of clonal trees.,Journal Article
+43080886,2026-07-22,2026-10-20,90,oddSNP: a predictive framework for optimizing multiplexed single-cell RNA-seq ex,Journal Article
+43080588,2026-08-08,2026-10-21,74,PTGCDA: a positive-unlabeled-learning-driven transformer and GraphSAGE framework,Journal Article
+43101823,2026-05-11,2026-10-21,163,DeSHAPE-,Journal Article
+43036627,2026-05-19,2026-10-21,155,EGTool: an evolutionary genome topology tool for multiscale comparative genomics,Journal Article
+43066175,2026-09-26,2026-10-26,30,A multiscale framework for hypothesis generation from sex-stratified X-linked ge,Journal Article
+43036625,2026-05-26,2026-10-26,153,Benchmarking high-dimensional mediation methods in epigenome-wide studies.,Journal Article
+42999912,2026-05-15,2026-10-12,150,PrEditR: a protein-centric platform for CRISPR-mediated base editor sgRNA design,Journal Article
+43042288,2026-07-07,2026-10-23,108,PlasmidNL: an interactive R/shiny application for comparative plasmid epidemiolo,Journal Article
+43080859,2026-07-10,2026-10-22,104,Cross-country comparative genomics of ,Journal Article
+43042302,2026-06-02,2026-10-21,141,BRAID: batch-effect reconciliation and anomaly-aware imputation for data.,Journal Article
+42985718,2026-09-02,2026-10-20,48,"SSUplex: fast, both-strand extraction and origin-sorting of small-subunit rRNA f",Journal Article
+42979568,2026-05-30,2026-10-21,144,Refining the genetic architecture of myocardial infarction through integrative p,Journal Article
+42959934,2026-06-22,2026-10-18,118,Network-based integration of cross-dataset proteomic profiles using fold-change ,Journal Article
+42921180,2026-02-11,2026-05-28,106,Characterizing the fragmentation of AlphaFold predictions.,Journal Article
+42960177,2026-02-06,2026-08-07,182,Joint representation of spliced and unspliced RNA expands information content in,Journal Article
+43034658,2026-06-24,2026-10-01,99,GlycoAudit: structural joinability and annotation degree shape glycan-agent rela,Journal Article
+42999928,2026-06-22,2026-10-04,104,False discovery rate control for sparse correlation matrix.,Journal Article
+42965063,2026-06-30,2026-10-01,93,Cis-TERN: a graph-based method to integrate single-cell chromatin accessibility ,Journal Article
+42964658,2026-07-09,2026-10-11,94,pycircdb: integrated circRNA database annotation for computational workflows.,Journal Article
+43032527,2025-11-29,2026-10-05,310,Transcriptional profiling and coexpression integration for the filtering of rele,Journal Article
+42910066,2026-04-23,2026-10-08,168,TorchGWAS 1.0: GPU-accelerated GWAS at scale.,Journal Article
+42948737,2026-04-17,2026-09-28,164,1100 synthetic benchmark problems for dynamic modeling of cellular processes.,Journal Article
+42979577,2026-09-04,2026-09-30,26,Bridging large language model-based agents and workflow languages for automated ,Journal Article
+43095593,2026-07-06,2026-10-03,89,DistPCA: tera-scale genomic principal component analysis via out-of-core distrib,Journal Article
+42899262,2026-03-25,2026-09-27,186,dbcan-nf: a Nextflow pipeline for accurate CAZyme annotation in metagenomes.,Journal Article
+42846490,2026-07-19,2026-09-21,64,Transcriptomic buffering detection: a computational approach to identifying esse,Journal Article
+43048165,2026-02-20,2026-09-29,221,"Efficient design of RNA sequences with desired properties, structure, and motifs",Journal Article
+43032223,2026-05-21,2026-10-01,133,PRIZM: combining low-N data and zero-shot models to design enhanced protein vari,Journal Article
+42979591,2026-02-23,2026-08-12,170,AmyloDeep: protein language model-based ensemble model for predicting amyloid pr,Journal Article
+42899295,2026-09-07,2026-09-21,14,Decoding channel pore dynamics mechanism in ,Journal Article
+42891310,2026-05-30,2026-10-01,124,TSLC: differential abundance analysis method for identifying biologically releva,Journal Article
+42893276,2026-07-16,2026-09-28,74,PerSeqPIPE: Nextflow workflow for per-sequence analysis of small RNA-sequencing ,Journal Article
+42872168,2026-05-22,2026-09-28,129,BandQuant: a web application for western blot quantification.,Journal Article
+42965225,2026-01-24,2026-09-09,228,MoBC-Net: computing network inter-module distance and module-based betweenness c,Journal Article
+42877294,2026-07-08,2026-09-15,69,Advancements in forecasting liver cytosol metabolic stability: a comprehensive u,Journal Article
+42820214,2026-01-20,2026-07-13,174,NeighborFinder: an R package inferring local microbial network around a species ,Journal Article
+42877384,2025-12-18,2026-09-16,272,DNA breathing and shape encode distinct mechanisms of transcription factor bindi,Journal Article
+42866297,2026-03-25,2026-09-14,173,BLITSFR: scalable comparative genomics with self-contained interactive single fi,Journal Article
+42857739,2026-05-11,2026-09-14,126,RCSB PDB AI Help Desk: retrieval-augmented generation for protein structure depo,Journal Article
+42857749,2026-06-17,2026-09-17,92,FerroEnrich: an interactive web platform for liver-focused ferroptosis index sco,Journal Article
+42920456,2026-04-23,2026-09-21,151,Accelerating metadata annotation in collaborative research centers: a hybrid AI ,Journal Article
+42889876,2026-06-01,2026-08-18,78,OOPSIE (OOPS informatics extension).,Journal Article
+42857753,2026-04-17,2026-09-04,140,Employing AlphaFold and TED to explore the structural impacts of stress-associat,Journal Article
+42841153,2026-08-17,2026-09-16,30,"pycmplot: fast, low-memory multi-track circular and linear Manhattan plotting in",Journal Article
+42891377,2026-04-20,2026-09-14,147,User-driven development and evaluation of an agentic framework for analysis of l,Journal Article
+42877913,2026-06-19,2026-09-09,82,pykarambola: Minkowski tensor morphometry of 3D structures.,Journal Article
+42825301,2025-06-24,2026-09-03,436,"TAPPR PCR assay design-targeted, automated, primer and probe retrieval for scala",Journal Article
+42820141,2026-06-03,2026-09-14,103,RBApy: extending resource allocation modeling to eukaryotes in complex environme,Journal Article
+43042075,2026-03-10,2026-08-26,169,Identification and characterization of bacterial repeat-in-toxin adhesins using ,Journal Article
+42927291,2025-11-20,2026-08-25,278,CDS-BART: a BART-based foundation model for mRNA sequence analysis.,Journal Article
+42904296,2026-03-06,2026-09-07,185,CentroFinder: a multi-feature framework for ,Journal Article
+43095282,2026-07-31,2026-08-28,28,Loopcity: an R package for the detection of chromatin loop communities from Hi-C,Journal Article
+42856931,2026-04-27,2026-09-07,133,Central Dogma Transformer II: an AI microscope for understanding cellular regula,Journal Article
+42801126,2026-05-21,2026-09-03,105,ScGeo reveals non-canonical trajectories beyond RNA velocity in radiation-induce,Journal Article
+42775294,2026-03-24,2026-08-21,150,ClinIAN: Clinically Informed Attention Network.,Journal Article
+42799512,2026-06-12,2026-09-05,85,"A little longer, a lot better: simulation-guided exploration of extended-length ",Journal Article
+42799494,2026-06-24,2026-08-28,65,Theoretical estimates on the expected number of mutations needed to reconstruct ,Journal Article
+42788087,2026-06-01,2026-09-02,93,MosaicLev: modified Levenshtein distance for mobile element-aware genome compari,Journal Article
+42893095,2025-11-23,2026-08-01,251,It's a wrap: deriving distinct discoveries with FDR control after a GWAS analysi,Journal Article
+42725323,2026-05-19,2026-08-27,100,Fedflow: cloud orchestration for federated learning with the FeatureCloud platfo,Journal Article
+42818593,2026-02-06,2026-08-27,202,SHISMA: SHape-driven inference of significant cell type-specific subnetworks fro,Journal Article
+42775364,2026-06-24,2026-08-26,63,EnzymeSifter: a tool for discovery of industrial enzymes from metagenomes.,Journal Article
+42763764,2026-05-29,2026-08-24,87,annoreport: an interactive tool for metagenome annotation.,Journal Article
+42761407,2026-04-21,2026-08-28,129,MultiVirusConsensus: an accurate and efficient open-source pipeline for identifi,Journal Article
+42730207,2026-05-12,2026-08-26,106,MeTime: an R package for reproducible longitudinal metabolomics data analysis.,Journal Article
+42859679,2026-03-02,2026-08-19,170,Derivation of oligonucleotide barcodes that are absent from natural sequences.,Journal Article
+42666872,2025-06-23,2025-09-15,84,Deep active learning-based experimental design to uncover synergistic genetic in,Journal Article
+42746156,2026-02-26,2026-08-01,156,A FAIR gold-standard benchmark for geographic entity recognition in cancer genom,Journal Article
+42707734,2026-03-19,2026-08-06,140,QPL-enabled HTSlib library: accelerating sequence file compression using Intel I,Journal Article
+42840747,2026-06-27,2026-08-06,40,GRIDGENE: Guided Region Identification based on Density of GENEs-a transcript de,Journal Article
+42781244,2026-08-11,2026-08-19,8,Leveraging uncertainty estimates for drug response prediction in cancer cell lin,Journal Article
+42677333,2026-02-24,2026-08-11,168,survkl: an R package for transfer-learning-based integrated Cox models.,Journal Article
+42819549,2026-04-10,2026-08-03,115,GlycoTraitR: an R package for characterizing structural heterogeneity in N-linke,Journal Article
+42801199,2026-04-08,2026-08-18,132,ViTax-RAG: a retrieval-augmented language modeling tool for viral contig taxonom,Journal Article
+42750914,2026-05-05,2026-08-20,107,Pseudotime-conditioned diffusion models for imputing time-series single-cell dat,Journal Article
+42719913,2026-03-14,2026-08-11,150,NeuraGraph: a visual workflow framework for reproducible biomedical text mining ,Journal Article
+42820119,2025-12-02,2026-07-28,238,BiDRA: Bayesian inference as a robust alternative to non-linear regression for d,Journal Article
+42765024,2026-04-10,2026-08-06,118,AINR: attention-guided implicit neural representations for spatial domain identi,Journal Article
+42751396,2026-03-26,2026-07-28,124,metadeconfoundR: Covariate analysis of high-dimensional cross-sectional omics da,Journal Article
+42732332,2026-03-31,2026-08-17,139,ZSCAN-DDIE: an interpretable zero-shot learning method for the prediction of dru,Journal Article
+42639415,2026-06-08,2026-07-10,32,,Journal Article
+42708096,2026-04-28,2026-08-10,104,Inductive bias influences the spatial scale of biological features learned from ,Journal Article
+42707507,2026-04-03,2026-08-01,120,Interpretable prediction of nucleic acid-binding proteins using a protein langua,Journal Article
+42694419,2026-02-02,2026-08-03,182,DeepVIC: modular prediction and classification of bacterial virulence factors us,Journal Article
+42801027,2026-04-11,2026-08-04,115,Spatially varying gene regulation network inference from spatial transcriptomics,Journal Article
+42719397,2026-06-20,2026-08-06,47,T-SMmOTE: tweaked synthetic majority minority oversampling technique for data sc,Journal Article
+42751666,2026-05-19,2026-08-11,84,MiLaSol: modeling protein solubility by mixing up multiple protein language mode,Journal Article
+42707501,2026-01-23,2026-05-08,105,MaizeGDB Phylostrata Tool: exploring evolutionary origins of maize proteins.,Journal Article
+42761413,2026-05-15,2026-08-03,80,MAJA: multivariate Bayesian model for discovery of shared epigenetic pathways ac,Journal Article
+42708087,2026-03-26,2026-08-11,138,CBIcall: a configuration-driven framework for variant calling in large sequencin,Journal Article
+42633441,2026-03-11,2026-08-04,146,"microbiONT: an AI-assisted, privacy-focused platform for local Nanopore 16S and ",Journal Article
+42807742,2026-01-26,2026-08-04,190,Towards improved particle reconstruction for single-molecule localization micros,Journal Article
+42719814,2026-03-29,2026-07-28,121,"Benchmarking antibody modeling tools across structure prediction, docking, and p",Journal Article
+42689266,2026-03-26,2026-07-26,122,TimeTraits: extracting functional traits from biological time-series in R.,Journal Article
+42683178,2025-12-22,2026-08-04,225,Usage and impact of global biodata resources.,Journal Article
+42683156,2026-01-21,2026-07-11,171,tidyexposomics: integrated exposure-omics analysis powered by tidy principles.,Journal Article
+42657434,2026-06-01,2026-07-28,57,AmpliPhy improves gene trees by adding homologous sequences without affecting al,Journal Article
+42639024,2026-04-22,2026-08-02,102,LAFA: a framework for reproducible longitudinal assessment of protein function a,Journal Article
+42633207,2025-12-24,2026-07-28,216,seqme: a Python library for evaluating biological sequence design from generativ,Journal Article
+42730146,2026-06-09,2026-07-25,46,Evaluating transformer-based models for structural characterization of orphan pr,Journal Article
+42667032,2026-06-08,2026-08-02,55,unsurv: clustering individualized survival curves.,Journal Article
+42639440,2026-02-13,2026-07-13,150,SeizureBiomeDB: a unified database of gut microbiome alterations in pediatric an,Journal Article
+42633195,2026-04-09,2026-08-01,114,Machine-learning-based analysis of host-depleted ,Journal Article
+42577783,2025-11-09,2026-06-22,225,Bioinformatics in ,Journal Article
+42781100,2026-03-26,2026-07-27,123,ICU mortality prediction via multimodal learning on MIMIC-IV clinical data.,Journal Article
+42921377,2026-03-24,2026-07-22,120,Multi-omic spectral clustering with the flag mean.,Journal Article
+42542664,2025-09-26,2026-04-26,212,Refining sequence-to-activity models by increasing model resolution.,Journal Article
+42626744,2026-02-27,2026-06-30,123,DiDyNet: a robust framework for differential dynamic network inference from long,Journal Article
+42598360,2026-04-28,2026-07-27,90,MLHeatmap: an interactive application for transcriptomic marker-panel discovery.,Journal Article
+42683100,2026-04-03,2026-07-07,95,A leakage-aware genomic prediction pipeline for meropenem resistance in ,Journal Article
+42609994,2026-05-08,2026-07-22,75,"visPedigree: a comprehensive R package for tidying, analyzing, and visualizing b",Journal Article
+42592377,2026-02-11,2026-07-14,153,CIViC MCP: integrating large language models with the Clinical Interpretations o,Journal Article
+42534439,2025-10-14,2026-05-05,203,Pooling multimodal cancer data across unaligned embedding spaces maintains tumor,Journal Article
+42683442,2026-03-17,2026-07-07,112,shinyDeepGxP: a user-friendly R shiny app for predicting surface protein abundan,Journal Article
+42683061,2026-02-09,2026-07-08,149,"jsPCA: fast, scalable, and interpretable identification of spatial domains and v",Journal Article
+42667051,2026-04-10,2026-07-22,103,scGraphVerse: a modular workflow for single-cell gene network inference.,Journal Article
+42559331,2026-03-03,2026-07-20,139,Calibrating tetranucleotide-frequency distances for metagenomic binning with rig,Journal Article
+42639318,2025-11-13,2026-07-19,248,CNV-Finder: streamlining copy number variation discovery.,Journal Article
+42615010,2026-01-07,2026-07-13,187,lncAPNet enables the deciphering of lncRNA-mRNA connections in patient transcrip,Journal Article
+42812688,2025-08-29,2026-03-08,191,DAMFCMI: capturing cross-view interactions via hybrid attention for circRNA-MiRN,Journal Article
+42564865,2026-01-20,2026-06-25,156,Performance of deep learning methods for spatial gene expression prediction from,Journal Article|Review
+42695093,2026-01-30,2026-07-09,160,CHITRA: an interactive visualization tool for comparative genomic rearrangement ,Journal Article
+42755479,2026-02-20,2026-07-03,133,pLM-SAV: a Δ-embedding approach for predicting pathogenic single amino acid vari,Journal Article
+42662855,2026-04-14,2026-07-10,87,EHItk: a toolkit for accessing Earth Hologenome Initiative data resources.,Journal Article
+42519112,2025-09-07,2026-03-24,198,Integrative multi-omics analysis identifies methylation-associated lncRNAs FAM83,Journal Article
+42610005,2026-02-18,2026-06-15,117,NitroGene: privacy-preserving collaborative genomic analysis using AWS nitro enc,Journal Article
+42529613,2026-02-18,2026-07-08,140,Optimizing bioinformatic workflows to extract clinically usable gene expression ,Journal Article
+42502481,2026-03-24,2026-07-09,107,Enhancing feature selection for ordinal outcomes using resampling-based sparse l,Journal Article
+42502480,2026-02-02,2026-06-29,147,TPdsm: a method based on TabPFN for prediction of deleterious synonymous mutatio,Journal Article
+42583093,2026-01-22,2026-05-21,119,Exploring the molecular basis of ,Journal Article
+42437291,2026-03-10,2026-04-30,51,Annotation of glycoside hydrolases in unassembled metagenomes using CAZyO,Journal Article
+42540506,2026-06-07,2026-07-01,24,Fold or flop: quality assessment of AlphaFold predictions on whole proteomes.,Journal Article
+42459963,2026-02-23,2026-06-25,122,"CasPINS: an integrated web-based platform for CRISPR/TALEN gRNA design, primer g",Journal Article
+42465132,2026-03-04,2026-06-27,115,scPD: a Python package for inferring continuous population dynamics from single-,Journal Article
+42524695,2026-02-24,2026-06-10,106,A latent factor framework to organize regulatory and metabolic programs inferred,Journal Article
+42445596,2026-02-08,2026-06-25,137,TelomereHunter2: improved ,Journal Article
+42524702,2026-03-12,2026-06-22,102,Effective visualization of biomedical data using ,Journal Article
+42433499,2026-03-05,2026-06-23,110,"nVenn2: faster, simpler generalized quasi-proportional Venn diagrams.",Journal Article
+42523759,2026-01-21,2026-06-21,151,Generation of peptide detectability datasets from single DIA experiment for pred,Journal Article
+42381925,2025-11-11,2026-05-15,185,Microbiome differential abundance methodologies to detect relevant taxa associat,Journal Article
+42437290,2026-03-15,2026-06-18,95,BioGraphX: bridging the sequence-structure gap via physicochemical graph encodin,Journal Article
+42381926,2026-03-23,2026-06-15,84,Region-aware bridge modeling enables interpretable mesoscale representation of s,Journal Article
+42609984,2026-01-20,2026-05-28,128,CycleMix: Gaussian mixture modeling of the cell cycle.,Journal Article
+42428666,2026-01-02,2026-06-15,164,Identifying novel Japanese heart failure variants via endothelial ,Journal Article
+42327689,2025-10-14,2026-05-19,217,SCpubr: a user-friendly R-package for generating publication-ready visualization,Journal Article
+42327687,2025-11-17,2026-04-30,164,Differentially Expressed Gene Annotator (DEGAn): automated annotation and analys,Journal Article
+42405192,2026-04-01,2026-06-04,64,metaLoc: protein localisation prediction workflow.,Journal Article
+42358514,2026-03-24,2026-06-12,80,pygenoscape: a Python package for spatial interpolation and visualization of gen,Journal Article
+42441095,2026-02-19,2026-06-12,113,wavess 1.2: presenting an HLA-aware within-host virus sequence simulation framew,Journal Article
+42370334,2026-03-10,2026-06-15,97,MOREshiny: a user-friendly application for the inference of phenotype-specific m,Journal Article
+42381924,2025-11-19,2026-06-15,208,maldipickr dereplicates microbial MALDI-TOF spectra to facilitate multiplexed is,Journal Article
+42370330,2026-02-16,2026-06-13,117,GWAIS-Web: a free and secure web service for ultra-fast and large-scale genome-w,Journal Article
+42381923,2026-03-02,2026-06-12,102,RAM-MSA: an anytime memory-bounded method for exact multiple sequence alignment ,Journal Article
+42370332,2025-12-23,2026-06-09,168,Interpretable prediction and generation of ASC-speck aptamers using multiscale d,Journal Article
+42312149,2026-02-02,2026-05-29,116,Efficient lossless compression of nanopore sequencing signals.,Journal Article
+42381922,2026-02-23,2026-06-01,98,Interpretable machine learning for low-sample multi-omics: a case study of ferre,Journal Article
+42381921,2026-01-31,2026-06-10,130,DeepTaxa: a hybrid CNN-BERT framework for 16S rRNA taxonomic classification.,Journal Article
+42381920,2026-01-20,2026-05-18,118,Improving calls of differentially transcribed enhancers and their upstream regul,Journal Article
+42370333,2025-09-05,2026-06-08,276,spammR: an R package designed for analysis and integration of spatial multi-omic,Journal Article
+42370329,2026-02-04,2026-05-14,99,Folding the unfoldable 2: using AlphaFold and ESMFold to explore spurious protei,Journal Article
+42694612,2026-02-18,2026-03-16,26,How low can you go? Establishing detection limits for rare eukaryotes in Souther,Journal Article
+42327686,2025-09-23,2026-05-26,245,QproMS: a web application for label-free proteomic data analysis.,Journal Article
+42317559,2025-09-22,2026-05-28,248,Multi-Omic Bicluster Association Analysis (MOBAA)-a tool for identifying populat,Journal Article
+42312150,2025-12-22,2026-05-14,143,PopMAG: a Nextflow pipeline for population genetics analysis based on metagenome,Journal Article
+42422472,2025-11-10,2026-05-15,186,stackPredAMR-a stacked random forest approach improves AMR phenotype prediction ,Journal Article
+42327688,2026-02-27,2026-05-28,90,EZ-Pair graph: scalable unified-axis visualization method for summarizing large-,Journal Article
+42483605,2026-02-06,2026-05-14,97,EvoSubster: a pipeline for evolutionary inference of single- and double-base sub,Journal Article
+42405191,2026-03-27,2026-05-21,55,Fuscan: a robust DNA fusion caller for targeted sequencing data in cancer diagno,Journal Article
+42370331,2025-10-21,2026-05-19,210,vClassifier: a toolkit for high-resolution phylogenetic classification of prokar,Journal Article
+42291783,2025-10-14,2026-04-23,191,metaAPA: a tool for integration of PolyA site predictions from single-cell and s,Journal Article
+42272854,2026-03-19,2026-05-18,60,Pylluminator: fast and scalable analysis of DNA methylation data in Python.,Journal Article
+42344843,2025-06-27,2026-05-14,321,GDIv2: improving variant selection from human exomes.,Journal Article
+42272855,2026-03-21,2026-05-19,59,TransPilot: mining key transcription factors by correlating binding sites with d,Journal Article
+42180428,2025-07-16,2025-11-24,131,SCOT+: a comprehensive software suite for single-cell alignment using optimal tr,Journal Article
+42254589,2025-12-22,2026-05-05,134,Identification of monotonically classifying pairs of genes for ordinal disease o,Journal Article
+42222669,2025-10-07,2026-04-22,197,Transformer-based operon prediction using textual representations of gene pairs.,Journal Article
+42222668,2026-02-10,2026-05-07,86,InterProScan 6: a modern large-scale protein function annotation pipeline.,Journal Article
+42222667,2025-12-08,2026-05-12,155,Development and comparison of evaluation metrics for batch correction reveals pe,Journal Article
+42180429,2025-10-21,2026-04-12,173,AnnoMe: user-defined classification of HR-MS/MS spectra for natural product disc,Journal Article
+42222671,2025-09-23,2026-05-07,226,LiraSearch-ultrafast ligand shape and electrostatic matching server.,Journal Article
+42170026,2025-09-13,2026-02-07,147,CDCR-Rank: a computational model for predicting drug combination dose response u,Journal Article
+42344844,2025-10-08,2026-03-15,158,SMTrackR: an R/Bioconductor package for mapping protein binding at individual DN,Journal Article
+42254591,2026-01-14,2026-05-07,113,eMZed 3: flexible and interactive development of scalable LC-MS/MS data analysis,Journal Article
+42729822,2025-10-23,2026-04-04,163,PanelAppRex aggregates disease gene panels and facilitates sophisticated search.,Journal Article
+42254590,2026-01-13,2026-04-30,107,Trainable clustering framework for spatial transcriptomics.,Journal Article
+42136752,2025-10-01,2026-03-02,152,20 Years of the ISCB Student Council Symposium: shaping computational biology an,Journal Article
+42211343,2025-12-02,2026-04-27,146,CardioVar: a machine learning framework for pathogenicity prediction of cardiomy,Journal Article

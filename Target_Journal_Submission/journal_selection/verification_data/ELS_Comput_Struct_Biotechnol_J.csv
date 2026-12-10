@@ -1,0 +1,251 @@
+pmid,received,accepted,days,title,pubtypes
+43156881,2026-06-04,2026-10-26,144,A Proof-of-Concept Computational Workflow for Model-Based Estimation of Temporom,Journal Article
+43156719,2026-09-13,2026-11-16,64,AICAT: An Artificial Intelligence Tool for Hierarchical Cell-Type Annotation.,Journal Article
+43140834,2026-06-16,2026-10-21,127,Interpretable Drug Response Prediction via Integrating Cellular Multi-Omics and ,Journal Article
+43140826,2026-06-21,2026-11-03,135,Multi-omics Characterization of COVID-19 Severity in a Korean Cohort Informs Dru,Journal Article
+43135301,2026-08-12,2026-11-02,82,StructGRPO: Structure-Feedback Reinforcement Learning for Fixed-Backbone Protein,Journal Article
+43135259,2026-09-04,2026-10-31,57,Modeling Molecular Dose-Response in Toxicology: From Omics Features to Mechanist,Journal Article|Review
+43134691,2026-08-20,2026-10-27,68,Modeling Antibody Interactions with Hemagglutinin and Neuraminidase Proteins of ,Journal Article
+43134677,2026-10-10,2026-11-17,38,Computational Strategies for Enhancer Target Gene Identification and Their Appli,Journal Article|Review
+43128883,2026-08-21,2026-11-15,86,InVitroGap: An Open-Source Tool for Automated Quantification of Wound Closure in,Journal Article
+43121811,2026-10-04,2026-11-09,36,Incremental Predictive Value of Stochastic Ensemble Dispersion beyond Sequence L,Journal Article
+43121793,2026-08-31,2026-11-15,76,Remarkable Molecular Diversity and Functional Adaptations among Reconstructed An,Journal Article
+43121720,2026-06-12,2026-10-27,137,"MALER: A Web Server to Build, Evaluate, and Apply Machine-Learning Models for Nu",Journal Article
+43121570,2026-06-10,2026-10-19,131,Intra-Complex Differential Transcription Strategies for Scaffold versus Effector,Journal Article
+43121523,2026-07-06,2026-11-09,126,NPCAtlas: A Multi-Omics Data Resource and Bioinformatics Platform for Nasopharyn,Journal Article
+43095418,2026-07-07,2026-10-19,104,Systematic Benchmarking of Fluorescent Proteins for STED Nanoscopy: A Two-Color ,Journal Article
+43095156,2026-07-23,2026-10-31,100,MurineCyto-Det: A High-Resolution Murine BALF Cytology Dataset for Leukocyte Seg,Journal Article
+43095151,2026-06-25,2026-11-05,133,Codon Usage and Sequence-Composition Characteristics Associated with the Maligna,Journal Article
+43095139,2026-06-23,2026-11-04,134,Short-Interval MRI Volume Change and 24-Month Recorded Alzheimer's Disease Diagn,Journal Article
+43095125,2026-06-08,2026-10-31,145,ENCORE: An End-to-End Pipeline to Reconstruct Enzyme-Constrained Metabolic Model,Journal Article
+43094880,2026-07-27,2026-10-27,92,Candidate Predictors for WJ-MSC ATMP Characterization: An Integrative Machine-Le,Journal Article
+43094836,2026-04-16,2026-10-27,194,Experimentally Defined ,Journal Article
+43080756,2026-08-22,2026-10-14,53,AnOxFuse: Integrating Molecular Fingerprints and Peptide-Adapted Protein Languag,Journal Article
+43080454,2026-08-26,2026-11-09,75,Interpretable Blood Transcriptomic Classification of Ebola Survivors: A Machine ,Journal Article
+43065587,2026-09-19,2026-11-02,44,Subgenome-Resolved Assembly of the Mahseer ,Journal Article
+43054483,2026-06-02,2026-10-14,134,Derivation and Numerical Characterization of a Fractional Quasi-steady-state App,Journal Article
+43054475,2026-08-16,2026-10-27,72,Predicting Translation Readthrough from Sequence Features in ,Journal Article
+43054245,2026-07-25,2026-11-03,101,Dingent: A Configurable Agent Framework for Biological Database Retrieval and In,Journal Article
+43047915,2026-06-25,2026-10-31,128,Uncertainty-Aware Localization Microscopy by Variational Diffusion.,Journal Article
+43047626,2026-08-24,2026-10-31,68,Dietary Composition Is Associated with Tissue Metal Concentrations in Two Sympat,Journal Article
+43047577,2026-08-31,2026-10-24,54,"Transcriptome-Based, Genome-Scale Metabolic Modeling of ",Journal Article
+43041603,2026-06-05,2026-10-16,133,Genes Associated with DNMT Inhibitor-Induced Changes in ,Journal Article
+43041589,2026-04-27,2026-08-19,114,A Dual-Axis Vulnerability Profile Framework for Disease-Gene Bipartite Networks.,Journal Article
+43032303,2026-06-02,2026-10-28,148,CAN-IMMUNE: A Computational Platform to Facilitate Cancer-Specific Neoantigen Id,Journal Article
+43032167,2026-07-17,2026-10-07,82,Comparative Reconstruction of Intrinsic Apoptosis in Clade V Nematodes Reveals a,Journal Article
+43023176,2026-08-13,2026-10-23,71,Autosomal Recessive Polycystic Kidney Disease: The Complete Molecular Architectu,Journal Article
+43022607,2026-09-02,2026-10-20,48,Spatial Multi-Omics Integration with Mass Spectrometry Imaging: Decoding Metabol,Journal Article|Review
+43022573,2026-07-30,2026-10-27,89,Sequencing Meets Repetition Coding: Quadratic Substitution Error Suppression thr,Journal Article
+43022424,2026-02-25,2026-10-09,226,Template Bias in AlphaFold 3 Impedes Analysis of Point Mutations.,Journal Article
+43017268,2026-06-10,2026-10-22,134,Precision Survival Estimation in Acute Myeloid Leukemia Using Evolutionary Learn,Journal Article
+43011435,2026-09-22,2026-10-21,29,Source Geometry and Receiver Ascertainment Limit Spatial Perturbation Inference.,Journal Article
+43011407,2026-07-29,2026-10-14,77,Shiny Aging Murine Multi-Omic Analyzer: An Interactive Platform for Exploratory ,Journal Article
+43011157,2026-07-25,2026-10-18,85,"Computational Frameworks, System-Level Platforms, and Emerging Trends in DNA Dat",Journal Article|Review
+42996783,2026-06-24,2026-10-18,116,Sex-Stratified Transcriptomic Analysis of Cord-Blood Endothelial Colony-Forming ,Journal Article
+42996474,2026-08-13,2026-10-18,66,Host-Associated Binding Patterns in Predicted Structural Models of Circovirus Ca,Journal Article
+42991086,2026-06-30,2026-10-15,107,Global Population Genomics Links Mobilome Architecture to Antimicrobial Resistan,Journal Article
+42991080,2026-06-11,2026-10-14,125,Genome-Wide Characterization of HERV-Derived RNA Regulatory Potential in the Hum,Journal Article
+42964525,2026-09-03,2026-10-15,42,Comparative Hydrophobicity Analysis of Human β-Tubulin and Bacterial FtsZ Using ,Journal Article
+42959430,2026-08-14,2026-10-14,61,A Two-Stage ESM-Based Machine Learning Pipeline for Robust Hierarchically Evalua,Journal Article
+42953336,2025-10-03,2026-09-19,351,,Journal Article
+42936072,2026-05-26,2026-10-01,128,SCOPE: A Spatial Co-registration and Omics Pipeline for Comparative Mass Spectro,Journal Article
+42936068,2026-07-11,2026-10-13,94,Artificial Intelligence for Multi-omics Breast Cancer Subtype Prediction and Dis,Journal Article
+42923490,2026-05-22,2026-09-18,119,FHIR Data Mapping Quality Assessment: A Scoping Review and Expert-Informed Requi,Journal Article|Review
+42909219,2026-08-14,2026-10-09,56,HuRInterDB: A Database Exploring the Landscape of lncRNA-Protein Interactions.,Journal Article
+42898725,2026-06-15,2026-10-01,108,QuRad: Radiomics Feature Extraction for QuPath.,Journal Article
+42898717,2026-03-12,2026-07-21,131,The Current Status and Evaluation of Artificial Intelligence in Bladder Cancer: ,Journal Article|Review
+42889508,2026-03-25,2026-10-01,190,Computational Design of a TCR-like Human V,Journal Article
+42876916,2026-08-19,2026-10-01,43,Lipid-Metal-Organic Framework Colloidosomes for Multimodal Encapsulation and Pol,Journal Article
+42851758,2026-05-29,2026-09-29,123,Unbiased Long-Read Whole-Genome Sequencing Enables High-Resolution Mapping of Tr,Journal Article
+42851502,2026-04-15,2026-08-25,132,Exact Formula of the Total Quasi-Steady State Approximation in Competitive Targe,Journal Article
+42846124,2026-02-19,2026-08-25,187,Intraoperative Trajectory Realignment Algorithm for Minimizing Screw Misplacemen,Journal Article
+42819776,2026-05-05,2026-09-05,123,A Boolean Seven-Layer Platelet Decision Model Models Consistently the Logic and ,Journal Article
+42819750,2026-05-19,2026-09-13,117,TattleTail: A Rule-Based Tool for Identifying Canonical Pyocin-Encoding Gene Clu,Journal Article
+42819612,2026-06-08,2026-08-13,66,Machine Learning in Stem Cell Research: From Biological Data to Clinical Transla,Journal Article|Review
+42819608,2026-06-23,2026-09-22,91,Design and Heterologous Production of Bagworm Silk-Inspired Proteins in ,Journal Article
+42780523,2026-05-19,2026-09-07,111,Probiogenomics as a Computational Biotechnology Framework: Safety-Gated Genome A,Journal Article|Review
+42774667,2026-03-17,2026-08-28,164,Leveraging Foundation Models for the Characterization of Small-RNA Properties.,Journal Article
+42774386,2025-12-20,2026-08-24,247,A New Unsupervised Machine Learning Method for Metabarcoding Analysis Based on S,Journal Article
+42769488,2026-03-27,2026-07-30,125,Boosting the Predictive Power of Virus-Specific T-Cell Clinical Trials via Gener,Journal Article
+42992201,2026-06-08,2026-08-31,84,Evolutionary Constraints Improve Protein Large Language Model Predictions for Pr,Journal Article
+42991764,2026-06-24,2026-09-04,72,Deep-Learning-Enhanced TopoStats for the Automated Quantification of DNA and Com,Journal Article
+42808009,2026-05-06,2026-07-23,78,ProNA3D: Distance-Based Analysis of Nucleic Acid-Containing Interfaces.,Journal Article
+42741476,2026-04-29,2026-08-30,123,Vertex Assignment for Frequency Chaos Game Representation of Proteins Affects Cl,Journal Article
+42741190,2026-04-02,2026-08-14,134,Dual Modulation of Adipogenesis and Lipolysis Augments Facial Adipose Tissue Res,Journal Article
+42729647,2026-02-11,2026-08-23,193,BeitAI-pHLA: Multiallele Peptide-HLA Class I Binding Prediction Using Protein La,Journal Article
+42729476,2026-04-13,2026-08-03,112,An Overview on T-Cell Engagers: The Current Position in Both the Biological and ,Journal Article|Review
+42724149,2026-05-15,2026-08-21,98,Generative Chemistry Platform for Small Molecules Targeting RNA: A Case Study fo,Journal Article
+42724007,2026-03-22,2026-07-08,108,Multi-state Structure Prediction of G Protein-Coupled Receptor Proteins via Prom,Journal Article
+42719324,2026-05-16,2026-07-13,58,Skill-File-Guided Virtual Screening: A Single-Target Formyl Peptide Receptor 2 C,Journal Article
+42719316,2026-05-20,2026-08-21,93,Reference-Free Microsatellite Instability Detection from Tumor Sequencing Using ,Journal Article
+42719290,2026-01-08,2026-06-02,145,"PatternExtract: A Facile, Scalable Pipeline for Point Pattern Generation from Sp",Journal Article
+42707586,2026-05-06,2026-08-19,105,A Deep-Learning-Based Scoring Framework for Large-Scale Multi-donor Cardiotoxici,Journal Article
+42707361,2025-12-03,2026-03-30,117,LigninFit: Stochastic Simulation Software for the Prediction and Analysis of Exp,Journal Article
+42694467,2026-06-14,2026-08-18,65,From Biomedical Datasets to Fairness-Aware Recommendations: An Integrated Data O,Journal Article
+42694444,2026-04-15,2026-07-22,98,Molecular Dynamics Simulations Demonstrate Reduced Antibiotic Affinity to Mirror,Journal Article
+42694300,2026-05-29,2026-08-13,76,Integrated Oral Microbiome and Metabolome Profiling Identifies Disease-Associate,Journal Article
+42688326,2026-04-07,2026-07-17,101,A Knowledge-Enhanced Multimodal Framework with Genomic Reconstruction for DLBCL ,Journal Article
+42683023,2026-06-18,2026-08-14,57,Exploratory Analysis of Electrical Impedance Tomography Features Associated with,Journal Article
+42682772,2026-04-23,2026-07-07,75,Benchmarking Vision Encoders for Image Classification in Ophthalmology.,Journal Article
+42666404,2026-05-05,2026-07-08,64,Global Hypomethylation in Cell-Free DNA Enables Noninvasive Colorectal Cancer Sc,Journal Article
+42643463,2025-10-12,2026-07-11,272,ProGenFixer: An Ultrafast and Accurate Tool for Correcting Prokaryotic Genome Se,Journal Article
+42639198,2026-05-26,2026-07-29,64,Microbiome-Driven Risk Stratification and Biotherapeutics in Radiation Enteritis,Journal Article|Review
+42644114,2025-12-15,2026-05-01,137,HELP-TCR: Harmonized Explainable Language Processing Toolkit for T Cell Antigen ,Journal Article
+42630349,2026-05-12,2026-07-23,72,Integrative Modeling of Read Depth and B-Allele Frequency Improves Single-Cell C,Journal Article
+42626122,2026-04-13,2026-06-21,69,"MetaMP Ecosystem for Unified, Auditable, and Benchmark-Ready Data for Reliable M",Journal Article
+42621141,2026-03-19,2026-07-01,104,,Journal Article
+42620692,2026-05-13,2026-07-13,61,ARACRA: Automated RNA-seq Analysis for Chemical Risk Assessment.,Journal Article
+42620685,2026-04-24,2026-07-22,89,Cavity-Filling Mutations as a Strategy to Stabilize Prefusion Viral Fusion Prote,Journal Article|Review
+42614428,2026-05-08,2026-07-29,82,KG-DFI: A Prediction of Drug-Food Interactions Based on Knowledge Graph Embeddin,Journal Article
+42614421,2026-04-19,2026-07-06,78,Controllability Analysis of Intercellular Protein-Protein Interaction Networks.,Journal Article
+42643879,2026-05-25,2026-07-22,58,Dual Cross-Attention Network for Hierarchical Feature Fusion in Protein-Protein ,Journal Article
+42602309,2026-05-19,2026-07-29,71,UNKAI: A Protein Functional Identity Prediction Model Based on ESM-C Latent Repr,Journal Article
+42602277,2026-04-30,2026-07-17,78,Cell Population Dynamics Informed by Cell-Cycle Regulation: A Deterministic Mode,Journal Article|Review
+42597399,2026-04-04,2026-07-17,104,Predicting Strain-Specific Metabolic Capabilities in the Genus ,Journal Article
+42582689,2026-05-10,2026-07-13,64,Cross-Species Multitask Learning with Molecular and ADME Descriptors for Liver M,Journal Article
+42582596,2026-04-08,2026-05-26,48,Gut Microbiota-Metabolite Alterations Associated with Early Metabolic Dysfunctio,Journal Article
+42582458,2026-04-23,2026-07-23,91,STRUMP-I: Structure-Based Machine Learning Approach to pMHC-I Binding Prediction,Journal Article
+42577586,2026-05-21,2026-07-17,57,Integrated Approaches in Drug Repositioning Highlight Ouabain and Helenalin as P,Journal Article
+42577583,2026-04-17,2026-07-18,92,Higher Plasma Saturated and Omega-6 Fatty Acids Associated with Cholesterol Home,Journal Article
+42564384,2026-05-25,2026-07-18,54,Association between Urinary-Extracellular-Vesicle-Enriched Proteome Dynamics and,Journal Article
+42564310,2026-03-23,2026-07-14,113,A Physics-Inspired Approach to Improve Oligonucleotide Design and Gene Synthesis,Journal Article
+42558761,2026-06-09,2026-07-23,44,A Scalable MNase-seq Framework for Reproducible Nucleosome Profiling across Plur,Journal Article
+42558753,2026-05-22,2026-07-18,57,Exploring the Binding Specificity of Siglec-Derived Peptides to Human Primary Am,Journal Article
+42558752,2026-02-01,2026-06-25,144,Deconstructing the Interoperability Stack: A Comparative Technical Analysis of H,Journal Article|Review
+42558747,2026-04-25,2026-07-08,74,Computational Modeling of Pro-inflammatory Cytokine-Enhanced Blood Coagulation.,Journal Article
+42553390,2026-03-10,2026-06-28,110,Fractal and Machine Learning Analyses of MALDI-TOF Mass Spectrometry Data in Gli,Journal Article
+42549048,2026-05-18,2026-07-13,56,The Redesign of the Molecular Scaffold of Viral Ion Channel Blockers.,Journal Article
+42548997,2026-05-06,2026-07-01,56,Structural and Computational Insights into the Attenuated Innate Immune Recognit,Journal Article
+42548924,2026-03-31,2026-07-01,92,SARS-CoV-2 NSP8-Derived Peptide Effectively Suppresses the Activity of Helicase ,Journal Article
+42523824,2026-05-18,2026-07-11,54,Theta-Defensin Proteins: Conformational Variability and Environmental Effects.,Journal Article
+42516939,2026-05-20,2026-07-13,54,From Raw Hospital Records to an AI-Ready Surveillance Dataset: A FAIR-Compliant ,Journal Article
+42500329,2026-02-02,2026-04-28,85,Classifying Diabetic and Healthy ,Journal Article
+42500328,2025-10-30,2026-06-02,215,Epigenomics-Guided Multi-Omics Integration Uncovers a Lipid-Metabolic Signature ,Journal Article
+42495004,2026-03-29,2026-07-06,99,Phosphorylation of a Tumor-Derived ASXL2 Epitope Remodels the HLA-Bound Peptide ,Journal Article
+42495003,2026-01-31,2026-06-13,133,Structural Modeling of Protein-DNA Interactions Underlying Genome Copy Number Va,Journal Article
+42495002,2026-03-11,2026-06-30,111,BlendSplice: A Frequency-Blended Generative Framework for ,Journal Article
+42495001,2026-01-08,2026-05-09,121,GSCI: A Generative and Sparse Compressed Sensing Imputation Framework for Single,Journal Article
+42487740,2025-11-06,2026-06-02,208,Analyzing DNA Replication Fork Stability and Collapse Using Chromatin Fiber Anal,Journal Article
+42487739,2025-12-05,2026-06-30,207,Engineering Magnetic Beads for Affinity Enrichment of Exosomes.,Journal Article
+42483524,2026-03-05,2026-06-30,117,p53 Orchestrates the Immunogenic-Tolerogenic Pyroptosis Switch in Non-Small Cell,Journal Article
+42491429,2026-04-10,2026-06-23,74,The Interaction between the Tyrosine Kinase Receptor EphA2 and RNF5: Structural ,Journal Article
+42491358,2026-04-06,2026-06-19,74,NCES: A Cell-Specific Network-Augmented Essentiality Framework for Cancer Therap,Journal Article
+42465583,2026-02-24,2026-06-05,101,Prediction of DNA N4-Methylcytosine Sites Based on a Position-Aligned Multi-bran,Journal Article
+42454105,2026-02-06,2026-06-21,135,GxP-Ready Single-Cell RNA-seq and Spatial Transcriptomics End-to-End Pipeline fo,Journal Article
+42454104,2026-03-21,2026-06-03,74,MiracleNet: A Biologically Interpretable Machine Learning Model for Resected Non,Journal Article
+42454103,2026-03-06,2026-06-16,102,Optimizing Histatin 5: Effects of K13 and K17 Substitutions on Proteolytic Stabi,Journal Article
+42445524,2026-03-06,2026-06-11,97,Calibrated Weighted Rank Aggregation for Virtual Screening Independently Redisco,Journal Article
+42445523,2026-04-09,2026-06-21,73,SLECA: A Single-Cell Atlas of Systemic Lupus Erythematosus Enabling Rare-Cell Di,Journal Article
+42433270,2026-05-08,2026-06-23,46,D81 Mutants Reveal Hidden EF-Tu Diversity while Natural Sequences Preserve Aspar,Journal Article
+42828363,2026-03-01,2026-06-08,99,Toward Responsible and Privacy-Preserving Generation of Inpatient Clinical Disch,Journal Article
+42428521,2026-02-09,2026-06-09,120,Machine-Learning-Based Prediction of Clinical Outcomes in Gliomas Using Glycomic,Journal Article
+42559084,2025-12-11,2026-05-05,145,A Co-attention Mechanism of Jointly Capturing Sequence and Structure Features fo,Journal Article
+42828407,2026-05-01,2026-06-19,49,Automated Large-Scale Extraction of Nanotoxicity Data from the Literature Using ,Journal Article
+42416329,2026-03-30,2026-06-08,70,Experimental and Mechanistic Validation of PARP1pred for Identifying Potent Lead,Journal Article
+42416328,2026-04-15,2026-06-06,52,DepMicroDiff: Diffusion-Based Dependency-Aware Multimodal Imputation for Microbi,Journal Article
+42416269,2026-05-15,2026-06-21,37,Simulating Multicolor Super-Resolution Imaging Using an RGB Camera.,Journal Article
+42404062,2026-03-01,2026-05-11,71,MetaphorPrompt2-A Structure and Function-Focused Approach for Extracting Causal ,Journal Article
+42404061,2026-04-08,2026-06-16,69,Microbiome-Metabolome Crosstalk in HPV Pathogenesis: From Ecosystem Dynamics to ,Journal Article|Review
+42404060,2026-03-25,2026-05-14,50,Minimum-Cost Synthetic Genome Planning: An Algorithmic Framework.,Journal Article
+42395897,2026-04-07,2026-06-05,59,Functional Genomic Evidence for Candidate Small Viral RNA-Mediated Epigenetic In,Journal Article
+42614712,2026-04-09,2026-06-13,65,MetaOmixTools: A User-Friendly Web Suite for Meta-analysis of Ranked Features an,Journal Article
+42382522,2026-02-09,2026-04-27,77,From Pixels to Patterns: A Multidimensional Framework to Decode Cytoskeletal Org,Journal Article|Review
+42382521,2026-03-11,2026-06-09,90,A Large Concept Model for Mechanistic Simulation of Disease Trajectories: A Hypo,Journal Article
+42376644,2026-04-15,2026-06-03,49,Adversarial Sequence Mutations in AlphaFold and ESMFold Reveal Nonphysical Struc,Journal Article
+42376643,2026-04-08,2026-06-06,59,High-Throughput Prediction of Protein-Protein Interactions Uncovers Hidden Molec,Journal Article
+42614934,2026-02-18,2026-05-15,86,Artemis: Harnessing Knowledge Graphs for Next-Generation Drug Target Prioritizat,Journal Article
+42368495,2026-03-26,2026-06-02,68,A Region-Aware Structured Framework Improves Prediction of Gene Expression from ,Journal Article
+42368494,2026-01-27,2026-06-03,127,Ensemble Machine Learning Approaches Predict Survival in Lower-Grade Glioma Base,Journal Article
+42614996,2026-02-28,2026-05-22,83,Core-Periphery Microbiota Organization Is Associated with Functional Resilience ,Journal Article
+42614816,2026-04-14,2026-06-03,50,Comparative 5' IsomiRome Analysis Uncovers Dysregulated 5' IsomiRs in ,Journal Article
+42828371,2026-05-01,2026-05-27,26,AETHER: Video-Based Smartphone Free Flap Monitoring Using Spatial Phase Coherenc,Journal Article
+42328538,2026-02-03,2026-03-29,54,QeITH: Quantifies Tumor Ecosystem Heterogeneity to Predict Cancer Progression an,Journal Article
+42328536,2026-04-04,2026-06-03,60,Beyond Random Splits: Assessing the Generalization of Graph and Vector Models fo,Journal Article
+42558798,2026-02-16,2026-04-19,62,Digital Twin Monitoring System for Chronic Disease Patients: A Simulation-Based ,Journal Article
+42273235,2026-03-21,2026-05-07,47,"Lineage-Specific Associations between the Resistome and Mobilome across 10,500 G",Journal Article
+42273234,2026-01-06,2026-04-22,106,Leveraging Pretrained Neural Network Models for the Classification of Tumor Cell,Journal Article
+42273233,2026-02-07,2026-05-19,101,Allosteric Activation through Coordinated Energy Landscape Reweighting and Infor,Journal Article
+42267142,2026-03-06,2026-05-13,68,Predicting Single-Stranded DNA Oligonucleotides 3D Structures: An Open Issue.,Journal Article
+42267141,2026-02-27,2026-05-15,77,,Journal Article
+42267140,2026-03-23,2026-05-14,52,BioPipelines: Accessible Computational Protein and Ligand Design for Chemical Bi,Journal Article
+42267139,2026-03-30,2026-05-21,52,Integrated Multi-Tissue Transcriptomics Reveals Antagonistic Pleiotropy in Aging,Journal Article
+42828413,2026-02-03,2026-05-19,105,Mapping Clinical Intent in Internet Hospitals: Identifying and Profiling Patient,Journal Article
+42643899,2025-12-14,2026-04-15,122,Machine Learning for Predicting 12-Month Survival after Liver Transplantation: T,Journal Article
+42441082,2026-01-26,2026-03-28,61,caRBP-Pred: Leveraging Protein Language Models for the Prediction of Chromatin-A,Journal Article
+42256461,2026-02-23,2026-04-08,44,Family-Specialized Transformer for L-cystathionine gamma-lyase Engineering and I,Journal Article
+42828390,2026-04-01,2026-05-11,40,Quantum Effects in Evolution: Terrestrial Fine-Tuning of Magnetic Parameters.,Journal Article
+42245398,2026-01-21,2026-04-13,82,Graph Topology Reframes the Coherence of Cell-State Manifold Inference under Het,Journal Article
+42231908,2026-03-04,2026-04-22,49,LncRCD: A Comprehensive Database for Pan-Cancer Characterization of lncRNAs Rela,Journal Article
+42231907,2026-01-28,2026-04-28,90,A Systematic Evaluation of Protein Phase Separation Predictors across Diverse Pr,Journal Article
+42231906,2026-03-02,2026-05-07,66,Phospholipids that Plug the Pores of Cholesteryl Ester Transfer Protein Control ,Journal Article
+42231905,2026-01-28,2026-04-20,82,"Protein Design Enters the Artificial Intelligence Era: Foundations, Tools, and E",Journal Article|Review
+42231904,2026-02-26,2026-05-04,67,Integrative Multiomics and Single-Cell Profiling Identify TNFRSF1A,Journal Article
+42221851,2025-12-25,2026-04-15,111,Stability-Driven Pose Prediction and Ligand Design via Contact Persistence Analy,Journal Article
+42221850,2026-02-25,2026-04-25,59,Genome-Scale Nuclear Markers Provide Strong Evidence for Species-Level Different,Journal Article
+42828401,2026-02-22,2026-04-10,47,ThrombUS+ Project: Toward Wearable Continuous Point-of-Care Monitoring for Deep ,Journal Article
+42212047,2025-12-14,2026-05-02,139,Deciphering the Structural Basis of Allosteric Inhibition of Mutant Epidermal Gr,Journal Article
+42199377,2025-12-11,2026-04-17,127,Revisiting the Ofatumumab Epitope on CD20 through Integrative Molecular Dynamics,Journal Article
+42199376,2025-10-22,2026-04-08,168,DeepMetabio-mCRC Screener: A Multi-Omics Deep Learning Framework for Early Risk ,Journal Article
+42199375,2026-03-03,2026-04-17,45,Optimized Quantitative Bacterial Two-Hybrid (qB2H) for Protein-Protein Interacti,Journal Article
+42179916,2025-12-01,2026-05-06,156,Rapid 3D Immunolabeling and Light Sheet Microscopy for Quantitative Analysis of ,Journal Article
+42179915,2026-02-13,2026-04-20,66,High-throughput Screening of Sequence Elements Associated with RNA Localization.,Journal Article
+42169729,2026-02-22,2026-04-17,54,Molecular Dynamics Simulations of 4 ,Journal Article
+42158555,2026-01-22,2026-04-10,78,The Role of Astrocyte-Neuron Interactions in Shaping Neuronal Maturation during ,Journal Article
+42158110,2026-01-22,2026-04-17,85,MicroRNA Enrichment and Docking-Based Evaluation of Ilomastat Targeting of MMP-2,Journal Article
+42158108,2026-01-07,2026-04-17,100,Informative Missingness in Nominal Data: A Graph-Theoretic Approach to Revealing,Journal Article
+42158107,2025-12-05,2026-03-15,100,DrugForm-TAS: Target-Agnostic Selectivity as Proteome-wide Binding Propensity Es,Journal Article
+42828400,2026-02-05,2026-04-10,64,Feasibility and Usability of Home-Based Visual Evoked Potential Electroencephalo,Journal Article
+42146907,2025-11-07,2026-03-25,138,TRACE-DDI: A Hybrid Framework of Transformer-GAT Context Encoder and Pathway-Anc,Journal Article
+42146905,2026-03-04,2026-04-17,44,Conserved Motifs in the Ligand-Binding Domain of TetR Family Regulators: Identif,Journal Article
+42146903,2026-01-13,2026-04-22,99,TAPINTO: A Novel Algorithm for Tumor-Associated Antigen Prediction Based on Info,Journal Article
+42146899,2026-02-12,2026-04-17,64,SpaGene: A Deep Adversarial Framework for Spatial Gene Imputation.,Journal Article
+42146897,2026-01-30,2026-04-20,80,An Integrative Framework Identifies Cooperative Targeting of Host Pathways by Ti,Journal Article
+42146908,2026-01-02,2026-04-10,98,Graph Neural Networks Reveal Candidate Protein Biomarkers Underlying Abdominal A,Journal Article
+42146906,2025-12-30,2026-03-31,91,Ecological and Functional Stratification of the Stool Microbiome Predicts Respon,Journal Article
+42146904,2025-11-23,2026-04-17,145,Next-Generation Sequencing Dataset Downloader and In Silico Sequence Mining: Gra,Journal Article
+42146902,2026-01-25,2026-04-15,80,Promoting Effects of Urinary Proteins from Stone Formers and Influence of Their ,Journal Article
+42146901,2025-11-13,2026-04-21,159,Latent Factor Modeling Reveals Unexpected Spatial Heterogeneity in Human Alzheim,Journal Article
+42146900,2025-12-09,2026-04-12,124,Comparative Analysis of Pathology Foundation Models for Automated Detection of T,Journal Article
+42146898,2026-02-22,2026-04-19,56,DNA Methylation in Blood Samples from Malignant Mammary Tumors of Companion Dogs,Journal Article
+42137879,2025-12-05,2026-04-10,126,A Systems-Level Transcriptomic Framework Identifies Shared Cellular Hubs in Oste,Journal Article
+42828077,2026-02-26,2026-04-13,46,Gold Nanoparticle-Based Systems for Targeting the Ara h2 Allergen: A Molecular M,Journal Article
+42124927,2025-10-29,2026-04-09,162,Hybrid Physics-Informed and Bayesian Modeling of Single-Nanoparticle-Cell Adhesi,Journal Article
+42124926,2026-01-13,2026-04-13,90,A Frameshift Mutation in the Methyltransferase ,Journal Article
+42110215,2026-01-28,2026-03-31,62,Computational Structural Analysis Predicts Host-Range Promiscuity and Antiviral ,Journal Article
+42110217,2025-12-17,2026-04-09,113,SpheronizaTor: Spherical Voxelization for Interpretable Protein Microenvironment,Journal Article
+42110216,2025-12-11,2026-04-09,119,CytokineProfile: An Integrated Web Tool for Cytokine Profiling Analysis.,Journal Article
+42110214,2025-11-14,2026-04-08,145,"Transformer-Based Multiomics Study Identifies Important Role of Glycine, Serine,",Journal Article
+42110213,2025-12-12,2026-04-06,115,Multiobjective Design of Growth Media with Genome-Scale Metabolic Models and Bay,Journal Article
+42110212,2026-02-02,2026-04-15,72,PRDM1 Is Associated with Chemoradiotherapy-Associated Enrichment of Adaptive NK ,Journal Article
+42093818,2025-12-17,2026-04-02,106,Knowledge Discovery and Drug-Repurposing Framework for Pancreatic Ductal Adenoca,Journal Article
+42093817,2025-11-25,2026-04-09,135,TDAGENE: Inference of Gene Regulatory Network Based on Topological Data Analysis,Journal Article
+42088853,2025-11-18,2026-03-24,126,Shaping Cell Identity: Global Transcriptome and Pathway Shifts during Mouse Mamm,Journal Article
+42088852,2025-11-13,2026-04-13,151,Rational Targeting and gRNA Design for Enhancing Quorum Quenching in ,Journal Article
+42088851,2026-02-24,2026-04-09,44,A Hybrid Modeling Framework for Predictive Digital Twins of CHO Cell Culture.,Journal Article
+42088850,2025-12-18,2026-03-28,100,Network-Based Prediction of Oligodendroglioma Driver Gene Candidates within the ,Journal Article
+42494785,2025-11-18,2026-03-31,133,End-to-End Pipeline Integrating Local Small Language Models and Machine Learning,Journal Article
+42078489,2025-12-27,2026-03-16,79,Using Steady-State Visual Evoked Potentials to Characterize Wide-Ranging Retinop,Journal Article
+42063947,2025-12-23,2026-04-02,100,Air Bacterial Microbiomes in Hospitals: Case Studies from a Metropolis and a Sma,Journal Article
+42828399,2026-01-22,2026-03-30,67,Rational Immunogenicity Modulation of Virus-Like Particles by VLPIM.,Journal Article
+42057778,2025-10-11,2026-02-18,130,Structure-Aware Compound-Protein Affinity Prediction via Graph Neural Networks w,Journal Article
+42052042,2026-02-06,2026-04-02,55,AI-Driven De Novo Binder Design: From Structure Prediction to Closed-Loop Optimi,Journal Article|Review
+42052041,2025-11-20,2026-03-09,109,intDesc-AbMut: A Tool for Describing and Understanding How Antibody Mutations Im,Journal Article
+42040258,2025-12-01,2026-03-21,110,The Impact of Cervical Cytology Category Imbalance on Self-Supervised Representa,Journal Article
+42040257,2025-12-13,2026-03-23,100,Tui: A Multigenerational and Expert-Correctable Tracker for Cellular Dynamics.,Journal Article
+42040254,2026-01-21,2026-04-02,71,An Interpretable Omics-to-Image Transformer Framework for Cancer Prognosis Predi,Journal Article
+42040256,2026-02-05,2026-03-21,44,Electromagnetic Navigation in Mandibular Reconstruction Using Autologous Grafts:,Journal Article
+42040255,2025-09-27,2026-03-02,156,Improving Face Age Prediction by Using Multiple-Angle Photos.,Journal Article
+42028238,2025-11-04,2026-03-17,133,Regulation Ratio: A Singular Multi-Omic Measurement of Gene Regulatory Mechanism,Journal Article
+42028237,2025-12-03,2026-03-24,111,MUC13-Associated Molecular Interactome in Pancreatic Cancer.,Journal Article
+42158109,2025-11-12,2026-03-28,136,Differential Impact of Substrate Peptides on Interdomain Interactions in Severe ,Journal Article
+42021835,2025-12-11,2026-03-23,102,FUNCellA: A Tool for Single-Sample Enrichment Analysis and Relative Pathway Acti,Journal Article
+42021834,2026-01-24,2026-03-21,56,How Hydration Weakens Collagen: A Mesoscale Energy Decomposition of Type I and T,Journal Article
+42017051,2026-01-22,2026-03-21,58,FAMeDB: A Curated Database for the Analysis of Fungal Aromatic Compound Metaboli,Journal Article
+42017050,2026-01-28,2026-03-22,53,Long-Read Sequencing Reveals RNA Splicing Complexity in Human Diseases.,Journal Article|Review
+42017049,2025-10-22,2026-03-06,135,Eigenvalue Ratios Reveal Shared Binding Pocket Shapes in RNA and Protein Structu,Journal Article
+42017048,2025-12-17,2026-03-18,91,MSICKB: A Curated Knowledgebase for Exploring Molecular Heterogeneity and Biomar,Journal Article
+42007176,2025-10-26,2026-03-12,137,"Synthesis, Biological Studies, and ",Journal Article
+42007177,2026-01-08,2026-03-10,61,Dual PTP1B/DPP4 Inhibitory Potential of ,Journal Article
+41993879,2025-12-27,2026-03-15,78,Identification of a Novel Trifluoromethyl-Bearing Flavonoid as a Promising Andro,Journal Article
+41982677,2025-11-26,2026-03-12,106,CancerSubtypeXplore: A Modular Platform for Multiomics Cancer Subtype Prediction,Journal Article
+41982676,2025-11-23,2026-03-07,104,A Systematic Literature Review on Integrated Deep Learning and Multiagent Vision,Journal Article|Review

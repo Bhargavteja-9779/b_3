@@ -1,0 +1,201 @@
+pmid,received,accepted,days,title,pubtypes
+42585574,2025-11-06,2026-06-15,221,SCONE: a subset-contrastive method for multi-omics network embedding.,Journal Article
+42537003,2026-03-26,2026-07-06,102,Graph designs for deep learning-based multi-omics integration.,Journal Article|Review
+42537002,2026-03-24,2026-07-06,104,SSAS-GO: structure-sequence adaptive synergy network for protein function predic,Journal Article
+42537001,2026-01-26,2026-07-06,161,RiSpy: a feature selection-based fingerprinting framework for accurate identific,Journal Article
+42531064,2026-02-04,2026-06-29,145,STGAT: spatial domain identification of consecutive slices based on graph contra,Journal Article
+42531063,2026-01-29,2026-07-07,159,Cell line-specific gene network enrichment analysis for interpreting continuous ,Journal Article
+42531062,2026-03-14,2026-07-06,114,Navigating cell maps by deep learning integration of single-cell and spatially r,Journal Article
+42531061,2026-01-29,2026-07-01,153,Efficient reconstruction of full-length RNA isoforms using ISAtools and large-sc,Journal Article
+42531060,2026-03-24,2026-06-24,92,Cell type-specific dissection of cell death programs during ovarian aging.,Journal Article
+42378398,2026-01-31,2026-05-31,120,STED: flexible cross-modal topic modeling infers cell-type-specific regulatory l,Journal Article
+42378397,2026-02-19,2026-05-06,76,A knowledge-guided deep learning framework for quantitative nucleic acid testing,Journal Article
+42372296,2026-01-28,2026-05-28,120,Optimal transport for label transfer in single-cell multi-omics integration.,Journal Article
+42372295,2025-08-08,2026-05-24,289,Continuous multi-omics pathway enrichment analysis resolves hidden functional he,Journal Article
+42366621,2026-02-26,2026-05-28,91,"Evaluating completeness, coherence, and consistency of genome-scale function ann",Journal Article|Review
+42366620,2025-08-01,2026-05-27,299,Transformers for single-cell RNA sequencing: a survey.,Journal Article|Review
+42366619,2026-01-23,2026-05-28,125,CLABP: a contrastive learning framework integrating protein language models and ,Journal Article
+42348840,2025-09-19,2026-04-24,217,Toward the regularization of E value from BLAST similarity search into a dissimi,Journal Article
+42341216,2026-03-04,2026-05-30,87,scDeepAPA: a deep learning framework for single-cell alternative polyadenylation,Journal Article
+42341215,2026-01-15,2026-05-27,132,scTumorDrug: predicting cell-type-specific drug responses for heterogeneous tumo,Journal Article
+42328844,2026-03-01,2026-05-31,91,CanLRHI: a multimodal pretraining model for cell death analysis in cancer pathol,Journal Article
+42328843,2026-03-03,2026-05-28,86,ModelistsGCN: a multimodal graph convolutional network framework for single-cell,Journal Article
+42328842,2026-02-13,2026-05-18,94,STORM: spatial transcriptomics optimization by resolution via matrix factorizati,Journal Article
+42328841,2026-02-10,2026-05-20,99,ST2HE: enhancing spatial transcriptomics interpretability via virtual staining f,Journal Article
+42323879,2026-02-21,2026-05-24,92,SPOmiAlign: a modality-agnostic computational framework for multimodal spatial o,Journal Article
+42323878,2026-03-24,2026-05-22,59,Comprehensive review and assessment of multi-species splicing variant prediction,Journal Article|Review
+42323877,2026-01-07,2026-05-28,141,The sequence alignment problem: boundary conditions as the unifying principle.,Journal Article|Review
+42319256,2026-02-13,2026-05-15,91,Modeling DNA storage retrieval reliability via sequencing coverage depth.,Journal Article
+42319255,2025-11-04,2026-05-18,195,Porcine MutBERT: a family of lightweight genomic foundation models for functiona,Journal Article
+42319254,2026-03-15,2026-05-21,67,Graph-based RNA structural representation reveals determinants of subcellular lo,Journal Article
+42319253,2026-03-03,2026-05-26,84,RNA design: update on computational frameworks and programs for inverse RNA fold,Journal Article|Review
+42319252,2025-10-10,2026-05-15,217,The role of protein embeddings for protein-protein interaction prediction with g,Journal Article
+42319251,2025-09-22,2026-05-10,230,Computational prediction of replication origins: a comparative review of methods,Journal Article|Review|Comparative Study
+42308424,2026-02-06,2026-05-16,99,Machine learning-guided multimodal profiling defines perturbed immune states at ,Journal Article
+42308423,2026-02-09,2026-05-22,102,MIFNDRA: an innovative knowledge-enhanced multimodal fusion and graph learning f,Journal Article
+42308422,2025-09-10,2026-05-22,254,DeepPTMPred: a multi-modal deep learning framework for accurate prediction of pr,Journal Article
+42308421,2026-02-09,2026-05-26,106,GatorSC: multi-scale cell and gene graphs with mixture-of-experts fusion for sin,Journal Article
+42308420,2026-02-04,2026-05-20,105,MAPLE: interpretable deep learning identifies selective antimicrobial peptides u,Journal Article
+42308419,2026-01-17,2026-05-18,121,Hypergraph learning with multi-dimensional metabolite feature extractions and st,Journal Article
+42308418,2026-02-27,2026-05-21,83,Current trends and challenges in deciphering single molecule resolution maps of ,Journal Article|Review
+42302280,2025-10-20,2026-05-15,207,Empowering multifaceted analysis of spatial transcriptomics data with RGAST.,Journal Article
+42302279,2025-11-03,2026-05-16,194,From association to causation: a decision-aware framework for reproducible bioma,Journal Article
+42302278,2025-12-09,2026-05-10,152,Cytokine-driven immunogenicity prediction: integrating HLA binding and cytokine ,Journal Article
+42297379,2025-10-28,2026-04-21,175,SwiftTCR: efficient computational docking protocol of TCRpMHC-I complexes using ,Journal Article
+42297378,2026-02-09,2026-05-12,92,VIRSE: a variational Bayesian framework for RNA structural ensemble inference.,Journal Article
+42289053,2026-01-25,2026-05-18,113,MMP3C v2: a network-based framework decoding metabolic plasticity in rheumatoid ,Journal Article
+42289052,2025-11-29,2026-05-06,158,geneSCOPE: gene spatial co-occurrence of pairwise expression.,Journal Article
+42289051,2026-03-01,2026-05-16,76,GraphChIAr: genome-wide super-resolution reconstruction of protein-mediated remo,Journal Article
+42289050,2025-10-29,2026-05-18,201,Predicting protein-protein interaction sites based on dynamic perception mechani,Journal Article
+42289048,2026-02-28,2026-05-14,75,Decoding disease and therapy through multiomics integration and systems analysis,Journal Article|Review
+42289047,2025-12-09,2026-05-12,154,A unified framework for selecting and evaluating cell-type-specific gene co-expr,Journal Article
+42285550,2025-11-21,2026-05-13,173,MDCDR: predicting cancer drug response via multimodal feature fusion and feature,Journal Article
+42281400,2026-02-11,2026-05-07,85,gSV: a general structural variant detector using the third-generation sequencing,Journal Article
+42281399,2025-12-03,2026-05-06,154,An intrinsic sequence-structural profile for mRNA-delivered therapeutic antibodi,Journal Article
+42281398,2025-12-16,2026-05-11,146,Deep Prior Framework: integrating functional specificity with general plausibili,Journal Article
+42281397,2025-12-23,2026-04-16,114,CONTRA-IL6: an interpretable hybrid convolutional neural network and Transformer,Journal Article
+42261186,2025-12-06,2026-05-06,151,Accurate and efficient HiChIP interaction detection by modeling restriction enzy,Journal Article
+42261185,2025-11-02,2026-04-10,159,CRISPR-MBTF: a multi-branch transformer fusion framework for CRISPR-Cas9 off-tar,Journal Article
+42248583,2025-09-23,2026-04-27,216,"CryoFSL: an annotation-efficient, few-shot learning framework for robust protein",Journal Article
+42248582,2025-12-05,2026-05-06,152,Benchmarking TCR-pMHC structure prediction: a unified evaluation and CDR3-based ,Journal Article
+42248581,2025-10-16,2026-05-10,206,ProtDML: label-aware representation learning for broad-spectrum protein function,Journal Article
+42248580,2025-12-29,2026-05-11,133,scHILL: deciphering individual-level immune cell heterogeneity with single-cell ,Journal Article
+42242686,2026-01-12,2026-05-11,119,CSIE: cancer subtyping via inference and ensemble.,Journal Article
+42242685,2025-10-19,2026-05-11,204,DADA-EV: domain-adaptive diffusion autoencoder for estimating tissue- and cell-t,Journal Article
+42242684,2025-10-28,2026-05-10,194,Lense: optimizing data preprocessing in single-cell omics using large language m,Journal Article
+42242683,2026-02-12,2026-05-11,88,Identification and characterization of lncRNA-stemness-immune regulatory pattern,Journal Article
+42242682,2025-10-31,2026-05-10,191,Quantum ensembling methods for healthcare and life science.,Journal Article
+42242681,2025-12-28,2026-05-04,127,Assessing current capabilities for incorporating lipidomics in multiomics data i,Journal Article|Review
+42242680,2025-12-03,2026-05-12,160,Carcinogenicity prediction via multi-task learning of cross-organ representation,Journal Article
+42242679,2026-03-12,2026-05-12,61,APAdeg enhances differentially expressed gene inference by leveraging site-speci,Journal Article
+42242678,2026-02-11,2026-05-11,89,Pathogenicity prediction for noncanonical splice-altering variants based on mult,Journal Article
+42218722,2025-08-28,2026-04-26,241,USADAE: a deep learning approach to disentangle hidden covariates in RNA-seq dat,Journal Article
+42218721,2026-02-03,2026-05-05,91,CLCNet: a contrastive learning and chromosome-aware network for genomic predicti,Journal Article
+42218720,2025-12-16,2026-05-06,141,HighRes_Builder: improved access and modeling of noncanonical residues for prote,Journal Article
+42218719,2024-09-12,2025-03-23,192,scMVAF: a multi-view adaptive fusion clustering approach for single-cell RNA-seq,Journal Article
+42218718,2026-03-12,2026-05-11,60,AnnQ: reference-based quantification of cellular abnormality at single-cell reso,Journal Article
+42218717,2025-12-16,2026-05-04,139,"Artificial intelligence for antimicrobial resistance: advancing reproducibility,",Journal Article|Review
+42218716,2025-11-08,2026-05-10,183,InversePep: Diffusion-driven structure-based inverse folding for functional pept,Journal Article
+42218715,2025-12-16,2026-05-06,141,StackAge: an ensemble-based clock for precise quantification of biological age u,Journal Article
+42218714,2025-08-29,2026-04-19,233,Gene set analysis for time-to-event outcome: comparison of a new approach based ,Journal Article|Comparative Study
+42218713,2026-01-10,2026-05-06,116,Quantum computing applications in drug discovery.,Journal Article|Review
+42218712,2026-05-08,2026-05-11,3,"Response to ""Addressing flaws in the Seq2Topt dataset for the prediction of enzy",Journal Article
+42218711,2026-04-22,2026-05-06,14,Impact of control selection strategies on GWAS results: a study of prostate canc,Journal Article
+42218710,2026-02-06,2026-05-04,87,"QTLNetwork-MP: integrative mapping of additive, epistatic, and G × E effects for",Journal Article
+42218709,2026-05-03,2026-05-11,8,Addressing flaws in the Seq2Topt dataset for the prediction of enzyme optimal te,Journal Article
+42217192,2026-02-09,2026-04-24,74,Untangling or further entangling? Theoretical expansion of the structural landsc,Journal Article
+42217191,2025-11-25,2026-04-15,141,QSyncFold: quantum neural network for multidimensional sync-discovery in protein,Journal Article
+42202286,2025-12-19,2026-04-30,132,PVAED: prior-guided variational autoencoders with diffusion denoising for interp,Journal Article
+42202285,2025-11-20,2026-04-29,160,Inferring tumor absolute copy number and clonal substructure from single-cell ch,Journal Article
+42202284,2026-04-08,2026-05-06,28,Response to 'Impact of control selection strategies on GWAS results: a study of ,Journal Article
+42202283,2026-01-13,2026-05-04,111,Nonlinear kernel-based high-dimensional inference for set-based genetic associat,Journal Article
+42202282,2025-11-18,2026-04-19,152,ceQTL: a co-expression QTL model to detect a variant that affects transcription ,Journal Article
+42202281,2025-11-04,2026-05-04,181,The impact of transcriptome assembly algorithms on downstream quantification in ,Journal Article
+42184118,2025-11-10,2026-04-26,167,A comprehensive survey of computer vision methods for spatial transcriptomics.,Journal Article|Review
+42184117,2025-12-08,2026-04-25,138,Identifying batch-integrated domains from spatial transcriptomics via graph auto,Journal Article
+42184116,2025-10-20,2026-04-24,186,Out-of-distribution generalization enhances protein function annotation for low-,Journal Article
+42184115,2026-01-30,2026-04-29,89,KSDiffusion: conditional diffusion for kinase-specific phosphorylation site pred,Journal Article
+42184114,2026-01-22,2026-04-21,89,GOLDEN fusion: a graph-oriented learning with domain-embedding network fusion fo,Journal Article
+42184113,2026-01-05,2026-04-28,113,ac4C modification sites prediction in human mRNA: a complete review.,Journal Article|Review
+42184112,2025-12-02,2026-04-19,138,Proximal regularization of deep residual neural networks applied to high-dimensi,Journal Article
+42184111,2026-01-13,2026-04-23,100,WNetAlign: fast and accurate spectra alignment using truncated Wasserstein dista,Journal Article
+42184110,2025-09-24,2026-04-26,214,ssNetShift: single-sample metabolic network rewiring reveals hidden prognostic s,Journal Article
+42184109,2026-01-06,2026-04-21,105,"Rethinking bioinformatics in liquid-liquid phase separation: data resources, pre",Journal Article|Review
+42184108,2025-11-13,2026-04-27,165,Decoding causal m6A: a bioinformatics roadmap for psychiatric disorders.,Journal Article|Review
+42184107,2026-01-12,2026-04-24,102,Comparative review of artificial intelligence for transcriptomic biomarker disco,Journal Article|Review|Comparative Study
+42177640,2025-07-17,2026-04-24,281,"A scalable, multi-resolution consensus clustering approach for prioritizing robu",Journal Article
+42166427,2025-12-30,2026-04-07,98,Artificial intelligence in drug research and development: a review of methods an,Journal Article|Review
+42160739,2025-11-29,2026-04-16,138,From mechanistic modeling to AI-driven design: computational strategies for targ,Journal Article|Review
+42160738,2026-02-16,2026-04-27,70,The next paradigm in bioinformatics: a review of multi-agent systems and foundat,Journal Article|Review
+42153762,2025-07-17,2026-03-07,233,Statistical knockoffs improve biomarker discovery from transcriptomic data.,Journal Article
+42153323,2025-11-05,2026-04-21,167,DCVBin: a novel binning method for single-sample metagenomes based on DNA langua,Journal Article
+42153322,2025-11-04,2026-04-05,152,Foundation models and deep learning for cancer drug response prediction: a frame,Journal Article|Review
+42153321,2025-03-23,2026-04-19,392,A novel machine learning-based algorithm for eQTL identification reveals complex,Journal Article
+42153320,2025-12-03,2026-04-16,134,MuFGPS: enhancing liquid-liquid phase separation protein prediction through mult,Journal Article
+42153319,2025-10-01,2026-04-15,196,Contemporary data-driven innovations in peptide-based therapeutic design.,Journal Article|Review
+42153318,2025-11-25,2026-04-15,141,"Decoding extremophiles: insights from bioinformatics, machine learning, and data",Journal Article|Review
+42153317,2026-03-24,2026-04-22,29,On using clustering statistics for assessing plasmid binning tools accuracy.,Journal Article
+42153316,2026-04-24,2026-04-24,0,Twenty-five years of briefings in bioinformatics.,Journal Article
+42139163,2025-12-21,2026-04-16,116,scMarkerGene: an interpretable neural network framework for cell-type-specific m,Journal Article
+42139162,2025-11-21,2026-03-11,110,Estimating tumour immune infiltration: methodological convergence across histolo,Journal Article|Review
+42132951,2025-12-25,2026-04-19,115,CEDR: robust consensus cancer subtyping with multi-omics data via ensemble dimen,Journal Article
+42132950,2025-10-29,2026-04-19,172,GEDO: topology-based inference of gene module activity in Sjögren's disease.,Journal Article
+42132949,2026-01-13,2026-04-16,93,Shoebill: an interpretable AlphaFold2-informed predictor of protein crystallizat,Journal Article
+42132948,2025-11-24,2026-04-15,142,"Artificial Intelligence in genomics: a comprehensive survey of methods, resource",Journal Article|Review
+42114120,2025-11-12,2026-04-10,149,Cross-modality representation and multi-sample integration of spatially resolved,Journal Article
+42114119,2025-11-20,2026-04-10,141,Biased multi-view contrastive learning with attentive masking for spatial transc,Journal Article
+42114118,2025-10-02,2026-01-31,121,MT-ConBiFormer-GPT: multi-target molecular generation for low-data drug discover,Journal Article
+42114117,2025-10-21,2026-04-10,171,GraphLooper: predicting chromatin loops based on hierarchical multi-view graph p,Journal Article
+42114116,2025-11-03,2026-04-16,164,Semi-supervised disentangled representation learning for single-cell RNA sequenc,Journal Article
+42108634,2025-08-13,2026-04-10,240,GAMMI: graph-guided contrastive and adversarial integration of single-cell and s,Journal Article
+42108633,2025-11-18,2026-04-12,145,Accessibility in proteins and RNAs interactions prediction with machine learning,Journal Article|Review
+42108632,2026-02-04,2026-04-09,64,Computational paradigms for antimicrobial resistance prediction: integrating mul,Journal Article|Systematic Review
+42108631,2025-12-02,2026-04-15,134,Toward trustworthy artificial intelligence in multi-omics: a review of reproduci,Journal Article|Review
+42108630,2025-10-13,2026-04-15,184,SE(3)-PROTACs: Geometric deep learning for PROTAC degradation prediction.,Journal Article
+42089753,2026-01-13,2026-04-02,79,Benchmarking computational methods for multi-omics biomarker discovery in cancer,Journal Article
+42080590,2025-11-25,2026-04-07,133,Comprehensive evaluation of artificial intelligence-empowered approaches for pro,Journal Article
+42080589,2026-01-14,2026-04-01,77,MLN2SVG: domain-aware spatially variable gene detection using contrastive variat,Dataset|Journal Article
+42101928,2025-10-28,2026-04-07,161,DiSCO: deconvoluting spatial transcriptomics via combinatorial optimization with,Journal Article
+42101927,2025-11-23,2026-04-02,130,When complexity does not pay: benchmarking deep learning and ensemble methods fo,Journal Article
+42101926,2025-08-28,2025-12-24,118,Strategies for constructing context-specific protein-protein interaction network,Journal Article|Review
+42101925,2025-07-18,2026-04-02,258,A systematic review of machine learning on clinical MALDI-TOF MS.,Journal Article|Systematic Review
+42089752,2026-01-05,2026-04-12,97,MuRaL-indel: a deep learning framework for building insertion and deletion mutat,Journal Article
+42089751,2025-10-27,2026-04-05,160,From early-onset asthma to chronic obstructive pulmonary disease: potential medi,Journal Article
+42089750,2025-12-25,2026-02-20,57,When intelligence begins to act: a thoughtful appraisal of agentic AI in biomedi,Journal Article
+42089749,2025-10-02,2026-04-19,199,Development of a novel multimodal deep learning approach to improve diagnostic p,Journal Article
+42061907,2025-10-03,2026-03-25,173,A causal glycerophospholipid-IL-18R1-CD9 axis connects lipid metabolism and T-ce,Journal Article
+42061906,2025-12-17,2026-04-02,106,stGrads: decoding spatial gene expression gradients through proximity-driven ana,Journal Article
+42061905,2025-08-09,2026-04-03,237,Predictive multispecies constraint-based metabolic modeling: case studies and be,Journal Article|Review
+42059663,2025-11-12,2026-03-06,114,Integrative multi-omics analysis reveals microbiota alterations and clinical ind,Journal Article
+42059481,2025-11-18,2026-03-20,122,Reconstructing 3D transcriptional organization from spatial transcriptomics reve,Journal Article
+42059480,2025-12-12,2026-04-02,111,Integrating and mapping single-cell transcriptomics across the entire gene expre,Journal Article
+42059479,2026-02-06,2026-04-05,58,CaHoT-GRN: context-aware high-order topology learning for robust single-cell gen,Journal Article
+42047599,2026-01-12,2026-03-24,71,Building a credibility-based framework for target discovery: Perspectives from t,Journal Article
+42047598,2025-12-15,2026-04-09,115,DeepDrugs: a mechanism-aware tri-linear attention framework for synergistic drug,Journal Article
+42043943,2025-06-05,2026-03-05,273,Deep representation learning for temporal inference in cancer omics: a systemati,Journal Article|Systematic Review
+42043942,2025-09-15,2026-03-05,171,Multimodal foundation models in colorectal cancer: from prediction to trustworth,Journal Article|Review
+42043941,2026-01-09,2026-03-27,77,BACON: decoding the dynamic social networks of complex microbial communities at ,Journal Article
+42043940,2025-11-28,2026-03-29,121,BayesPI-FLY: a Bayesian neural network approach for inferring feature weighted T,Journal Article
+42041226,2025-10-31,2026-04-02,153,"ZeCardioAI: combining zebrafish, AI, and xAI for an in-depth cardiac phenotyping",Journal Article
+42041225,2025-11-05,2026-03-29,144,Benchmarking cell-type-specific spatially variable gene detection methods.,Journal Article
+42033056,2025-11-18,2026-03-25,127,Generative design and validation of therapeutic peptides for glioblastoma based ,Journal Article
+42032869,2025-09-10,2026-03-31,202,miRBiT: a rules-based single-sample serum miRNA classifier for pan-cancer detect,Journal Article
+42032868,2025-10-20,2026-03-27,158,PDTSyn: a parameter-decomposed transformer for domain-generalized cell line-awar,Journal Article
+42032867,2026-03-30,2026-04-01,2,Discussions on the generalization of HybridSP on more equivalent benchmarks.,Journal Article
+42028809,2025-12-05,2026-03-27,112,Proteomic analysis across Healthy-NAT-Tumor tissues uncovers clinically relevant,Journal Article
+42028808,2025-12-10,2026-03-27,107,The changing landscape of gene expression analysis.,Journal Article|Review
+42015415,2025-12-14,2026-03-17,93,Computational nanobody design using graph neural networks and Metropolis Monte C,Journal Article
+42015414,2025-05-28,2026-03-17,293,Antibody-antigen neutralization prediction by integrating structural information,Journal Article
+42007520,2025-10-21,2026-03-22,152,NyxBind: enhancing deep neural representations for transcription factor binding ,Journal Article
+42007519,2025-12-09,2026-03-20,101,Evaluating reference-mixture matching in cell-type deconvolution with single-cel,Journal Article
+42007518,2025-12-30,2026-03-24,84,GALA: a unified landmark-free framework for coarse-to-fine spatial alignment acr,Journal Article
+42001472,2025-12-03,2026-03-24,111,Spatial multi-omics integration by cross-modal graph contrastive learning.,Journal Article
+42001471,2025-11-28,2026-03-20,112,Structure-aware Multi-task Collaborative Learning: a multi-task collaborative le,Journal Article
+42001470,2025-11-20,2026-03-11,111,Spatial-ZEDNet : a unified spatial transcriptomics framework for detecting diffe,Journal Article
+42001469,2025-09-23,2026-02-13,143,AICellType: a large language model-based platform for accurate cell type annotat,Journal Article
+42001468,2025-07-23,2026-03-04,224,Causal modeling reveals cell-cell communication dynamics in the tumor microenvir,Journal Article
+41996578,2026-02-12,2026-03-11,27,Translational bioinformatics stalls at implementation.,Journal Article
+41996577,2025-10-09,2026-03-11,153,scGPD: single-cell informed gene panel design for targeted spatial transcriptomi,Journal Article
+41996576,2025-12-17,2026-03-15,88,CRESCENT: a deep learning framework with multi-scale attention for detecting rec,Journal Article
+41985062,2025-11-12,2026-03-14,122,MELGene: knowledge-enhanced multimodel ensemble learning for disease-gene associ,Journal Article
+41985061,2025-10-31,2026-03-25,145,A bio-inspired computational pipeline for antibody screening and repurposing.,Journal Article
+41985060,2025-10-13,2026-03-18,156,Influ-BERT: a domain-adaptive genomic language model for advancing influenza A v,Journal Article
+41985059,2025-11-12,2026-03-15,123,Uncovering causal relationships in single-cell omic studies with causarray.,Journal Article
+41985058,2025-10-14,2026-03-17,154,DuaST: an integrated deep learning framework for spatial transcriptomics with cr,Journal Article
+41985057,2026-01-18,2026-03-15,56,Prediction of minimum inhibitory concentration of antibacterial peptides using g,Journal Article
+41985056,2025-12-11,2026-03-17,96,"The good, the bad, and the ugly: opportunities, challenges, and pitfalls in spat",Journal Article|Review
+41978387,2025-11-08,2026-03-07,119,TensoGraph: a tensor-transformer framework for global-local drug synergy predict,Journal Article
+41978386,2025-11-23,2026-03-07,104,Subset binding enables detection of multimodal patient subgroup patterns and dru,Journal Article
+41978385,2025-08-13,2026-02-26,197,Analysis of microsatellite instability intensity in single-cell resolution with ,Journal Article
+41978384,2025-11-28,2026-03-07,99,Multimodal bioinformatic analyses of genome-scale expression beyond gene-centric,Journal Article|Review
+41978383,2026-01-19,2026-03-11,51,BCRInsight: an antibody language model to decode biological signals from BCR seq,Journal Article
+41978382,2025-06-11,2026-03-15,277,GEiPRS: a fast and powerful machine learning method for polygenic risk score pre,Journal Article
+41978381,2025-09-29,2026-03-16,168,TF-loop: deciphering the transcription factor regulatory language for CTCF-media,Journal Article
+41978380,2025-09-25,2026-02-10,138,Artificial intelligence drives the identification and screening of novel antibio,Journal Article|Review
+41978379,2025-10-16,2026-03-17,152,GDSim: accurate simulation for single-cell transcriptomes based on the guided di,Journal Article
+41955028,2025-11-07,2026-03-11,124,SpaJoint: a transfer learning method for spatial transcriptomics deconvolution.,Journal Article
+41955027,2025-10-01,2026-03-06,156,Multi-marker testing based on accelerated failure time models under possible lef,Journal Article
+41955026,2026-02-27,2026-03-17,18,Addressing biases and limitations in feature attribution for circRNA modificatio,Journal Article
+41955025,2026-03-08,2026-03-17,9,"Response to ""Addressing biases and limitations in feature attribution for circRN",Journal Article
+41947424,2025-10-06,2026-02-10,127,Integrated machine learning and molecular dynamics framework for predicting and ,Journal Article
+41947423,2025-11-01,2026-03-05,124,PLM-effector: unleashing the potential of protein language models for bacterial ,Journal Article

@@ -1,0 +1,151 @@
+pmid,received,accepted,days,title,pubtypes
+43156837,2026-08-27,2026-11-02,67,Acute synaptic dependence and partial recovery after rewiring in a ,Journal Article
+43156781,2026-08-26,2026-10-26,61,"Governing neural organoid interface systems: a layered framework for control, bi",Journal Article
+43157192,2026-09-25,2026-11-10,46,Modeling Parkinson's disease in astrocytes: a simulation model characterizing ca,Journal Article
+43151689,2026-09-13,2026-11-03,51,The abandoned middle: a systematic review and evidence map of artificial intelli,Journal Article|Review
+43134467,2026-08-28,2026-10-26,59,Hybrid image-sequence model for detecting narcoleptic sleep-stage irregularities,Journal Article
+43101445,2026-08-22,2026-10-22,61,When neuroscience meets machine learning: a taxonomic scoping review of machine ,Journal Article|Review
+43094768,2026-08-20,2026-10-20,61,SDCL-AD: a structure-aware dual-graph contrastive learning framework for Alzheim,Journal Article
+43054437,2026-04-13,2026-09-22,162,Multi-receptor whole-brain modeling reveals affinity-driven chemoarchitectural m,Journal Article
+43047680,2026-08-12,2026-10-11,60,Short excitatory projections promote burst activity and modular functional organ,Journal Article
+43047485,2026-04-01,2026-09-24,176,Persistent memory through triple-loop consolidation under stochastic unit turnov,Journal Article
+43047431,2026-07-17,2026-10-13,88,Exploratory evaluation of electroencephalogram-derived features for classificati,Journal Article
+43022197,2026-08-19,2026-10-12,54,Efficient neuroanalytic local-global learning with dual-branch CNN-lightweight S,Journal Article
+43022173,2026-08-20,2026-10-01,42,Virtual brain models: a roadmap towards effective brain digital twins.,Journal Article
+42996676,2026-06-30,2026-09-18,80,Short-term synaptic plasticity modulates the outcome of neurodegenerative diseas,Journal Article
+42996334,2026-05-11,2026-09-23,135,Orientation detection for self-calibrating neuromorphic systems.,Journal Article
+42991290,2026-07-15,2026-10-10,87,Different modes of stimulation at the Neiguan acupoint (PC6) regulate different ,Journal Article
+42978839,2026-05-20,2026-09-30,133,Are cortical microcircuits optimized for information flux?-A simulation-based re,Journal Article
+42952814,2026-03-09,2026-09-24,199,Cross-modal alignment with language tokens for unified multilingual image-to-tex,Journal Article
+42948028,2026-05-09,2026-08-31,114,Implementing the ILAE 2025 seizure taxonomy in medical software.,Journal Article
+42935595,2026-02-17,2026-09-21,216,Wave-function formalism for evolving neural dynamics: a mathematical framework i,Journal Article
+42935553,2026-07-14,2026-09-16,64,A systematic review of machine learning approaches for MRI-based brain tumor ana,Journal Article|Systematic Review
+42920808,2026-06-04,2026-09-17,105,HQML-ICU: hybrid quantum-classical machine learning for ICU mortality prediction,Journal Article
+42909012,2026-03-07,2026-09-20,197,Constrained Hebbian learning supports efficient representational allocation unde,Journal Article
+42903277,2026-07-26,2026-09-10,46,An attention-enhanced hybrid CNN-BiLSTM framework for multiclass epileptic seizu,Journal Article
+42903225,2026-06-05,2026-09-21,108,Approximate matrix exponential: a fast and accurate solver for Markov kinetic mo,Journal Article
+42890887,2026-07-22,2026-09-20,60,A sliding window and Fourier decomposition method based 1D-CNN framework for mot,Journal Article
+42890761,2026-07-28,2026-09-08,42,An ,Journal Article
+42889214,2026-07-30,2026-09-15,47,Network-level restoration of impaired memory function in early Alzheimer's disea,Journal Article
+42889096,2026-06-07,2026-08-27,81,MEMOIR-VLM-a multimodal vision-language model for Alzheimer's disease classifica,Journal Article
+42876975,2026-03-21,2026-09-16,179,An innovative framework based on GMV-ALFF multi-modal MRI and Gaussian data augm,Journal Article
+42857199,2026-05-29,2026-09-09,103,A computational roadmap to activity-dependent myelination.,Journal Article
+42845720,2026-07-24,2026-08-31,38,A high-precision synchronization and centroid-based framework for single-trial d,Journal Article
+42839939,2026-06-01,2026-08-19,79,"How to train your neuron: developing a detailed, up-to-date, multipurpose model ",Journal Article
+42835013,2026-07-20,2026-08-28,39,Locality and weight sharing shape Hebbian principal-component learning in biolog,Journal Article
+42827930,2026-05-08,2026-08-25,109,"A subject-specific mechanistic model of affect links electroencephalography, car",Journal Article
+42827795,2026-06-30,2026-08-31,62,Design principles for cost functions in optimal sensory coding.,Journal Article|Review
+42824118,2026-04-25,2026-08-21,118,Neural state reduction: a quantum-inspired framework for how latent conscious th,Journal Article
+42787385,2026-06-09,2026-08-18,70,Going deeper with morphologically detailed neural networks by simulation-based g,Journal Article
+42724173,2026-06-04,2026-08-10,67,Reduced dynamical variability in depression: evidence from EEG and QIF-E network,Journal Article
+42719068,2026-04-26,2026-07-30,95,How light reshapes the mind. An active inference framework for the cognitive and,Journal Article
+42718645,2026-04-22,2026-07-30,99,Microstructural spine alterations increase neuronal excitability in focal cortic,Journal Article
+42707506,2026-04-01,2026-07-28,118,Quantifying cortex-wide traveling brain waves of complex patterns with a graph-b,Journal Article
+42694192,2026-05-19,2026-07-28,70,On the optimal temporal resolution for information representation in neural acti,Journal Article
+42688182,2025-12-04,2026-07-28,236,"Analyzing rescaling, discretization, and linearization in RNNs for neural system",Journal Article
+42666383,2026-04-02,2026-07-23,112,Structural and dynamical strategies to prevent runaway excitation in reservoir c,Journal Article|Review
+42666294,2026-05-08,2026-07-31,84,Linking spatially distributed neuronal activation overlap to the limits of perce,Journal Article
+42661664,2026-06-17,2026-07-23,36,Computational analysis of heart rate variability in ASD and ADHD: a systematic r,Journal Article|Systematic Review
+42656717,2025-12-23,2026-07-27,216,Explicit encoding of temporal dynamics for interpretable melody similarity model,Journal Article
+42644038,2026-05-11,2026-07-23,73,Representational recoding and capacity limits: a conceptual reinterpretation of ,Journal Article|Review
+42643626,2026-04-10,2026-07-17,98,"Arts engagement, active inference, and allostatic regulation: a neurobiological ",Journal Article|Review
+42639007,2025-11-24,2026-04-27,154,Study on the cognitive effects of eye movement desensitization and reprocessing:,Journal Article
+42626599,2026-08-04,2026-08-04,0,Retraction: AD-Diff: enhancing Alzheimer's disease prediction accuracy through m,Journal Article|Retraction Notice
+42621085,2026-04-30,2026-07-20,81,Interpretable machine-learning for depression classification based on a three-co,Journal Article
+42621000,2026-04-29,2026-07-09,71,Sex differences in early brain development in a multi-site ASD likelihood cohort,Journal Article
+42609398,2026-03-04,2026-07-09,127,A feasible probability and graph model for memory engrams.,Journal Article
+42602287,2025-12-29,2026-07-07,190,Dopamine modulation of spike-timing-dependent plasticity for spatio-temporal spi,Journal Article
+42597573,2026-05-01,2026-07-13,73,Conductance-based reversal potentials in spiking recurrent neural networks enhan,Journal Article
+42568508,2026-02-08,2026-06-18,130,Organizational closure through regenerative signaling as a possible basis for co,Journal Article|Review
+42564399,2026-05-30,2026-06-26,27,Neural-network-inspired federated coordination for noise-tolerant distributed op,Journal Article
+42564175,2026-04-15,2026-07-01,77,A nullcline-guided discrete-time map for neurons with subcritical Hopf bifurcati,Journal Article
+42553156,2026-03-17,2026-06-29,104,"A proposal for realizing cognitive functions using traveling waves, phase-locked",Journal Article
+42548786,2026-01-30,2026-06-30,151,Structural synaptogenesis superior to functional modulation in a pruning-based r,Journal Article
+42549212,2026-04-30,2026-06-16,47,Spiking neurons-based facial emotion recognition: a comparative analysis of leak,Journal Article
+42523935,2026-04-20,2026-06-22,63,Interpretable and explainable artificial intelligence for wearable sensor-based ,Journal Article|Systematic Review
+42495179,2026-03-12,2026-05-19,68,StudentNet: an edge-deployable approach for student behavior detection in smart ,Journal Article
+42488763,2026-03-16,2026-06-12,88,EEG criticality as a prognostic tool for functional outcomes in sedated pediatri,Journal Article
+42488762,2026-04-03,2026-06-03,61,Spikes as perturbations of resonant neural circuits: an RLC framework with testa,Journal Article
+42483305,2026-03-02,2026-06-22,112,Interpretable deep learning for functional MRI-based auxiliary diagnosis of majo,Journal Article
+42483304,2026-04-30,2026-06-17,48,Perceptual distortions in PredNet and quantification of top-down/bottom-up flow.,Journal Article
+42518978,2026-03-19,2026-06-17,90,Topology-aware hybrid graph-transformer network for Alzheimer's disease diagnosi,Journal Article
+42466444,2026-04-26,2026-06-12,47,"Cross-subject generalization for EEG emotion recognition: a review of methods, c",Journal Article|Review
+42460390,2026-04-08,2026-05-25,47,A sub-Riemannian model of the motor cortex with Wasserstein distance.,Journal Article
+42460389,2025-11-02,2026-06-08,218,Extraction of brainprint by means of autoencoder with attention mechanism.,Journal Article
+42460388,2026-02-24,2026-06-11,107,MEG state dynamics of sentence generation: evidence for a compensatory segmentat,Journal Article
+42444754,2026-02-17,2026-06-08,111,The neuroscience education readiness checklist for digital tools and methods.,Journal Article
+42466445,2026-02-10,2026-03-27,45,Design of dynamic adaptive control framework for exoskeleton robot driven by neu,Journal Article
+42422235,2025-11-03,2026-01-06,64,The goo that binds us: how field resonance solves neuroscience's binding and cri,Journal Article
+42422234,2026-02-13,2026-05-26,102,"Integrating deep learning 3D tracking and biophysical EOD modeling for precise, ",Journal Article
+42422233,2026-03-31,2026-06-05,66,Hilbert-domain sub-band feature framework for EEG-based seizure detection.,Journal Article
+42422232,2026-02-13,2026-05-27,103,The structural grammar of integration and competition in the human connectome.,Journal Article
+42416137,2026-03-23,2026-05-30,68,Detection and localization of conspecifics in ghost knifefish are influenced by ,Journal Article
+42440829,2025-10-01,2026-03-24,174,Structured sampling of molecularly classified mossy fiber inputs by cerebellar g,Journal Article
+42388384,2025-05-28,2026-05-30,367,Learning under constraints: a theoretical framework for comparing resource-const,Journal Article
+42388383,2026-04-01,2026-06-01,61,MsGCN: a multi-stream graph convolutional network for multiband PLV graph fusion,Journal Article
+42375820,2026-04-09,2026-05-20,41,AI-driven neuroanalytic modeling for mental health: multichannel CNN-based autis,Journal Article
+42344184,2025-12-25,2026-03-25,90,Modeling multiscale neural dynamics for EEG-based emotion recognition using an a,Journal Article
+42328689,2026-01-31,2026-05-05,94,New directions for complex systems in contemporary neuroscience: a morphodynamic,Journal Article|Review
+42318008,2025-11-24,2026-04-21,148,NMDA receptor kinetics drive distinct routes to chaotic firing in pyramidal neur,Journal Article
+42312247,2026-01-13,2026-04-10,87,Schumann-anchored golden ratio organization of human neural oscillations.,Journal Article
+42293466,2026-03-10,2026-05-11,62,Toward model-guided electrophysiology-Encoding of chirps in the electrosensory p,Journal Article
+42293464,2026-01-19,2026-05-05,106,Binarized neural networks converge toward algorithmic simplicity: empirical supp,Journal Article
+42238303,2025-12-19,2026-04-09,111,"NEURONpyxl: fast, flexible, Python-integrated simulation of biophysical neural n",Journal Article
+42232896,2026-02-10,2026-03-19,37,Rehab-DRLX: explainable neurorehabilitation prognosis using deep reinforcement l,Journal Article
+42232895,2026-03-06,2026-03-31,25,Deep learning guided propofol ketamine dosing and inflammation trajectories in e,Journal Article
+42221576,2025-12-17,2026-04-20,124,Attention maps reveal stimulus-dependent retinal population codes.,Journal Article
+42221575,2026-02-20,2026-05-05,74,Temporal codes and recurrent timing nets for rhythmic expectancy.,Journal Article
+42211247,2026-02-19,2026-04-15,55,Coherent-resonant netting: disorder-enhanced selectivity from transient wave-lik,Journal Article
+42211246,2025-12-30,2026-04-09,100,Explainable hybrid CNN-transformer with self-supervised learning for structural ,Journal Article
+42199560,2026-01-03,2026-04-20,107,A predictive map learned from diverse entorhinal inputs explains the role of con,Journal Article
+42179888,2026-01-27,2026-04-17,80,Computational predictive processing models of consciousness: a systematic review,Journal Article|Systematic Review
+42179887,2026-03-21,2026-04-21,31,Feature fusion and WOA-GWO optimization for Alzheimer's disease detection with s,Journal Article
+42179889,2026-03-08,2026-04-21,44,A brief history of dopamine prediction errors.,Journal Article|Review
+42136728,2026-03-26,2026-04-13,18,Contralateral dominance emerges from geometric transformation in bilateral contr,Journal Article
+42136727,2026-01-21,2026-03-31,69,A novel image-based neuronal network model framework for understanding visual mu,Journal Article
+42110680,2026-01-28,2026-03-31,62,Bridging modalities: a deep learning framework for brain tumor classification vi,Journal Article
+42099377,2026-01-30,2026-03-25,54,A critical analysis of MBTI-based personality profiling with large language mode,Journal Article
+42088462,2025-12-07,2026-03-25,108,"Deterministic, stochastic, and mean-field PDE models in neuroscience.",Journal Article|Review
+42038529,2025-12-05,2026-02-14,71,Adaptation modulates effective connectivity and network stability.,Journal Article
+42027678,2026-02-05,2026-03-20,43,Simulated target search by bats using biomimetic SCAT biosonar model.,Journal Article
+42022764,2026-01-26,2026-03-10,43,Replication challenges in linking personality to resting-state functional connec,Journal Article
+41970470,2026-01-04,2026-03-09,64,Designing implicit population learners: a permutation-equivariant state space ap,Journal Article
+41970471,2026-01-05,2026-02-27,53,NeuralVisionNet: a probabilistic neural process model for continuous visual anti,Journal Article
+41948667,2025-12-31,2026-02-27,58,The two dragons of cognition: recursive condensation for predictive processing.,Journal Article
+41948666,2026-01-10,2026-02-28,49,Pre-movement EEG microstates reflect intended lifted load of volitional movement,Journal Article
+41940121,2025-08-08,2026-03-02,206,Wave turbulence and cortical dynamics.,Journal Article
+41929586,2026-02-05,2026-02-28,23,SBR-YOLO: context-position attention and adaptive feature fusion for student beh,Journal Article
+41929585,2025-09-02,2026-02-23,174,Deep learning based approach for Behavior classification in diagnoses of Autism ,Journal Article
+41889601,2025-12-19,2026-02-16,59,Information flow drives localized morphological differences across neuronal and ,Journal Article
+41889600,2025-11-13,2026-02-10,89,Role of spinal sensorimotor circuits in triphasic muscle command: a simulation a,Journal Article
+41821527,2025-09-14,2026-02-04,143,Optimized facial landmark modeling with medical aesthetic constraints by a multi,Journal Article
+41810357,2025-11-24,2026-01-26,63,Population-level neural rejuvenation dynamics in addiction: a computational fram,Journal Article
+41800283,2025-12-20,2026-01-31,42,Towards precision medicine in Tourette syndrome: a perspective on AI-driven pred,Journal Article|Review
+41766774,2025-09-30,2026-01-16,108,Mechanistic explanation of neuroplasticity using equivalent circuits.,Journal Article
+41766773,2025-09-22,2026-01-28,128,Cross-subject mapping of neural activity with restricted Boltzmann machines.,Journal Article
+41766772,2025-12-10,2026-01-27,48,Girls just wanna have funds: a new Transparent Reporting Scale for evaluating gr,Journal Article
+41766775,2025-11-27,2026-01-14,48,Extracellular stimulation and ephaptic coupling of neurons in a fully coupled fi,Journal Article
+41756310,2025-11-01,2026-01-22,82,Tension shapes memory: computational insights into neural plasticity.,Journal Article
+41743844,2025-10-24,2026-01-20,88,Shifts in brain dynamics and drivers of consciousness state transitions.,Journal Article
+41728358,2025-11-07,2026-01-21,75,Synergy mediates long-range correlations in the visual cortex near criticality.,Journal Article
+41728266,2025-09-29,2025-12-24,86,Relative timing and coupling of neural population bursts in large-scale recordin,Journal Article
+41717390,2025-12-09,2026-01-12,34,Explainable AI uncovers novel EEG microstate candidate neurophysiological marker,Journal Article
+41710299,2025-10-24,2026-01-07,75,Metaheuristic-driven dual-layer model for classifying Alzheimer's disease stages,Journal Article
+41710298,2025-09-11,2026-01-09,120,Cross-population amplitude coupling in high-dimensional oscillatory neural time ,Journal Article
+41710068,2025-10-15,2025-12-29,75,EPIC-NET: EEG-based epilepsy classification and brain localization using Optuna ,Journal Article
+41704907,2025-10-23,2025-12-17,55,Arbor-TVB: a novel multi-scale co-simulation framework with a case study on neur,Journal Article
+41696533,2025-11-12,2026-01-04,53,Symmetry breaking and avalanche shapes in modular neural networks.,Journal Article
+41696532,2025-12-15,2026-01-09,25,AI-driven audience clustering in sport media: a human-computer interaction appro,Journal Article
+41694140,2025-09-26,2025-12-23,88,MS-DASPNet: Multiple Sclerosis lesion segmentation from brain MRI using dual att,Journal Article
+41675406,2025-09-27,2025-12-30,94,An entropic explanation of insistence on sameness in autism.,Journal Article
+41658372,2025-10-13,2025-12-29,77,Measurement effects on critical scaling in neural systems.,Journal Article
+41657916,2025-11-20,2026-01-12,53,Causal links between serotonin dynamics and cued fear learning: evidence from ex,Journal Article|Review
+41647526,2025-09-04,2025-12-22,109,Towards robust probabilistic maps in Deep Brain Stimulation: exploring the impac,Journal Article
+41647525,2025-10-24,2025-12-25,62,F,Journal Article
+41625991,2025-11-11,2025-12-23,42,"OASIS-SB: a sex-balanced, distribution-preserving, synthetic phenotypic dataset ",Journal Article
+41613385,2025-11-09,2025-12-29,50,Dynamic mode decomposition of resting-state fMRI revealing abnormal brain region,Journal Article
+41602213,2025-10-27,2025-12-15,49,Computational modeling of resistance to hormone-mediated remission in childhood ,Journal Article
+41585348,2025-11-06,2025-12-16,40,The impact of dynamic reversal potential on the evolution of action potential at,Journal Article
+41585347,2025-11-02,2025-12-09,37,Bridging neuromorphic computing and deep learning for next-generation neural dat,Journal Article
+41536415,2025-09-25,2025-12-05,71,Transferable CNN-based data mining approaches for medical imaging: application t,Journal Article
+41477451,2025-06-05,2025-11-17,165,Fractal memory structure in the spatiotemporal learning rule.,Journal Article

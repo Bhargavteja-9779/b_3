@@ -1,0 +1,157 @@
+pmid,received,accepted,days,title,pubtypes
+43101205,2025-06-15,2026-04-24,313,GSFM: A gene set foundation model pre-trained on a massive collection of diverse,Journal Article
+42746519,2026-04-22,2026-05-20,28,Disentangling covariate effects on single-cell-resolved epigenomes with DeepDive,Journal Article
+42746514,2025-12-24,2026-05-19,146,CLEAR-HPV: Interpretable concept discovery for human-papillomavirus-associated m,Journal Article
+42746291,2025-12-11,2026-05-27,167,"OpenChallenges: A FAIR-aligned, centralized platform for crowdsourced challenges",Journal Article
+42630833,2025-12-08,2026-05-20,163,Density-based longitudinal neuron tracking in high-density electrophysiological ,Journal Article
+42630811,2025-11-01,2026-04-21,171,Neural rhythms as priors of speech computations.,Journal Article
+42630757,2025-11-20,2026-03-30,130,Deep learning enabled prediction of nuclear lamina-associated chromatin.,Journal Article
+42630565,,,,Brain-AI convergence: Generative world models and hierarchical attention for hum,Journal Article|Review
+42630531,2025-09-04,2026-03-27,204,Multimodal integrated knowledge transfer to large language models through prefer,Journal Article
+42453695,2025-09-29,2026-04-30,213,Tina: A diffusion neural network for generating personalized AI models from text,Journal Article
+42453694,2025-06-25,2026-03-25,273,MANNERS: A strategy for representation learning in multivariate datasets with hi,Journal Article
+42453693,2025-08-25,2026-04-10,228,Automating region selection with genetic algorithms for energy landscape analyse,Journal Article
+42453692,2025-05-26,2026-04-20,329,SHIELD: A weakly supervised graph attention neural network for decoding disease-,Journal Article
+42453691,2025-12-10,2026-04-28,139,EnzymeHunter: Achieving fine-grained enzyme function prediction with a hierarchi,Journal Article
+42453690,,,,Design principles for integrated AI alignment.,Journal Article|Review
+42453689,2025-09-22,2026-05-12,232,Graphlet- and motif-based link prediction in large networks.,Journal Article
+42453688,,,,Multimodal spatial omics: From data acquisition to computational integration.,Journal Article|Review
+42453687,2025-10-21,2026-04-20,181,H3BERTa: A CDR-H3-specific language model for antibody repertoire analysis.,Journal Article
+42328206,2025-05-14,2026-03-04,294,Zero-shot reconstruction of mutant spatial transcriptomes.,Journal Article
+42328205,2025-11-06,2026-02-26,112,Dendritic nonlinearities mitigate communication costs.,Journal Article
+42328203,2025-11-28,2026-04-21,144,Spacing effect improves generalization in biological and artificial systems.,Journal Article
+42328202,2025-09-14,2026-03-17,184,A multi-modal foundation model for brain disease diagnosis and medical imaging.,Journal Article
+42328201,2025-11-11,2026-04-29,169,DuoMod-Net: Logarithmic balancing and geometric refinement for imbalanced semi-s,Journal Article
+42328200,2025-10-04,2026-04-29,207,SelfCheck-Eval: A multi-module framework for zero-resource hallucination detecti,Journal Article
+42328199,2025-10-31,2026-03-16,136,Are diffusion models ready for materials discovery in unexplored chemical space?,Journal Article
+42328198,,,,Bridging annotated microscopy imaging data and analysis method development for s,Journal Article|Review
+42328195,2024-12-24,2026-02-03,406,Sample size calculation for training ensemble machine learning models on health ,Journal Article
+42130947,2025-08-08,2026-03-11,215,Helix 1.0: An open-source framework for reproducible and interpretable machine l,Journal Article
+42130946,2025-10-26,2026-02-23,120,Data-driven deformation correction in X-ray spectro-tomography with implicit neu,Journal Article
+42130945,,,,Pitfalls and risks of generative AI in machine learning.,Journal Article|Review
+42130944,2025-07-15,2026-01-19,188,A framework for reproducibly managing coupled research software and data assets ,Journal Article
+42130943,,,,Centering the marginalized: AI-driven strategies for advancing health equity in ,Journal Article|Review
+42130942,2025-10-30,2026-02-25,118,Evaluating large language models for evidence-based clinical question answering.,Journal Article
+42130941,2025-06-19,2026-02-23,249,Scalable data harmonization for single-cell image-based profiling with CytoTable,Journal Article
+42130940,2025-10-23,2026-02-23,123,"The AI risk repository: A meta-review, database, and taxonomy of risks from arti",Journal Article
+42130939,2025-09-17,2026-02-17,153,VoxelCoder: Classification of human cellular phenotypes via autoencoder batch al,Journal Article
+42005391,2025-04-24,2026-01-26,277,Unveiling gender disparities in corporate board career paths using deep learning,Journal Article
+42005390,2025-11-06,2025-11-20,14,UbiQTree: Uncertainty quantification in XAI with tree ensembles.,Journal Article
+42005389,2025-05-04,2026-02-20,292,Intentional policy graphs: A pipeline for explaining agent behavior through inte,Journal Article
+42005388,2025-06-18,2025-11-20,155,Experimental and machine learning-based exploration of repurposed drugs reveals ,Journal Article
+42005386,2025-06-17,2025-12-30,196,TweetyBERT: Automated parsing of birdsong through self-supervised machine learni,Journal Article
+42005385,2025-07-16,2025-12-04,141,DestinyNet: A deep-learning framework for cell-fate analysis from lineage-tracin,Journal Article
+42005384,2025-06-30,2025-12-02,155,BDI-Kit: An AI-powered toolkit for biomedical data harmonization.,Journal Article
+42028410,2025-06-13,2025-12-10,180,Modeling of longitudinal immune profiles reveals distinct immunogenic signatures,Journal Article
+42028409,,,,Agentic AI as a coordination paradigm in digital health and agri-food systems.,Journal Article|Review
+42028408,2025-06-13,2025-11-27,167,Evolving reservoir computers reveal bidirectional coupling between predictive po,Journal Article
+42028407,2025-04-23,2025-11-19,210,Variable rate neural compression for sparse detector data.,Journal Article
+42028405,2025-09-05,2025-12-18,104,Promoting sustainable human mobility for income segregation mitigation.,Journal Article
+42028404,2025-08-20,2025-11-10,82,Hierarchical fusion of electrocardiogram and phonocardiogram data improves heart,Journal Article
+42028403,2025-06-12,2025-10-28,138,Node persistence from topological data analysis reveals changes in brain functio,Journal Article
+42028402,,,,AI for scientific discovery is a social problem.,Journal Article|Review
+41858566,2025-05-30,2025-11-21,175,A label masked autoencoder for image-guided segmentation label completion.,Journal Article
+41726100,2025-03-24,2025-10-20,210,Confidence-weighted integration of human and machine judgments for superior deci,Journal Article
+41726099,2025-03-19,2025-10-14,209,Contrastive learning enables epitope overlap predictions for targeted antibody d,Journal Article
+41726097,2025-05-02,2025-11-06,188,Embeddings from language models are good learners for single-cell data analysis.,Journal Article
+41726096,2025-07-30,2025-10-28,90,A self-supervised framework for emphysema anomaly detection and staging in compu,Journal Article
+41726095,2025-06-11,2025-10-21,132,Leveraging protein language models and a scoring function for indel characteriza,Journal Article
+41726093,2025-05-06,2025-12-10,218,Prewired static visual receptive fields for environment-agnostic perception.,Journal Article
+41583982,2025-08-22,2025-11-05,75,IoT-LLM: A framework for enhancing large language model reasoning from real-worl,Journal Article
+41583981,2025-04-30,2025-11-25,209,Detecting clinically relevant topological structures in multiplexed spatial prot,Journal Article
+41583980,2025-07-15,2025-11-17,125,Autonomous language-image generation loops converge to generic visual motifs.,Journal Article
+41583979,2025-06-05,2025-10-20,137,Predictive remapping and allocentric coding as consequences of energy efficiency,Journal Article
+41583978,2025-04-21,2025-12-08,231,Quantifying emergent complexity.,Journal Article
+41583977,,,,Recalibrating academic expertise in the age of generative AI.,Journal Article|Review
+41583976,,,,The carbon and water footprints of data centers and what this could mean for art,Journal Article|Review
+41583974,2025-05-21,2025-10-16,148,Assessing the adoption of the FAIR principles in Italian environmental research ,Journal Article
+41583972,2025-07-06,2025-11-07,124,"Mainzelliste: Ten years of pseudonymization, record linkage, and informed consen",Journal Article
+41472830,2025-03-12,2025-09-17,189,Unraveling learning characteristics of transformer models for molecular design.,Journal Article
+41472829,,,,Three-factor learning in spiking neural networks: An overview of methods and tre,Journal Article|Review
+41472828,2025-05-06,2025-11-03,181,Spatial coherence in DNA barcode networks.,Journal Article
+41472827,2025-04-01,2025-08-15,136,AISleep: Automated and interpretable sleep staging from single-channel EEG data.,Journal Article
+41472826,2025-04-09,2025-09-24,168,SIMBA: A robust and generalizable measure of data imbalance.,Journal Article
+41472825,2025-03-05,2025-08-18,166,Neural mechanisms of visual quality perception and adaptability in the visual pa,Journal Article
+41472824,2025-03-13,2025-08-15,155,The widespread adoption of large language model-assisted writing across society.,Journal Article
+41472823,2025-03-31,2025-08-07,129,A multimodal LLM-agent framework for personalized clinical decision-making in he,Journal Article
+41425117,2025-02-03,2025-06-06,123,A systematic survey of natural language processing for the Greek language.,Journal Article
+41328167,2025-02-20,2025-05-21,90,Coordination of network heterogeneity and individual preferences promotes collec,Journal Article
+41328166,2025-04-30,2025-09-23,146,Decoding multi-joint hand movements from brain signals by learning a synergy-bas,Journal Article
+41328165,2024-09-06,2025-06-05,272,Data-driven discovery of medication effects on blood glucose from electronic hea,Journal Article
+41328164,2025-05-13,2025-09-04,114,Computational workflows for natural and biomedical image processing based on hyp,Journal Article
+41328162,2025-02-14,2025-08-28,195,Pan-microalgal dark proteome mapping via interpretable deep learning and synthet,Journal Article
+41328160,2025-03-26,2025-07-14,110,Uncovering drivers of climate research in policy with pretrained language models,Journal Article
+41328159,,,,Current progress and open challenges for applying artificial intelligence across,Journal Article|Review
+41328157,2024-12-18,2025-06-26,190,Tucano: Advancing neural text generation for Portuguese.,Journal Article
+41328156,2025-02-24,2025-05-30,95,UltraLight VM-UNet: Parallel Vision Mamba significantly reduces parameters for s,Journal Article
+41142913,2025-04-13,2025-06-18,66,Combined statistical-biophysical modeling links ion channel genes to physiology ,Journal Article
+41142912,2024-10-16,2025-05-22,218,S2S: A deep learning method for the radiological diagnosis of fine-grained disea,Journal Article
+41142911,2024-10-30,2025-05-09,191,Fidelity-agnostic synthetic data generation improves utility while retaining pri,Journal Article
+41142909,2025-04-21,2025-08-21,122,Hierarchical affinity landscape navigation through learning a shared pocket-liga,Journal Article
+41142908,2024-12-07,2025-06-17,192,A consensus privacy metrics framework for synthetic data.,Journal Article
+41142907,2025-01-14,2025-05-15,121,DiffuSETS: 12-Lead ECG generation conditioned on clinical text reports and patie,Journal Article
+41142906,,,,Large language models for drug discovery and development.,Journal Article|Review
+41142905,2025-03-05,2025-08-27,175,Automating quantum computing laboratory experiments with an agent-based AI frame,Journal Article
+41142903,,,,Toward large reasoning models: A survey of reinforced reasoning with large langu,Journal Article|Review
+41142902,,,,The cost of unmodeled biological complexity in artificial neural networks.,Journal Article|Review
+41040967,,,,Facing the possibility of consciousness in human brain organoids.,Journal Article|Review
+41040966,,,,Generating and leveraging explanations of AI/ML models in materials and manufact,Journal Article|Review
+41040964,2025-02-28,2025-07-30,152,RDMkit: A research data management toolkit for life sciences.,Journal Article
+41040963,2025-03-07,2025-05-22,76,A novel quantum algorithm for efficient attractor search in gene regulatory netw,Journal Article
+41040962,2024-08-19,2025-05-29,283,cytoGPNet: Enhancing clinical outcome prediction accuracy using longitudinal cyt,Journal Article
+41040961,2024-12-16,2025-06-17,183,"A one-shot, lossless algorithm for cross-cohort learning in mixed-outcomes analy",Journal Article
+41040960,2024-11-16,2025-04-28,163,Global understanding via local extraction for data clustering and visualization.,Journal Article
+41040959,2024-11-20,2025-05-12,173,Achieving handle-level random access in an encrypted DNA archival storage system,Journal Article
+40843347,2024-09-19,2025-04-03,196,RiskPath: Explainable deep learning for multistep biomedical prediction in longi,Journal Article
+40843346,2025-01-01,2025-05-08,127,GastritisMIL: An interpretable deep learning model for the comprehensive histolo,Journal Article
+40843345,,,,Lessons from complex systems science for AI governance.,Journal Article|Review
+40843344,2025-01-15,2025-04-08,83,Graph-sequence enhanced transformer for template-free prediction of natural prod,Journal Article
+40843343,2024-09-07,2025-05-06,241,HistoChat: Instruction-tuning multimodal vision language assistant for colorecta,Journal Article
+40843341,2024-08-19,2025-05-16,270,Visualization of associative exploration of temporal concepts via frequent patte,Journal Article
+40843340,,,,Dimensionality and dynamics for next-generation artificial neural networks.,Journal Article|Review
+40843339,2024-12-26,2025-06-30,186,BioLLM: A standardized framework for integrating and benchmarking single-cell fo,Journal Article
+40926973,,,,Emulating sensation by bridging neuromorphic computing and multisensory integrat,Journal Article|Review
+40926971,2025-01-30,2025-04-24,84,The QGIS project: Spatial without compromise.,Journal Article
+40926970,2025-02-24,2025-06-12,108,OpenML: Insights from 10 years and more than a thousand papers.,Journal Article
+40926967,2025-02-10,2025-06-12,122,ASReview LAB v.2: Open-source text screening with multiple agents and a crowd of,Journal Article
+40926966,,,,Open-source models for development of data and metadata standards.,Journal Article|Review
+40926965,2025-03-01,2025-06-11,102,The tree-based pipeline optimization tool: Tackling biomedical research problems,Journal Article
+40926963,,,,A view of the sustainable computing landscape.,Journal Article|Review
+40926962,,,,Pyomo: Accidentally outrunning the bear.,Journal Article|Review
+40575131,2024-11-22,2025-04-03,132,Focused learning by antibody language models using preferential masking of non-t,Journal Article
+40575130,,,,How quantum computing can enhance biomarker discovery.,Journal Article|Review
+40575129,2024-07-24,2025-04-11,261,"MediSim: Multi-granular simulation for enriching longitudinal, multi-modal elect",Journal Article
+40575128,,,,A decade of gender bias in machine translation.,Journal Article|Review
+40575127,2024-11-17,2025-05-15,179,Tokenized and continuous embedding compressions of protein sequence and structur,Journal Article
+40575126,2024-09-01,2025-05-06,247,Cluster-based human-in-the-loop strategy for improving machine learning-based ci,Journal Article
+40575124,2024-12-23,2025-04-11,109,Discovering the nuclear localization signal universe through a deep learning mod,Journal Article
+40575123,,,,Unleashing the potential of prompt engineering for large language models.,Journal Article|Review
+40486972,2024-09-16,2025-03-06,171,SECONDGRAM: Self-conditioned diffusion with gradient manipulation for longitudin,Journal Article
+40486971,2024-11-25,2025-03-13,108,Aligning large language models and geometric deep models for protein representat,Journal Article
+40486969,2024-10-14,2025-04-04,172,Fine-Pruning: A biologically inspired algorithm for personalization of machine l,Journal Article
+40486968,,,,Starting a synthetic biological intelligence lab from scratch.,Journal Article|Review
+40486967,2024-12-04,2025-03-31,117,Evaluation of unsupervised learning algorithms for the classification of behavio,Journal Article
+40486966,,,,Closing the multichannel gap through computational reconstruction of interaction,Journal Article|Review
+40486965,2024-09-17,2025-03-27,191,FoodSky: A food-oriented large language model that can pass the chef and dieteti,Journal Article
+40486964,,,,Bringing AI participation down to scale.,Journal Article|Review
+40264962,,,,Insights into transportation CO,Journal Article|Review
+40264961,2024-10-18,2025-03-12,145,When accurate prediction models yield harmful self-fulfilling prophecies.,Journal Article
+40264960,2024-11-23,2025-03-06,103,RePower: An LLM-driven autonomous platform for power system data-guided research,Journal Article
+40264959,2024-09-24,2025-01-30,128,Unraveling overoptimism and publication bias in ML-driven science.,Journal Article
+40264956,2024-11-10,2025-02-27,109,Quantifying extreme failure scenarios in transportation systems with graph learn,Journal Article
+40182181,2024-05-14,2025-01-15,246,Bi-level graph learning unveils prognosis-relevant tumor microenvironment patter,Journal Article
+40182179,2024-06-29,2025-01-29,214,Sensitive detection of synthetic response to cancer immunotherapy driven by gene,Journal Article
+40182177,2024-07-24,2025-01-21,181,GREEN: A lightweight architecture using learnable wavelets and Riemannian geomet,Journal Article
+40182175,2024-04-26,2025-02-06,286,Ethical-Lens: Curbing malicious usages of open-source text-to-image models.,Journal Article
+40182174,,,,Strategies to include prior knowledge in omics analysis with deep neural network,Journal Article|Review
+40041858,2024-08-12,2025-01-08,149,ETHOS.REFLOW: An open-source workflow for reproducible renewable energy potentia,Journal Article
+40041857,2024-11-27,2025-01-09,43,SplitFusion enables ultrasensitive gene fusion detection and reveals fusion vari,Journal Article
+40041856,,,,Attention heads of large language models.,Journal Article|Review
+40041855,2024-04-08,2025-01-14,281,Model interpretability enhances domain generalization in the case of textual com,Journal Article
+40041851,2024-05-13,2024-12-11,212,Unraveling the complexity of rat object vision requires a full convolutional net,Journal Article
+40041850,,,,AI-assisted facial analysis in healthcare: From disease detection to comprehensi,Journal Article|Review
+39896261,2024-07-29,2024-12-11,135,A deep learning model for characterizing protein-RNA interactions from sequences,Journal Article
+39896260,2024-07-23,2024-12-10,140,Benchmarking the robustness of the correct identification of flexible 3D objects,Journal Article
+39896259,2024-06-20,2024-12-11,174,PhosNetVis: A web-based tool for fast kinase-substrate enrichment analysis and i,Journal Article
+39896257,2024-05-03,2024-11-20,201,Neuron signal attenuation activation mechanism for deep learning.,Journal Article
+39896256,,,,A survey of multilingual large language models.,Journal Article|Review

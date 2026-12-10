@@ -1,0 +1,251 @@
+pmid,received,accepted,days,title,pubtypes
+42372998,2026-03-07,2026-06-23,108,Evaluation of temporal preservation in synthetic longitudinal patient data.,"Journal Article|Research Support, Non-U.S. Gov't"
+42349807,2026-02-02,2026-06-17,135,ARKE: An ontology-driven framework for automated mapping of local radiology proc,"Journal Article|Research Support, Non-U.S. Gov't"
+42349806,2026-03-03,2026-06-22,111,A validation-driven training controller for cross-lingual biomedical NER via rei,Journal Article
+42331210,2026-01-15,2026-06-17,153,ASP-HR: An Adaptive Spatial Perception and Hierarchical Reasoning mechanism for ,"Journal Article|Research Support, Non-U.S. Gov't"
+42331209,2026-03-23,2026-06-20,89,Beyond Accuracy: Safety-Centered guidelines for the evaluation of LLM-based ther,"Journal Article|Research Support, Non-U.S. Gov't"
+42323038,2025-11-17,2026-06-08,203,DeepEN: A deep reinforcement learning framework for personalized enteral nutriti,"Journal Article|Research Support, Non-U.S. Gov't"
+42323037,2025-09-26,2026-06-16,263,MMTF-DTI: Drug-target interaction prediction via multimodal feature extraction a,"Journal Article|Research Support, Non-U.S. Gov't"
+42276181,2025-08-07,2026-06-10,307,Deep learning applications in cancer treatment Prediction: Comprehensive researc,Journal Article|Systematic Review|Meta-Analysis
+42250862,2025-06-17,2026-06-03,351,Clustering-based federated causal discovery for multicenter clinical data analys,"Journal Article|Research Support, Non-U.S. Gov't"
+42235808,2026-03-10,2026-05-27,78,Robust end-to-end stratification of amyotrophic lateral sclerosis patients via r,Journal Article
+42229773,2025-11-13,2026-05-27,195,IHGCN-PLA: An interpretable heterogeneous graph convolutional network for protei,"Journal Article|Research Support, Non-U.S. Gov't"
+42217712,2025-12-23,2026-05-27,155,Multisite evaluation of automated electronic case report form data entry from el,"Journal Article|Multicenter Study|Research Support, N.I.H., Extramural"
+42167629,2025-07-31,2026-05-19,292,How to determine when data incompleteness compromises the correct training of da,"Journal Article|Research Support, Non-U.S. Gov't"
+42167628,2026-02-12,2026-05-14,91,Heterogeneous domain adaptation survival analysis with partially observed outcom,Journal Article
+42155660,2026-02-17,2026-05-11,83,Sparse autoencoders reveal interpretable cell-type programs in single-cell found,Journal Article
+42142788,2025-12-23,2026-05-10,138,DispFormer: A dual attention transformer with denoising for biomedical irregular,"Journal Article|Research Support, Non-U.S. Gov't"
+42140329,2026-02-18,2026-05-10,81,Mitigating hallucinations in synthesized clinical texts to improve multimodal de,"Journal Article|Research Support, N.I.H., Intramural"
+42114794,2025-10-28,2026-05-05,189,Optimising clinical information extraction: a comparative study of retrieval-aug,"Journal Article|Comparative Study|Research Support, Non-U.S. Gov't"
+42069101,2025-11-06,2026-04-21,166,CBFI: A multi-layer gene network key node identification algorithm integrating s,Journal Article
+42061667,2025-12-14,2026-04-19,126,Automated identification of incidentalomas requiring follow-up: A multi-anatomy ,"Journal Article|Research Support, N.I.H., Extramural|Research Support, Non-U.S. Gov't|Research Support, U.S. Gov't, P.H.S."
+42044823,2025-10-21,2026-04-05,166,Are LLM-generated plain language summaries truly understandable? A large-scale c,"Journal Article|Research Support, N.I.H., Extramural|Research Support, Non-U.S. Gov't"
+42031125,2025-10-31,2026-04-19,170,High-quality data selection-driven instruction tuning for biomedical large langu,"Journal Article|Research Support, Non-U.S. Gov't"
+42031124,2025-12-27,2026-04-19,113,Clinical document metadata extraction: A scoping review.,"Journal Article|Scoping Review|Research Support, N.I.H., Extramural"
+42009269,2025-12-13,2026-04-10,118,A comprehensive survey of AI agents in healthcare.,"Journal Article|Review|Research Support, N.I.H., Extramural|Research Support, Non-U.S. Gov't|Research Support, U.S. Gov't, P.H.S."
+42000010,2025-11-27,2026-04-07,131,Generative modeling of clinical time series via latent stochastic differential e,"Journal Article|Research Support, Non-U.S. Gov't"
+41997262,2025-12-30,2026-04-14,105,Towards interpretable AI in personalized medicine through a radiological-biologi,"Journal Article|Research Support, Non-U.S. Gov't"
+41985573,2025-09-26,2026-03-28,183,A pipeline towards missing IS-A relationship discovery in the Gene Ontology.,"Journal Article|Research Support, Non-U.S. Gov't"
+41974266,2025-08-26,2026-04-10,227,Towards Reliable Clinical Data: A Collaborative Data Governance Architecture wit,"Journal Article|Research Support, Non-U.S. Gov't"
+41974265,2025-09-19,2026-04-06,199,Learning to take it personally: Precision drug repurposing through patient-speci,"Journal Article|Research Support, N.I.H., Extramural|Research Support, U.S. Gov't, P.H.S."
+41967790,2026-01-17,2026-03-30,72,AI-assisted protocol information extraction for improved accuracy and efficiency,Journal Article
+41967789,2025-12-21,2026-04-09,109,A multi-modal survival prediction framework with group-based batch training and ,Journal Article
+41956142,2025-12-14,2026-04-06,113,Rethinking fairness in unsupervised healthcare AI: A methodological scoping revi,"Journal Article|Scoping Review|Research Support, Non-U.S. Gov't"
+41956141,2025-11-07,2026-04-06,150,Diagnostic performance of AI-based EEG interpretation versus human clinical expe,"Journal Article|Systematic Review|Meta-Analysis|Research Support, Non-U.S. Gov't"
+41932557,2025-12-02,2026-03-21,109,Exploring the role of reinforcement learning in vision-language models for cardi,"Journal Article|Research Support, N.I.H., Extramural"
+41911958,2025-10-22,2026-03-22,151,Extraction of distant recurrence sites for breast cancer patients from free-text,"Journal Article|Research Support, N.I.H., Extramural|Research Support, Non-U.S. Gov't|Research Support, U.S. Gov't, P.H.S."
+41905520,2025-10-28,2026-03-24,147,A study of large language models for patient information extraction: Model archi,"Journal Article|Research Support, N.I.H., Extramural|Research Support, U.S. Gov't, P.H.S.|Research Support, Non-U.S. Gov't"
+41887591,2025-12-22,2026-03-23,91,DeepSTFSynergy: A multi-scale structural information fusion method for personali,"Journal Article|Research Support, Non-U.S. Gov't"
+41881288,2025-12-10,2026-03-20,100,A heterogeneous graph neural network for candidate gene prediction in endometrio,"Journal Article|Research Support, Non-U.S. Gov't"
+41881287,2025-11-27,2026-03-20,113,DynaMamba: Multi-scale dynamic interacting Mamba network for irregular clinical ,"Journal Article|Research Support, Non-U.S. Gov't"
+41881286,2025-09-30,2026-03-20,171,Multi-domain ECG feature extraction enable accurate automated recognition of bip,"Journal Article|Research Support, Non-U.S. Gov't"
+41875960,2025-09-29,2026-03-20,172,Heat and hearts: An exposure-anchored computational phenotyping framework for as,"Journal Article|Research Support, Non-U.S. Gov't"
+41871756,2025-08-28,2026-03-17,201,Challenges of health data standard adoption and usage: a systematic review.,"Journal Article|Systematic Review|Research Support, Non-U.S. Gov't"
+41864534,2025-09-07,2026-03-13,187,PlainQAFact: Retrieval-augmented factual consistency evaluation metric for biome,"Journal Article|Research Support, U.S. Gov't, Non-P.H.S."
+41864533,2025-04-30,2026-03-11,315,Retrieval-augmented in-context learning for multimodal large language models in ,"Journal Article|Research Support, N.I.H., Extramural|Research Support, U.S. Gov't, P.H.S."
+41864532,2025-08-15,2026-03-11,208,Personalized federated learning for medical vision-language models via efficient,"Journal Article|Research Support, Non-U.S. Gov't"
+41862148,2025-08-23,2026-03-17,206,Exploring efficiency frontiers of thinking budget in medical reasoning: Scaling ,"Journal Article|Research Support, Non-U.S. Gov't"
+41856423,2025-10-13,2026-03-15,153,Linear and non-linear feature selection for survival modelling of ischemic heart,Journal Article
+41850346,2025-11-19,2026-03-16,117,Composite pathway-guided Cox modeling for interpretable survival prediction in b,Journal Article
+41845969,2025-09-16,2026-03-13,178,Development of death-risk score based on epidemiology of six mental disorders an,"Journal Article|Research Support, Non-U.S. Gov't"
+41839246,2025-07-14,2026-03-11,240,A data-driven method for research trend analysis in a scientific discipline: App,"Journal Article|Research Support, N.I.H., Extramural"
+41830753,2025-09-23,2026-03-11,169,Interpretable Graph Convolutional Networks for cardiovascular disease risk predi,Journal Article
+41796768,2025-08-23,2026-03-05,194,Enhancing adverse drug event extraction and summarization for cancer drugs throu,Journal Article
+41780734,2025-10-19,2026-02-25,129,"A comprehensive survey on medical concept normalization: Datasets, techniques, a",Journal Article|Review
+41825516,2025-09-09,2026-03-09,181,Community medical centers struggle to produce well-calibrated clinical predictio,"Journal Article|Research Support, N.I.H., Extramural"
+41812848,2025-10-10,2026-03-07,148,Knowledge-Guided and Reinforced Selective State Space Model for radiology report,"Journal Article|Research Support, Non-U.S. Gov't"
+41802551,2025-10-28,2026-03-06,129,Model utility and explainability in federated learning - A case study in healthc,"Journal Article|Research Support, Non-U.S. Gov't"
+41794081,2025-09-30,2026-03-02,153,Scalable discovery and validation of order-specific electronic health record eve,"Journal Article|Research Support, N.I.H., Extramural|Research Support, U.S. Gov't, P.H.S.|Research Support, Non-U.S. Gov't"
+41794080,2025-07-12,2026-02-26,229,Context-Aware adaptive normalization LSTM (CAAN-LSTM) for immunotherapy decision,Journal Article
+41791441,2025-08-07,2026-03-02,207,CTKGR: temporal knowledge graph enhanced prediction of in-hospital events for pn,"Journal Article|Research Support, Non-U.S. Gov't"
+41771392,2025-06-26,2026-02-25,244,Bidirectional data harmonization across the multiple chronic disease disparities,"Journal Article|Research Support, N.I.H., Extramural"
+41759800,2025-07-03,2026-02-23,235,UCVA ontology: Standardizing local context factors to support the analysis of un,Journal Article
+41747919,2025-12-04,2026-02-23,81,Explainable multimodal deep learning models for variable-length sequences in cri,"Journal Article|Research Support, N.I.H., Extramural|Research Support, U.S. Gov't, P.H.S."
+41763376,2025-12-08,2026-02-23,77,Integrating histology and spatial transcriptomics via multimodal transformers an,"Journal Article|Research Support, Non-U.S. Gov't"
+41740732,2025-06-27,2026-02-11,229,Predicting non-coding RNA function using Artificial Intelligence.,"Journal Article|Research Support, Non-U.S. Gov't"
+41698487,2025-10-13,2026-02-10,120,Multi-level dynamic fusion and temporal role-aware network for diagnosis predict,"Journal Article|Research Support, Non-U.S. Gov't"
+41687902,2025-09-09,2026-02-04,148,Temporally consistent survival prediction for non-uniform longitudinal data.,"Journal Article|Research Support, Non-U.S. Gov't"
+41687901,2025-11-20,2026-02-10,82,AFTS: A patient-agnostic encoder-decoder architecture with directional attention,"Journal Article|Research Support, Non-U.S. Gov't"
+41679677,2025-10-21,2026-02-09,111,Natural language generation in healthcare: A review of methods and applications.,"Journal Article|Systematic Review|Research Support, N.I.H., Extramural|Research Support, U.S. Gov't, P.H.S.|Research Support, Non-U.S. Gov't"
+41679676,2025-09-24,2026-01-28,126,Learning dynamic binary treatment policies under treatment selection bias: A Con,"Journal Article|Research Support, Non-U.S. Gov't"
+41654286,2025-08-14,2026-01-28,167,Multi-channel causal variational autoencoder for multimodal biomedical causal di,"Journal Article|Research Support, Non-U.S. Gov't"
+41621768,2025-10-18,2026-01-20,94,KATMed: a knowledge-augmented transformer model for contraindication-aware medic,Journal Article
+41610815,2025-10-01,2026-01-27,118,Ontology-grounded knowledge graphs for mitigating hallucinations in large langua,Journal Article
+41580256,2025-04-29,2026-01-13,259,On the transfer learning behavior of domain-specific vision-language models in s,"Journal Article|Research Support, N.I.H., Extramural|Research Support, U.S. Gov't, P.H.S."
+41571172,2025-05-29,2026-01-19,235,Lattice-based privacy-preserving multimodal retrieval for healthcare.,"Journal Article|Research Support, Non-U.S. Gov't"
+41571171,2025-08-23,2026-01-17,147,PEER: Towards reliable and efficient inference via Patience-Based Early Exiting ,"Journal Article|Research Support, N.I.H., Extramural|Research Support, U.S. Gov't, P.H.S."
+41554365,2025-07-18,2026-01-09,175,Lessons from the TREC Plain Language Adaptation of Biomedical Abstracts (PLABA) ,"Journal Article|Research Support, N.I.H., Intramural"
+41544912,2025-09-13,2026-01-13,122,DMDGRN: A data augmentation-based multilayer directed graph convolutional networ,"Journal Article|Research Support, Non-U.S. Gov't"
+41571173,2025-11-07,2026-01-18,72,A multidimensional hierarchical framework for sources of bias in real-world heal,"Journal Article|Scoping Review|Research Support, N.I.H., Extramural"
+41548733,2025-05-28,2026-01-15,232,A federated learning framework for ethical dynamic treatment allocation across h,"Journal Article|Research Support, Non-U.S. Gov't"
+41534605,2025-10-06,2026-01-02,88,FG-DDI: Functional group-aware graph neural networks for drug-drug interaction p,Journal Article
+41520750,2025-07-01,2026-01-09,192,Quantifying the effect of Behaviour Self-Regulation on well-being through causal,"Journal Article|Research Support, Non-U.S. Gov't"
+41519189,2025-08-08,2026-01-06,151,Beyond Fine-Tuning: Leveraging Domain-Aware In-Context learning with large langu,"Journal Article|Research Support, Non-U.S. Gov't"
+41519188,2025-04-01,2026-01-02,276,RINet: synthetic data training for indirect estimation of clinical reference dis,"Journal Article|Research Support, N.I.H., Extramural|Research Support, U.S. Gov't, P.H.S."
+41485526,2025-10-16,2025-12-31,76,A computational framework for predicting drug-target interactions by fusing gene,"Journal Article|Research Support, Non-U.S. Gov't"
+41456845,2025-05-27,2025-12-19,206,Augmented intelligence for multimodal virtual biopsy in breast cancer using gene,"Journal Article|Research Support, Non-U.S. Gov't"
+41475631,2025-07-24,2025-12-25,154,Integrating retrospective quality assessment with real-time guideline applicatio,"Journal Article|Research Support, Non-U.S. Gov't"
+41453502,2025-08-03,2025-12-19,138,Fusion framework: Conditional-aware one-stage nested event extraction model.,"Journal Article|Research Support, Non-U.S. Gov't"
+41443488,2025-07-10,2025-12-20,163,Mamba-enhanced disease semantic knowledge graph for interpretable automatic ICD ,"Journal Article|Research Support, Non-U.S. Gov't"
+41421688,2025-07-10,2025-12-06,149,Beyond manual transcripts: Exploring the potential of automatic speech recogniti,"Journal Article|Research Support, Non-U.S. Gov't"
+41386532,2025-08-12,2025-12-10,120,Modeling temporal self and interactive evolution for biomedical hypothesis gener,"Journal Article|Research Support, Non-U.S. Gov't"
+41386531,2025-07-17,2025-12-09,145,Graph-spa: A Spatiotemporal Graph Neural Network based framework for ARDS predic,Journal Article
+41354118,2025-08-29,2025-12-01,94,CausalGenDiff: Generative causal diffusion bridges scRNA-seq and spatial transcr,"Journal Article|Research Support, N.I.H., Extramural|Research Support, U.S. Gov't, Non-P.H.S."
+41330484,2025-05-31,2025-11-24,177,Domain adaptation of stable diffusion for ultrasound inpainting: a synthetic dat,Journal Article
+41325892,2025-07-22,2025-11-28,129,MDD-MARF: a multimodal depression detection model based on multi-level attention,"Journal Article|Research Support, Non-U.S. Gov't"
+41308969,2025-04-30,2025-11-24,208,Caption-augmented reasoning model with Hierarchical rank LoRA finetuing for medi,"Journal Article|Research Support, Non-U.S. Gov't"
+41297147,2025-07-30,2025-11-24,117,Study on multimodal spatially-constrained contrastive learning for knee osteoart,"Journal Article|Research Support, Non-U.S. Gov't"
+41276241,2025-09-04,2025-11-19,76,Multi-scale cancer driver gene prediction by flexible data selection and network,"Journal Article|Research Support, Non-U.S. Gov't"
+41260045,2025-07-02,2025-11-17,138,Predicting drug-target interactions based on multivariate information fusion and,Journal Article
+41248815,2025-08-04,2025-11-10,98,Multi-objective optimization formulation for Alzheimer's disease trial patient s,"Journal Article|Research Support, N.I.H., Extramural|Research Support, U.S. Gov't, P.H.S."
+41242672,2025-08-01,2025-11-13,104,Turning Dialogues Into Event Data: Lessons From GPT-Based Recognition of Nursing,"Journal Article|Research Support, Non-U.S. Gov't"
+41242671,2025-03-10,2025-11-14,249,Unveiling novel bladder cancer associations from multicentred primary and second,"Journal Article|Multicenter Study|Research Support, Non-U.S. Gov't"
+41242670,2025-02-17,2025-11-07,263,SemNovel - A new approach to detecting semantic novelty of biomedical publicatio,Journal Article
+41242669,2025-08-04,2025-11-14,102,TopicForest: embedding-driven hierarchical clustering and labeling for biomedica,"Journal Article|Research Support, N.I.H., Extramural|Research Support, U.S. Gov't, P.H.S."
+41237920,2025-07-09,2025-11-11,125,A method for characterizing disease progression from acute kidney injury to chro,"Journal Article|Research Support, N.I.H., Extramural|Research Support, U.S. Gov't, P.H.S.|Research Support, Non-U.S. Gov't"
+41232786,2025-07-31,2025-11-10,102,A joint learning framework for analyzing data from national geriatric centralize,"Journal Article|Research Support, N.I.H., Extramural|Research Support, U.S. Gov't, P.H.S.|Research Support, Non-U.S. Gov't"
+41205690,2025-05-30,2025-10-08,131,Attention-based synthetic data generation for calibration-enhanced survival anal,Journal Article
+41205689,2025-08-28,2025-11-05,69,LLM-DQR: Large language model-based automated generation of data quality rules f,"Journal Article|Research Support, Non-U.S. Gov't"
+41177245,2025-06-30,2025-10-17,109,Clinical pathway-aware large language models for reliable and transparent medica,Journal Article
+41177244,2025-04-15,2025-10-19,187,Multimodal large language models and mechanistic modeling for glucose forecastin,"Journal Article|Research Support, Non-U.S. Gov't"
+41177243,2025-05-22,2025-10-28,159,Scalable scientific interest profiling using large language models.,"Journal Article|Research Support, N.I.H., Extramural"
+41161557,2025-04-30,2025-10-19,172,Vision-language model-based semantic-guided imaging biomarker for lung nodule ma,"Journal Article|Research Support, N.I.H., Extramural|Research Support, U.S. Gov't, Non-P.H.S.|Research Support, U.S. Gov't, P.H.S."
+41161556,2025-05-30,2025-10-22,145,TransDiffECG: Semantically controllable ECG synthesis via transformer-based diff,"Journal Article|Research Support, Non-U.S. Gov't"
+41138952,2025-05-27,2025-10-11,137,Enhancing AI-based diabetic retinopathy screening in low- and middle-income coun,Journal Article
+41135780,2025-05-13,2025-10-16,156,Pseudo-labeling and knowledge-guided contrastive learning for radiology report g,"Journal Article|Research Support, Non-U.S. Gov't"
+41235985,2025-02-25,2025-10-18,235,Pre-coding skin cancer from free-text pathology reports using noise-robust neura,Journal Article
+41138954,2025-05-15,2025-10-08,146,Exploring multimodal large language models on transthoracic Echocardiogram (TTE),"Journal Article|Research Support, N.I.H., Extramural|Research Support, U.S. Gov't, P.H.S."
+41138953,2025-04-30,2025-10-19,172,"Scaling up biomedical vision-language models: Fine-tuning, instruction tuning, a","Journal Article|Research Support, U.S. Gov't, P.H.S.|Research Support, N.I.H., Extramural|Research Support, U.S. Gov't, Non-P.H.S."
+41129949,2025-05-23,2025-10-18,148,ADENER: A syntax-augmented grid-tagging model for Adverse Drug Event extraction ,"Journal Article|Research Support, Non-U.S. Gov't"
+41120049,2025-04-19,2025-10-03,167,Discovering signature disease trajectories in pancreatic cancer and soft-tissue ,"Journal Article|Research Support, Non-U.S. Gov't|Research Support, N.I.H., Extramural"
+41110740,2025-05-31,2025-10-08,130,TriMedPrompt: A unified prompting framework for realistic and layout-conformant ,Journal Article
+41110739,2025-05-28,2025-10-13,138,A non-interactive Online Medical Pre-Diagnosis system on encrypted vertically pa,"Journal Article|Research Support, Non-U.S. Gov't"
+41110738,2025-02-17,2025-10-08,233,Towards a Biological Evaluation Framework for Oversampling (BEFO) gene expressio,"Journal Article|Research Support, Non-U.S. Gov't"
+41110737,2025-05-17,2025-10-08,144,Synthetic-to-real attentive deep learning for Alzheimer's assessment: A domain-a,"Journal Article|Research Support, Non-U.S. Gov't"
+41109547,2025-06-17,2025-10-08,113,"Advancing healthcare analytics: a thematic review of machine learning, health in","Journal Article|Review|Research Support, Non-U.S. Gov't"
+41109546,2025-04-20,2025-10-08,171,Integrated analysis for electronic health records with structured and sporadic m,"Journal Article|Research Support, U.S. Gov't, P.H.S.|Research Support, N.I.H., Extramural"
+41101426,2025-05-26,2025-10-11,138,Interpretable statistical modeling of patient flow in emergency departments.,Journal Article
+41101425,2025-05-22,2025-10-12,143,A comprehensive evaluation framework for synthetic medical tabular data generati,"Journal Article|Research Support, Non-U.S. Gov't"
+41093123,2025-02-18,2025-10-03,227,Soft label-guided transformer for radiology report generation.,"Journal Article|Research Support, Non-U.S. Gov't"
+41093122,2025-05-20,2025-10-10,143,A LangChain-based pipeline for one-shot synthetic text generation using generati,"Journal Article|Research Support, Non-U.S. Gov't"
+41083099,2025-04-30,2025-10-08,161,From image to report: automating lung cancer screening interpretation and report,"Journal Article|Research Support, N.I.H., Extramural|Research Support, U.S. Gov't, P.H.S."
+41077294,2025-07-30,2025-10-06,68,MF-DTA: Predicting drug-target affinity with multi-modal feature fusion model.,"Journal Article|Research Support, Non-U.S. Gov't"
+41067296,2025-07-09,2025-09-26,79,Multi-feature machine learning for enhanced drug-drug interaction prediction.,Journal Article
+41052664,2025-05-07,2025-10-03,149,A REDCap advanced randomization module to meet the needs of modern trials.,"Journal Article|Research Support, N.I.H., Extramural"
+41043697,2025-04-29,2025-09-22,146,Accelerating probabilistic privacy-preserving medical record linkage: A three-pa,"Journal Article|Research Support, Non-U.S. Gov't"
+41038297,2025-06-02,2025-09-25,115,GraphFusion: Integrative prediction of drug synergy using multi-scale graph repr,"Journal Article|Research Support, Non-U.S. Gov't"
+41022360,2025-05-27,2025-09-22,118,Definitions to data flow: Operationalizing MIABIS in HL7 FHIR.,"Journal Article|Research Support, Non-U.S. Gov't"
+41016623,2025-03-18,2025-08-13,148,Review of tools to support Target Trial Emulation.,"Journal Article|Review|Research Support, N.I.H., Extramural"
+41015224,2025-07-03,2025-09-19,78,Cross-scale semantic fusion integration of dual pathway models in drug repositio,Journal Article
+41015222,2025-06-24,2025-09-19,87,Drug repositioning with metapath guidance and adaptive negative sampling enhance,"Journal Article|Research Support, Non-U.S. Gov't"
+40998280,2025-05-14,2025-09-15,124,LFVDNet: Low-frequency variable-driven network for medical time series.,"Journal Article|Research Support, Non-U.S. Gov't"
+40953713,2025-05-04,2025-08-26,114,Advancing causal inference in medicine using biobank data.,Journal Article|Review
+40998279,2025-03-18,2025-09-22,188,Measuring and visualizing healthcare process variability.,"Journal Article|Research Support, Non-U.S. Gov't"
+40987372,2025-06-28,2025-09-19,83,Prediction of Single-Cell perturbation response based on Direction-Constrained d,"Journal Article|Research Support, Non-U.S. Gov't"
+40972780,2025-04-09,2025-09-11,155,MPCM-RRG: Multi-modal Prompt Collaboration Mechanism for Radiology Report Genera,"Journal Article|Research Support, Non-U.S. Gov't"
+40962129,2025-01-05,2025-09-03,241,SynthMedic: Utilizing large language models for synthetic discharge summary gene,"Journal Article|Research Support, Non-U.S. Gov't"
+40953714,2025-04-18,2025-09-07,142,BiFDR: Brain-Inspired Federated Diffusion Transformer with Reinforcement for pri,"Journal Article|Research Support, Non-U.S. Gov't"
+40945670,2025-04-06,2025-09-04,151,A machine learning approach for automating review of a RxNorm medication mapping,"Journal Article|Research Support, Non-U.S. Gov't"
+40939950,2025-04-18,2025-09-03,138,Secondary use of radiological imaging data: Vanderbilt's ImageVU approach.,"Journal Article|Research Support, U.S. Gov't, Non-P.H.S.|Research Support, N.I.H., Extramural"
+40935223,2025-06-09,2025-09-08,91,An optimized code-free AI approach for efficient and accurate literature screeni,"Journal Article|Research Support, Non-U.S. Gov't"
+40935222,2025-03-26,2025-09-03,161,PCGMMF: a prediction method for breast cancer prognostic recurrence and metastas,"Journal Article|Research Support, Non-U.S. Gov't"
+40935221,2025-02-10,2025-09-03,205,Comparing clinical decision support systems for improving follow-up of abnormal ,"Comparative Study|Journal Article|Multicenter Study|Randomized Controlled Trial|Research Support, Non-U.S. Gov't|Research Support, N.I.H., Extramural"
+40907847,2025-02-21,2025-08-27,187,Overcoming data challenges through enriched validation and targeted sampling to ,"Journal Article|Research Support, Non-U.S. Gov't|Research Support, N.I.H., Extramural"
+40886813,2025-01-21,2025-08-21,212,MedVidDeID: Protecting privacy in clinical encounter video recordings.,"Journal Article|Research Support, N.I.H., Extramural"
+40886812,2025-02-04,2025-07-28,174,WoundcareVQA: A multilingual visual question answering benchmark dataset for wou,Journal Article
+40885281,2025-02-11,2025-08-09,179,Improving large language models for adverse drug reactions named entity recognit,Journal Article
+40876698,2024-11-03,2025-08-25,295,Strategies for detecting and mitigating dataset shift in machine learning for he,"Journal Article|Systematic Review|Research Support, Non-U.S. Gov't"
+40854447,2025-05-28,2025-08-21,85,CeRTS: certainty retrieval token search in large language model clinical informa,Journal Article
+40849054,2025-03-10,2025-08-18,161,Perplexity and proximity: Large language model perplexity complements semantic d,"Journal Article|Research Support, N.I.H., Extramural"
+40849052,2025-02-24,2025-08-13,170,Resource-efficient instruction tuning of large language models for biomedical na,"Journal Article|Research Support, Non-U.S. Gov't"
+40849053,2025-04-15,2025-08-18,125,Medication information extraction using local large language models.,"Journal Article|Research Support, Non-U.S. Gov't"
+40835041,2025-02-07,2025-08-11,185,Biomedical knowledge graph verification with multitask learning architectures.,"Journal Article|Research Support, Non-U.S. Gov't"
+40835040,2025-03-10,2025-08-13,156,Multimodal large language models for medical image diagnosis: Challenges and opp,Journal Article|Review
+40796056,2024-11-13,2025-07-28,257,AI-driven approach for creating and evaluating a synthetic dataset for Medicatio,Journal Article
+40784603,2025-04-21,2025-07-12,82,Digital twins in increasing diversity in clinical trials: A systematic review.,Journal Article|Systematic Review
+40754135,2025-02-27,2025-07-07,130,Rapid review: Growing usage of Multimodal Large Language Models in healthcare.,"Journal Article|Review|Research Support, Non-U.S. Gov't|Research Support, N.I.H., Extramural"
+40752671,2025-02-14,2025-07-21,157,Measuring disease burden with individual cumulative incidence in patients with c,"Journal Article|Research Support, N.I.H., Extramural|Research Support, U.S. Gov't, P.H.S."
+40744316,2025-04-22,2025-07-24,93,CLEAR: A vision to support clinical evidence lifecycle with continuous learning.,"Journal Article|Research Support, N.I.H., Extramural"
+40730293,2025-02-28,2025-07-26,148,Conceptual framework for prediction models of patient deterioration based on nur,"Journal Article|Research Support, N.I.H., Extramural"
+40730292,2024-12-17,2025-07-26,221,An open-set semi-supervised multi-task learning framework for context classifica,"Journal Article|Research Support, U.S. Gov't, Non-P.H.S."
+40720988,2025-03-16,2025-07-24,130,GutGPT: A multidimensional knowledge-enhanced large language model for gastroint,"Journal Article|Research Support, Non-U.S. Gov't"
+40712810,2024-10-15,2025-06-22,250,Adaptive-AutoMO: A domain adaptive automated multiobjective neural network for r,"Journal Article|Research Support, Non-U.S. Gov't"
+40712809,2025-01-05,2025-05-29,144,"A review on knowledge graphs for healthcare: Resources, applications, and promis","Journal Article|Review|Research Support, Non-U.S. Gov't|Research Support, N.I.H., Extramural|Research Support, U.S. Gov't, P.H.S."
+40706946,2024-10-14,2025-07-07,266,Federated causal discovery with missing data in a multicentric study on endometr,"Journal Article|Research Support, Non-U.S. Gov't"
+40706945,2025-01-30,2025-06-17,138,A scoping review of natural language processing in addressing medically inaccura,"Journal Article|Scoping Review|Research Support, N.I.H., Extramural|Research Support, U.S. Gov't, P.H.S."
+40701259,2025-01-16,2025-07-14,179,Variational temporal deconfounder network for individualized treatment effect es,"Journal Article|Research Support, N.I.H., Extramural"
+40691893,2025-01-23,2025-07-19,177,Natural language processing for scalable feature engineering and ultra-high-dime,"Journal Article|Research Support, Non-U.S. Gov't|Research Support, N.I.H., Extramural"
+40680806,2024-12-27,2025-07-14,199,Identifying task groupings for multi-task learning using pointwise V-usable info,"Journal Article|Research Support, N.I.H., Extramural"
+40675403,2025-01-26,2025-07-07,162,A multifaceted approach to drug-drug interaction extraction with fusion strategi,Journal Article
+40664278,2025-03-17,2025-07-11,116,Identifying homogenous patient subgroups using transformer based hierarchical cl,"Journal Article|Research Support, U.S. Gov't, Non-P.H.S.|Research Support, N.I.H., Extramural"
+40653098,2025-03-28,2025-06-29,93,COVID-19 prediction with doubly multi-task Gaussian Process.,"Journal Article|Research Support, Non-U.S. Gov't"
+40639555,2024-11-30,2025-07-07,219,Uncovering digital overdiagnosis - Quantification and mitigation using clinical ,"Journal Article|Research Support, Non-U.S. Gov't"
+40623578,2025-04-03,2025-06-30,88,Accounting for population structure in deep learning models for genomic analysis,"Journal Article|Research Support, Non-U.S. Gov't"
+40623577,2025-03-16,2025-06-23,99,Joint modeling of mixed outcomes using a rank-based sparse neural network.,"Journal Article|Research Support, U.S. Gov't, P.H.S.|Research Support, N.I.H., Extramural"
+40639554,2025-02-02,2025-06-23,141,MedKA: A knowledge graph-augmented approach to improve factuality in medical Lar,"Journal Article|Research Support, Non-U.S. Gov't"
+40619074,2025-02-09,2025-06-22,133,Leveraging heterogeneous tabular of EHRs with prompt learning for clinical predi,Journal Article
+40578543,2024-12-27,2025-06-10,165,How well do multimodal LLMs interpret CT scans? An auto-evaluation framework for,Journal Article
+40544901,2024-11-19,2025-06-17,210,A comparative study of recent large language models on generating hospital disch,Journal Article|Comparative Study
+40544900,2024-12-10,2025-05-21,162,KGiA: Drug repurposing through disease-aware knowledge graph augmentation.,"Journal Article|Research Support, U.S. Gov't, P.H.S.|Research Support, N.I.H., Extramural"
+40543734,2024-05-07,2025-06-16,405,"Ontology enrichment using a large language model: Applying lexical, semantic, an","Journal Article|Research Support, N.I.H., Extramural"
+40523493,2025-03-14,2025-06-02,80,A declarative approach for interactive process discovery in the clinical domain.,Journal Article
+40505790,2025-01-14,2025-05-04,110,Evaluating large language models for information extraction from gastroscopy and,"Journal Article|Research Support, Non-U.S. Gov't"
+40494422,2024-10-22,2025-05-23,213,Tailoring task arithmetic to address bias in models trained on multi-institution,"Journal Article|Research Support, N.I.H., Extramural"
+40484188,2025-02-01,2025-04-22,80,An attention-based framework for integrating WSI and genomic data in cancer surv,"Journal Article|Research Support, Non-U.S. Gov't"
+40482691,2025-02-07,2025-05-18,100,Monitoring strategies for continuous evaluation of deployed clinical prediction ,"Journal Article|Research Support, U.S. Gov't, P.H.S.|Research Support, Non-U.S. Gov't|Research Support, N.I.H., Extramural"
+40480410,2025-01-20,2025-05-19,119,GRU-TV: Time- and Velocity-aware Gated Recurrent Unit for patient representation,Journal Article
+40466979,2024-12-18,2025-05-15,148,Multi-view based heterogeneous graph contrastive learning for drug-target intera,Journal Article
+40466978,2025-01-04,2025-05-14,130,GatorCLR: Personalized predictions of patient outcomes on electronic health reco,"Journal Article|Research Support, N.I.H., Extramural"
+40460925,2024-07-01,2025-05-08,311,Focused digital cohort selection from social media using the metric backbone of ,"Journal Article|Research Support, N.I.H., Extramural"
+40456502,2024-12-13,2025-05-23,161,A trajectory-informed model for detecting drug-drug-host interaction from real-w,"Journal Article|Research Support, N.I.H., Extramural"
+40447171,2025-01-13,2025-05-27,134,Do it faster with PICOS: Generative AI-Assisted systematic review screening.,Journal Article
+40456503,2024-09-28,2025-05-13,227,SigPhi-Med: A lightweight vision-language assistant for biomedicine.,"Journal Article|Research Support, Non-U.S. Gov't"
+40436186,2024-07-05,2025-05-07,306,Computational strategies in nutrigenetics: Constructing a reference dataset of n,"Journal Article|Research Support, Non-U.S. Gov't"
+40409423,2025-03-10,2025-05-20,71,Navigating regulatory challenges across the life cycle of a SaMD.,Journal Article
+40398830,2025-01-24,2025-05-18,114,Impacts of sample weighting on transferability of risk prediction models across ,Journal Article
+40389101,2025-01-10,2025-05-01,111,Adaptive debiasing learning for drug repositioning.,Journal Article
+40381869,2025-01-17,2025-05-13,116,Biomedical text normalization through generative modeling.,"Journal Article|Research Support, N.I.H., Extramural"
+40373934,2024-10-20,2025-05-12,204,Machine learning applications related to suicide in military and Veterans: A sco,Journal Article|Scoping Review
+40360137,2025-01-25,2025-05-08,103,A lightweight graph neural network to predict long-term mortality in coronary ar,"Journal Article|Research Support, Non-U.S. Gov't"
+40354908,2024-12-28,2025-04-20,113,Evaluating an information theoretic approach for selecting multimodal data fusio,Journal Article
+40360136,2024-12-23,2025-04-21,119,Multi-agent norm perception and induction in distributed healthcare.,Journal Article
+40348310,2024-11-04,2025-04-23,170,Knowledge-enhanced Parameter-efficient Transfer Learning with METER for medical ,Journal Article
+40345356,2024-10-30,2025-04-27,179,Implementation of a Digital Maturity Framework for Biobanking.,Journal Article
+40339968,2024-12-24,2025-04-20,117,Multimodal fusion architectures for Alzheimer's disease diagnosis: An experiment,"Journal Article|Research Support, U.S. Gov't, P.H.S.|Research Support, U.S. Gov't, Non-P.H.S.|Research Support, N.I.H., Extramural"
+40339967,2024-10-31,2025-04-23,174,Interpretable deep neural networks for advancing early neonatal birth weight pre,Journal Article
+40324665,2024-12-17,2025-04-03,107,A transformer-based framework for temporal health event prediction with graph-en,Journal Article
+40320101,2024-10-28,2025-04-13,167,CD-Tron: Leveraging large clinical language model for early detection of cogniti,"Journal Article|Research Support, N.I.H., Extramural"
+40320100,2025-03-16,2025-04-26,41,Bioinformatic challenges in metagenomic next generation sequencing data analysis,Journal Article
+40316004,2024-08-30,2025-04-23,236,Leveraging undecided cases in chart-reviewed phenotypes to enhance EHR-based ass,"Journal Article|Research Support, U.S. Gov't, P.H.S.|Research Support, N.I.H., Extramural"
+40306353,2024-12-11,2025-04-15,125,PregAN-NET: Addressing Class Imbalance with GANs in Interpretable Computational ,Journal Article
+40280380,2024-11-25,2025-04-22,148,Unsupervised discovery of clinical disease signatures using probabilistic indepe,"Journal Article|Research Support, U.S. Gov't, P.H.S.|Research Support, Non-U.S. Gov't|Research Support, N.I.H., Extramural"
+40274037,2024-11-26,2025-04-12,137,Leveraging natural language processing to elucidate real-world clinical decision,Journal Article
+40274036,2024-11-17,2025-04-08,142,Causal inference for time series datasets with partially overlapping variables.,"Journal Article|Research Support, N.I.H., Extramural"
+40268174,2024-09-02,2025-04-13,223,"Defining phenotypes of disease severity for long-term cardiovascular, renal, met",Journal Article
+40258407,2024-09-09,2025-04-07,210,ICPPNet: A semantic segmentation network model based on inter-class positional p,Journal Article
+40250743,2024-11-01,2025-03-25,144,RoBIn: A Transformer-based model for risk of bias inference with machine reading,Journal Article
+40246186,2024-12-01,2025-04-03,123,Benchmarking domain-specific pretrained language models to identify the best mod,"Journal Article|Review|Research Support, Non-U.S. Gov't"
+40216371,2024-11-06,2025-03-14,128,A novel machine learning-based workflow to capture intra-patient heterogeneity t,Journal Article
+40209919,2024-11-01,2025-01-24,84,Low-cost algorithms for clinical notes phenotype classification to enhance epide,Journal Article
+40209918,2024-11-28,2025-03-27,119,Transfer learning for a tabular-to-image approach: A case study for cardiovascul,Journal Article
+40189181,2024-12-04,2025-03-31,117,Multi-modal fusion model for Time-Varying medical Data: Addressing Long-Term dep,Journal Article
+40185299,2024-11-08,2025-03-31,143,Deduplicating the FDA adverse event reporting system with a novel application of,Journal Article
+40180206,2024-11-30,2025-03-26,116,Identifying progression subphenotypes of Alzheimer's disease from large-scale el,"Journal Article|Research Support, N.I.H., Extramural"
+40180205,2024-09-07,2025-03-13,187,Enhancing data quality in medical concept normalization through large language m,"Journal Article|Research Support, U.S. Gov't, Non-P.H.S."
+40174758,2024-11-07,2025-03-29,142,A practical guide to usability questionnaires that evaluate clinicians' percepti,Journal Article
+40164439,2024-12-12,2025-03-19,97,Scalable and efficient on-chain data management in blockchain for large biomedic,"Journal Article|Research Support, N.I.H., Extramural"
+40154721,2024-10-16,2025-03-07,142,A systematic mapping study of semantic technologies in multi-omics data integrat,Journal Article|Review
+40139623,2024-12-24,2025-03-14,80,PLAGCA: Predicting protein-ligand binding affinity with the graph cross-attentio,Journal Article
+40127852,2024-12-18,2025-03-07,79,Integrating Mendelian randomization and literature-mined evidence for breast can,Journal Article
+40122480,2024-12-29,2025-03-13,74,A graph neural network explainability strategy driven by key subgraph connectivi,"Journal Article|Research Support, Non-U.S. Gov't"
+40122479,2024-09-26,2025-03-04,159,Ontology-driven identification of inconsistencies in clinical data: A case study,Journal Article
+40118356,2024-10-15,2025-02-01,109,Uncovering hidden subtypes in dementia: An unsupervised machine learning approac,Journal Article
+40113190,2024-11-05,2025-03-09,124,A Language-Guided Progressive Fusion Network with semantic density alignment for,"Journal Article|Research Support, Non-U.S. Gov't"
+40090432,2024-09-18,2025-03-13,176,A novel data-driven approach for Personas validation in healthcare using self-su,"Journal Article|Research Support, Non-U.S. Gov't"
+40090431,2024-10-28,2025-03-13,136,Tentative renderings: Describing local data infrastructures that support the imp,Journal Article
+40058479,2024-10-29,2025-02-13,107,MedicalGLM: A Pediatric Medical Question Answering Model with a quality evaluati,Journal Article
+40054590,2024-08-14,2025-01-18,157,FedIMPUTE: Privacy-preserving missing value imputation for multi-site heterogene,Journal Article
+40044019,2024-06-12,2025-02-21,254,Contextual information contributes to biomedical named entity normalization.,Journal Article
+40049504,2024-08-28,2025-02-03,159,Enhancing generalization of medical image segmentation via game theory-based dom,Journal Article
+40024422,2024-10-17,2025-02-14,120,ieGENES: A machine learning method for selecting differentially expressed genes ,"Journal Article|Research Support, Non-U.S. Gov't"
+40010480,2024-09-29,2025-02-13,137,CECRel: A joint entity and relation extraction model for Chinese electronic medi,Journal Article

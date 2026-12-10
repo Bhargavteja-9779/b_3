@@ -1,0 +1,251 @@
+pmid,received,accepted,days,title,pubtypes
+42431083,2025-09-17,2026-06-28,284,UMind: A unified multitask network for zero-shot M/EEG visual decoding.,Journal Article
+42424795,2025-12-10,2026-06-15,187,Heterogeneous oblique double random forest.,Journal Article
+42419256,2025-10-28,2026-06-27,242,DSN : Energy-efficient EMG signal classification method enabling real-time monit,Journal Article
+42419253,2025-07-04,2026-06-27,358,AdapHBNA: Adaptive hierarchical spatio-temporal brain network analysis for brain,Journal Article
+42413354,2026-03-18,2026-06-24,98,WaveletMamba: Harnessing learnable multi-scale state space dynamics for time ser,Journal Article
+42413353,2025-07-01,2026-06-18,352,Boosting deep detector efficiency and robustness through detection discriminant ,Journal Article
+42407369,2025-11-14,2026-06-26,224,MT,Journal Article
+42398483,2025-10-01,2026-06-29,271,Decentralized ADMM for factorization-based Low-rank matrix estimation.,Journal Article
+42398482,2025-12-30,2026-06-23,175,Memristive neuromorphic circuit design inspired by the neural mechanisms of cond,Journal Article
+42391892,2026-03-07,2026-06-27,112,Q-learning based asynchronous Boolean control networks stabilization with data l,Journal Article
+42391890,2025-11-18,2026-06-29,223,Variance-constrained multi-view ensemble broad network for imbalanced data.,Journal Article
+42385416,2026-04-02,2026-06-24,83,Dynamic analysis and reliable mechanical optimization application of ring HNN ef,Journal Article
+42385415,2025-06-05,2026-06-18,378,DAFF-Net: A detection and search method for small-scale low surface brightness g,Journal Article
+42385414,2026-03-08,2026-06-25,109,Quasi-synchronization for complex networks with hybrid pinning intermittent cont,Journal Article
+42385413,2026-01-23,2026-06-27,155,Physics-encoded convolutional neural operators for parametric PDEs: A convergenc,Journal Article
+42379064,2025-09-14,2026-06-22,281,Exploiting audio-visual modalities in videos: Object detection via multi-stage b,Journal Article
+42379063,2026-04-26,2026-06-25,60,Reliability-aware modality completion with cross-modal distillation for federate,Journal Article
+42379062,2026-02-26,2026-06-18,112,IGFD-Net: Illumination-guided frequency decoupling for polarization image fusion,Journal Article
+42379061,2025-03-24,2026-06-18,451,Multiple-Strategies dung beetle optimizer and its applications in engineering op,Journal Article
+42372646,2026-01-26,2026-06-18,143,Aggregating global-scale pixel-wise forgery cues within a graph.,Journal Article
+42372645,2026-02-14,2026-06-23,129,Finite-Time intermittent control for secure synchronization of Neutral-Type stoc,Journal Article
+42372644,2026-03-02,2026-06-25,115,FedCAD: Cross-modal semantic alignment and distillation for cross-domain heterog,Journal Article
+42372643,2026-02-09,2026-06-23,134,Partial-encryption-decryption-based secure state estimation of singularly pertur,Journal Article
+42372642,2026-02-02,2026-06-18,136,ResVaRe: Parameter-efficient fine-tuning for large language models via cross-lay,Journal Article
+42372641,2025-12-27,2026-06-23,178,Brain network construction and analysis for epilepsy: A methodology review.,Journal Article|Review
+42364600,2026-03-24,2026-06-18,86,Observer-based ADP for secure resource allocation in high-order nonlinear multi-,Journal Article
+42364599,2025-09-29,2026-06-20,264,Concept mask-aware pruning and augmentation for few sample model compression.,Journal Article
+42364598,2025-10-22,2026-06-12,233,Hindsight-based state space exploration via counterfactual intrinsic reward assi,Journal Article
+42364597,2025-09-08,2026-06-23,288,Integrating visual and language cues via state space models for medical image se,Journal Article
+42361507,2025-07-25,2026-06-18,328,"DNA: Improving text-based person search through distillation learning, negated r",Journal Article
+42361506,2025-08-02,2026-06-18,320,MCFusion-DDI: Multimodal cross-attention fusion of local-global features and lat,Journal Article
+42361505,2025-12-27,2026-06-21,176,Multiscale EEG feature fusion for recognizing 3D object shapes through active to,Journal Article
+42361504,2026-02-20,2026-06-18,118,Fixed/preassigned-time stabilization and time-energy tradeoff analysis of delaye,Journal Article
+42361503,2025-12-06,2026-06-15,191,The landscape of pruning for large language models: A systematic review and unif,Journal Article|Systematic Review
+42349280,2025-11-12,2026-06-17,217,Fourier multi-component and multi-layer neural networks: Unlocking high-frequenc,Journal Article
+42349279,2025-06-30,2026-06-18,353,Dual-channel hard negative sample generation for graph contrastive learning.,Journal Article
+42349278,2026-04-18,2026-06-18,61,DMWFuse: A degradation-adaptive unified framework for RGB-IR image fusion.,Journal Article
+42349277,2025-11-29,2026-06-17,200,LLM-Driven Regime-Adaptive strategy synthesis for Polymorphic Network routing.,Journal Article
+42349276,2025-07-02,2026-06-18,351,ES-DETR: Real-time detection transformer with encover and soft-dropout.,Journal Article
+42341551,2025-12-24,2026-06-17,175,MDFAT: Interactive mask decoupling and frequency-adaptive transformer for multi-,Journal Article
+42341550,2025-11-08,2026-06-18,222,CMTNet: A hybrid CNN-Mamba-Transformer network for point cloud salient object de,Journal Article
+42335750,2026-01-22,2026-06-19,148,An integrated framework for surface reconstruction from incomplete point clouds ,Journal Article
+42335749,2026-03-09,2026-06-10,93,Exponential synchronization of T-S fuzzy complex-valued BAM neural networks with,Journal Article
+42330742,2025-03-02,2026-06-15,470,Directly training on quantized model via gradient scale correction for edge devi,Journal Article
+42322980,2025-06-30,2026-06-15,350,Semi-supervised multi-label feature selection with consistent sparse graph learn,Journal Article
+42322979,2025-06-20,2026-06-06,351,Multi-granularity dynamic hierarchical graphs for video-based person re-identifi,Journal Article
+42322978,2025-07-26,2026-06-05,314,Context-aware reliability exploration for unsupervised domain adaptive person re,Journal Article
+42322977,2025-05-19,2026-06-15,392,Topologically informed echo state networks via poincaré return maps for chaotic ,Journal Article
+42320242,2025-11-17,2026-06-11,206,ES-C51: Expected sarsa based C51 distributional reinforcement learning algorithm,Journal Article
+42320241,2025-10-19,2026-06-14,238,FedLASE: Performance-balanced system-heterogeneous FL via layer-adaptive submode,Journal Article
+42320240,2026-01-02,2026-06-15,164,Unsupervised visible-infrared person re-identification via locally reliable matc,Journal Article
+42320239,2025-09-09,2026-06-07,271,ConNR: A continual N-ary knowledge reasoner for growing N-ary knowledge graphs.,Journal Article
+42314438,2025-10-30,2026-06-10,223,MPLIF: Multi-parametric leaky integrate-and-fire neuron for spiking neural netwo,Journal Article
+42314437,2025-07-02,2026-06-03,336,Dynamic-based representation inconsistency and implicit constraints for offline ,Journal Article
+42308835,2025-04-30,2026-06-08,404,Leveraging VLMs for MUDA: Category-specific prompt with multi-modal interactive ,Journal Article
+42308834,2026-02-26,2026-06-11,105,DFIR-DETR: Frequency-domain iterative refinement and dynamic feature aggregation,Journal Article
+42308833,2026-01-15,2026-06-11,147,Fractional analysis of a coupled dual-capacitance neuronal model with state-wise,Journal Article
+42308832,2025-06-18,2026-06-11,358,TDAN: Triplet depth-aware network with multi-domain fusion for unknown attack de,Journal Article
+42308831,2025-12-27,2026-06-06,161,MM-TransUNet: Multi-modal and multi-graph feature learning for neurodevelopmenta,Journal Article
+42302473,2025-09-02,2026-06-05,276,Enhancing GNN learning with node augmentation.,Journal Article
+42302472,2025-07-27,2026-06-08,316,DEDSAC: Centralized microgrid dispatch via dual exploration mechanism enhanced d,Journal Article
+42302471,2025-10-24,2026-05-21,209,A framework for evaluating factual consistency in automated text summarization w,Journal Article
+42302470,2025-10-05,2026-06-08,246,Routing distilled knowledge via mixture of LoRA experts for large language model,Journal Article
+42296859,2026-03-28,2026-06-10,74,Neural network-based practical prescribed-time bearing-constrained secure format,Journal Article
+42296858,2025-09-26,2026-06-08,255,H-FEX: A symbolic learning method for Hamiltonian systems.,Journal Article
+42296857,2025-09-11,2026-06-05,267,ASMem: Anchor sparse memory for multi-domain knowledge editing of large language,Journal Article
+42296856,2025-07-24,2026-06-06,317,TQR : Modelling user temporal preference for effective question routing.,Journal Article
+42296855,2025-11-20,2026-06-06,198,TopoDDPM: Diffusion probabilistic model using persistent homology for 3D point c,Journal Article
+42289148,2025-10-09,2026-05-31,234,The effect of attention in cooperative MARL environments with shared rewards.,Journal Article
+42287982,2025-10-24,2026-06-05,224,Margin-aware prototype learning for client withdrawal in federated unlearning.,Journal Article
+42287981,2025-09-02,2026-06-07,278,Relaxed conditions and PSO-based optimization for the problem of Mittag-Leffler ,Journal Article
+42287979,2025-10-27,2026-06-03,219,NEURAL-VOX: NEURal auditory language decoding for voice and text reconstruction.,Journal Article
+42284828,2025-07-09,2026-06-08,334,Robust jointly sparse semi-supervised fuzzy C-means clustering with asymmetric d,Journal Article
+42284827,2026-01-12,2026-06-06,145,Mechanism-preserved adaptive daubechies wavelet neural operator.,Journal Article
+42284826,2025-10-03,2026-06-05,245,FracNeXt: Enhancing visual representation learning in sequence models with fract,Journal Article
+42284825,2026-02-05,2026-06-06,121,Fixed-time synchronization of delayed inertial memristive neural networks under ,Journal Article
+42284824,2025-12-09,2026-06-07,180,HLSP-LSM: Enhancing image recognition performance of liquid state machines via b,Journal Article
+42284823,2026-01-29,2026-06-06,128,SD,Journal Article
+42284822,2025-09-06,2026-06-05,272,Unsupervised feature selection via row-sparse local preserving projection.,Journal Article
+42284821,2025-10-01,2026-06-06,248,Mask-PINNs: Mitigating internal covariate shift in physics-informed neural netwo,Journal Article
+42275898,2025-11-03,2026-05-29,207,MS-STGAN: A dual-branch multi-scale spatio-temporal generative adversarial frame,Journal Article
+42275897,2026-02-03,2026-06-01,118,Two-shot learning of multiple strange attractors.,Journal Article
+42275896,2025-12-22,2026-06-04,164,WaveMixerNet: A dual-stream wavelet-based MLP-mixer and CNN architecture for lon,Journal Article
+42275895,2025-11-18,2026-05-28,191,EDSF-Net : An enhanced dynamic spatiotemporal-frequency attention network for ro,Journal Article
+42269194,2025-11-04,2026-05-28,205,Subaquatic neural view synthesis with depth-guided refinement and multi-scale in,Journal Article
+42269193,2025-06-15,2026-05-12,331,MUP-SAM: Multi-scale vision mamba UNet prompt generation for SAM in multi-organ ,Journal Article
+42269192,2025-10-12,2026-05-28,228,SA-RAG: Structured and adaptive retrieval-augmented generation for multi-hop que,Journal Article
+42269191,2025-06-05,2026-06-03,363,Deep kernel learning enhanced fusion for multimodal classification.,Journal Article
+42269190,2026-01-03,2026-06-04,152,Cross-model diffusion: Mitigating hallucination in large language models for rum,Journal Article
+42269189,2025-04-16,2026-06-03,413,Temperature-free loss function for contrastive learning.,Journal Article
+42263399,2026-01-07,2026-06-03,147,Depth-induced bipolar neural collapse for privacy-preserving face verification.,Journal Article
+42263398,2026-02-05,2026-05-29,113,Real-time sparse signal reconstruction via KKT-conditions-driven analog circuit ,Journal Article
+42263397,2026-03-05,2026-06-05,92,Multimetric brain functional-structural connectivity mutual coupling for mild co,Journal Article
+42259113,2026-01-07,2026-05-24,137,Semantic consistency-aware pseudo-temporal framework for multimodal remote sensi,Journal Article
+42259112,2025-11-26,2026-05-31,186,Logits -with-correlation-based distillation for class incremental learning with ,Journal Article
+42259111,2025-06-21,2026-06-03,347,Batch kernel neuro-fuzzy system ensemble framework with residual learning and se,Journal Article
+42259060,2025-12-14,2026-05-21,158,HFC-UAVDet: Lightweight small object detection network for UAV with high-frequen,Journal Article
+42259059,2025-10-17,2026-05-23,218,Robust and efficient learning with granular ball support vector regression.,Journal Article
+42251844,2025-03-30,2026-05-27,423,Attentive pre-training question embeddings for knowledge tracing with semantical,Journal Article
+42250531,2025-09-13,2026-05-17,246,Self-training framework based on multi-granularity local cores for class-imbalan,Journal Article
+42250530,2025-05-14,2026-05-11,362,Efficient FPGA accelerator for low-power high-speed BCI motor imagery classifica,Journal Article
+42248087,2025-07-01,2026-05-26,329,S2E: Spatio-temporal filtering of spike streams for motion-selective event gener,Journal Article
+42248086,2026-01-26,2026-06-01,126,Symplectic convolutional neural networks.,Journal Article
+42248085,2025-06-14,2026-05-24,344,FNE-RTDETR: A lightweight end-to-end model for small-area tomato leaf disease de,Journal Article
+42248084,2026-01-27,2026-05-28,121,SAS-bench: A fine-grained benchmark for evaluating short answer scoring with lar,Journal Article
+42248083,2025-06-24,2026-05-27,337,Different direction adversarial sample for diffusion model.,Journal Article
+42242096,2025-12-22,2026-05-29,158,HetDualCL: Dual-encoder contrastive learning for heterogeneous graphs.,Journal Article
+42242095,2025-12-15,2026-05-21,157,Diffusion model with Rician-Gaussian priors for robust MR image synthesis.,Journal Article
+42242094,2025-11-30,2026-05-21,172,ESIMCE: Efficient and simple incomplete multi-view clustering via ensembles.,Journal Article
+42242093,2025-09-25,2026-05-23,240,When task performance deceives: Task-geometry decoupling in learnable-curvature ,Journal Article
+42242092,2026-01-14,2026-05-23,129,EDA-OCBLS: An error-distribution aware one-class broad learning system for anoma,Journal Article
+42242091,2025-11-12,2026-05-29,198,Revisiting weakly supervised tabular anomaly detection from a cell-level perspec,Journal Article
+42235478,2025-11-12,2026-05-03,172,Quadratic effects of linear interpolation between permutation-aligned neural net,Journal Article
+42235477,2025-10-28,2026-05-24,208,Point-wise conditional diffusion models for physical systems with shape variatio,Journal Article
+42235476,2025-11-03,2026-05-25,203,BigOrthoATD.Net: A scalable and adaptable distributed deep learning framework fo,Journal Article
+42235475,2025-02-21,2026-05-27,460,R&B - rhythm and brain: Cross-subject decoding of music from human brain activit,Journal Article
+42235474,2025-12-23,2026-05-23,151,Hypergraph mixer WaveNet: A lightweight spatio-temporal framework utilizing hype,Journal Article
+42235473,2025-08-15,2026-05-20,278,XAI-DTBD: Explainable dynamic threshold-based backdoor detection in graph neural,Journal Article
+42235472,2026-01-13,2026-05-24,131,Auto-labeling for single-photon LiDAR semantic understanding under varying acqui,Journal Article
+42229395,2025-10-11,2026-05-24,225,Learning fair graph representation through graph information disentanglement.,Journal Article
+42229394,2025-01-13,2026-05-25,497,DPC: Dynamic purification chain for adaptive adversarial defense.,Journal Article
+42229393,2025-11-14,2026-05-22,189,A unified multi-stream diffusion framework for robust video camouflaged object d,Journal Article
+42229392,2025-11-08,2026-05-21,194,Enhance graph alignment for large language models.,Journal Article
+42229391,2025-09-16,2026-05-28,254,Ultralightweight progressive feature disentanglement and recomposition network f,Journal Article
+42229390,2025-07-01,2026-05-27,330,Fine-grained hierarchical multi-round iterative semantic optimization attack met,Journal Article
+42229389,2025-08-07,2026-05-23,289,Graph knowledge distillation with high frequency in homophily and heterophily gr,Journal Article
+42229388,2026-01-11,2026-05-27,136,FedEBM: Robust graph federated learning via energy-based model.,Journal Article
+42229387,2025-10-04,2026-05-23,231,GAFGCN: A graph augmented fusion network for enhanced deep clustering in attribu,Journal Article
+42229386,2025-07-22,2026-05-24,306,CWITrack: Transformer tracking via local-global cross-window interaction.,Journal Article
+42229385,2025-08-01,2026-05-24,296,SAGE: Semantic-guided framework with decoupled optimization for open-vocabulary ,Journal Article
+42229384,2025-10-07,2026-05-24,229,ESTGFormer: A spatio-temporal graph transformer with embedding and structure-awa,Journal Article
+42224750,2026-03-22,2026-05-24,63,Fuzzy reinforcement learning synchronization of stochastic dynamic networks: An ,Journal Article
+42224749,2025-01-22,2026-05-22,485,GRLT: Learning more from teachers by rethinking knowledge distillation from GNNs,Journal Article
+42224748,2026-01-25,2026-05-21,116,In-vehicle low-light face image enhancement with physical-semantic constrained d,Journal Article
+42217429,2025-11-11,2026-05-23,193,CollDTI: Dual-encoder collaborative learning for drug-target interaction predict,Journal Article
+42217428,2025-12-29,2026-05-24,146,ED-SAM: Sharpness-aware minimization with energy-adjusted perturbations and dire,Journal Article
+42214933,2025-06-17,2026-05-02,319,Solver-in-the-loop joint operator learning: Fractional Laplace-Beltrami features,Journal Article
+42214932,2025-09-20,2026-05-18,240,AADFNet: An adaptive asymmetric dual-branch fusion network for background-robust,Journal Article
+42214931,2025-10-11,2026-05-22,223,Debiased medication recommendation through fusing frequent pattern and temporal ,Journal Article
+42214930,2025-09-13,2026-05-15,244,MGCFI-Net: Multi-scale globally aware feature learning with cross-view feature i,Journal Article
+42214929,2026-02-03,2026-05-23,109,Large language model augmented framework with domain-specific knowledge integrat,Journal Article
+42214928,2025-10-28,2026-05-21,205,Image restoration model compression via mamba-oriented heterogeneous knowledge d,Journal Article
+42214927,2026-01-03,2026-05-21,138,Projective and functional projective synchronizations in quaternion-valued inert,Journal Article
+42208285,2024-07-21,2026-05-17,665,Pareto-optimal estimation and policy learning for balancing short-term and long-,Journal Article
+42208284,2025-07-21,2026-05-18,301,Omni-domain energy-efficient decision-making for large-scale heterogeneous plato,Journal Article
+42208283,2025-08-03,2026-05-18,288,Projection with mixed-size anchor graphs.,Journal Article
+42208282,2025-01-09,2026-05-15,491,AnyDesign: Versatile area fashion editing via mask-free diffusion.,Journal Article
+42202482,2025-02-07,2026-05-13,460,Randomized neural network with adaptive forward regularization for online task-f,Journal Article
+42202481,2025-12-21,2026-05-12,142,Diffusion models for hyperspectral image analysis: A comprehensive review.,Journal Article|Review
+42202480,2025-11-10,2026-05-16,187,EndoUFM: Utilizing foundation models for monocular depth estimation of endoscopi,Journal Article
+42190589,2025-04-05,2026-05-13,403,TextEconomizer: Enhancing lossy text compression with denoising transformers and,Journal Article
+42190588,2025-08-26,2026-05-15,262,URSMamba: Universal remote sensing image steganography using state space model.,Journal Article
+42190587,2025-11-12,2026-05-15,184,Lightweight spiking transformer towards neurodynamic integration framework.,Journal Article
+42190586,2025-11-04,2026-05-15,192,MFF-M3AD: A unified reconstruction method with multi-scale feature fusion for mu,Journal Article
+42190585,2025-07-23,2026-05-15,296,OACodec: Audio attribute disentanglement via orthogonal disentanglement and mutu,Journal Article
+42190584,2026-03-06,2026-05-21,76,Hybrid Mamba-CNN network for forward-looking sonar image segmentation with acous,Journal Article
+42190583,2025-09-08,2026-05-20,254,Cross-domain sequential recommendation via interest-guided knowledge migration.,Journal Article
+42184467,2025-10-15,2026-05-18,215,Identifying the seizure onset zone with phase-amplitude coupling.,Journal Article
+42184466,2025-10-16,2026-04-29,195,Scattering center guided mono-static radar cross section prediction.,Journal Article
+42184465,2025-07-30,2026-05-18,292,Robust network pruning for enhanced accuracy under perturbations via structural ,Journal Article
+42184464,2024-12-15,2026-05-18,519,Focus on the essentials: Learning to attend to the most critical information for,Journal Article
+42184463,2025-12-14,2026-05-15,152,Better utilization of illumination prior via KANs for nighttime flare removal.,Journal Article
+42184462,2025-12-26,2026-05-18,143,MoST: A monotone set transformer for scalable and verifiable neuro-fuzzy aggrega,Journal Article
+42184461,2025-11-19,2026-05-15,177,Mapp: A model-agnostic privacy-preserving framework for two-party graph neural n,Journal Article
+42177857,2025-11-29,2026-05-15,167,SGNet: Spectral-geometric neural network for structured representation learning.,Journal Article
+42176673,2025-05-14,2026-05-18,369,ConMGIN: Interpretable multilayer GIN-Bayesian framework for spatial domain anal,Journal Article
+42176672,2026-01-14,2026-05-16,122,Robust zero-shot learning with ambiguous labels via visual-semantic alignment an,Journal Article
+42176671,2025-07-09,2026-05-09,304,QMSANet: A quaternion multi-scale attention network for robust color image denoi,Journal Article
+42176670,2026-01-09,2026-05-13,124,DGVAC: Disentangled Gaussian-vMF alignment for deep clustering.,Journal Article
+42176669,2025-10-01,2026-05-13,224,Global-focal adaptation with information separation for noise-robust transfer fa,Journal Article
+42176668,2025-11-17,2026-05-18,182,JointRel: Joint semantic embedding with relational message passing for knowledge,Journal Article
+42176667,2025-04-16,2026-05-15,394,HyperNATE: Scaling tensor-based hypergraph neural networks through attention.,Journal Article
+42176666,2025-11-22,2026-05-15,174,Asymmetric drug-drug interaction prediction based on diffusion-augmented graph a,Journal Article
+42176665,2025-01-02,2026-05-13,496,Collective reflection-based multi-agent reinforcement learning framework for tas,Journal Article
+42176664,2025-10-14,2026-05-17,215,Heterogeneous neural blind deconvolution: A signal processing-empowered foundati,Journal Article
+42172976,2025-10-02,2026-05-11,221,Memristor-based reconfigurable architecture for binarized neural networks: Imple,Journal Article
+42172975,2025-11-21,2026-05-09,169,Stochastic approximation to contrastive learning.,Journal Article
+42172974,2025-09-14,2026-05-15,243,NSFF: Noise and semantic features fusion for AI-generated image detection.,Journal Article
+42166969,2025-03-29,2026-05-13,410,Subgraph-Mamba: Subgraph Mamba model with positional encoding.,Journal Article
+42166968,2025-10-07,2026-05-08,213,Memory-efficient divide-and-conquer attention for lightweight image super-resolu,Journal Article
+42166967,2025-07-31,2026-05-09,282,Cross attention-based prior deformation for category-level 6D pose estimation.,Journal Article
+42166966,2025-12-22,2026-05-15,144,Pose-guided YOLO-CED: A two-stage framework for robust SMD-PCB defect detection ,Journal Article
+42161076,2025-08-26,2026-05-10,257,Window-to-window BEV representation learning for limited FoV cross-view geo-loca,Journal Article
+42161075,2025-10-21,2026-05-11,202,Cross-modal recipe retrieval via multi-granularity alignment.,Journal Article
+42161074,2025-10-01,2026-05-11,222,HIVE: A hypergraph-based game-theoretic interactive value decomposition engine f,Journal Article
+42161073,2025-09-26,2026-05-12,228,MaskCtrl: Training mask networks as self-explainable and performant controllers ,Journal Article
+42161072,2025-06-22,2026-05-09,321,VPAF-FSCIL: Virtual prototype calibration and parameter-adaptive freezing for fe,Journal Article
+42161071,2025-12-16,2026-05-15,150,An end-to-end dual backbone framework for UAV fish disease detection using optim,Journal Article
+42161070,2025-11-17,2026-05-09,173,DDFL: dual defense against poisoning attacks in privacy-preserving federated lea,Journal Article
+42161069,2025-11-17,2026-05-09,173,A bio-inspired neuromorphic system for fusing visual features and autonomous lea,Journal Article
+42155572,2025-05-12,2026-05-09,362,Negative prompt-guided optimization: Enhancing soft prompt generalization in vis,Journal Article
+42155571,2026-02-05,2026-05-10,94,Multi-μ-stability and fixed-time multistability of switched fuzzy neural network,Journal Article
+42155570,2025-08-04,2026-05-08,277,Dynamic adaptive multi-view contrastive learning for unsupervised person re-iden,Journal Article
+42155569,2025-01-09,2026-05-08,484,Unsupervised fine-tuning of vision-language models by fusing classifier tuning a,Journal Article
+42155568,2025-12-29,2026-05-10,132,Adaptive critic designs for event-based multi-agent systems with asymmetric cons,Journal Article
+42155567,2026-01-17,2026-05-12,115,Unsupervised feature selection via anomaly-aware fuzzy graph fusion and diffusio,Journal Article
+42143856,2025-09-15,2026-05-08,235,KAB: A knowledge-aligned benchmark for reproducible evaluation of distantly supe,Journal Article
+42176425,2025-09-26,2026-04-29,215,GTGCN: A gated temporal-graph coupling network model based on contrastive learni,Journal Article
+42160894,2025-10-26,2026-05-05,191,Curiosity-driven cooperation for long-tailed multi-label learning.,Journal Article
+42155274,2025-11-24,2026-05-03,160,Real-time emotion recognition based on EEG signals using a hybrid batch-stream a,Journal Article
+42155273,2025-06-19,2026-05-06,321,Unsupervised utility evaluation of text anonymization methods via neural languag,Journal Article
+42150338,2025-09-28,2026-05-08,222,Dual-view diffusion for pedestrian trajectory imputation.,Journal Article
+42150337,2025-09-22,2026-04-28,218,VGLD: Visually-guided language disambiguation for monocular depth scale recovery,Journal Article
+42150336,2025-11-11,2026-05-09,179,ProPy : Building interactive and efficient prompt pyramids upon CLIP for partial,Journal Article
+42143958,2025-12-05,2026-04-28,144,Global-local uncertainty-contrastive physics-guided inversion network for unsupe,Journal Article
+42143957,2025-06-11,2026-04-21,314,Reservoir computing for system identification and model predictive control.,Journal Article
+42143956,2025-11-22,2026-05-08,167,STMamba-GC: Spatiotemporal Mamba with graph contrastive learning for next POI re,Journal Article
+42142412,2025-11-14,2026-05-08,175,C2F-LGNet: A coarse-to-fine framework with local-global differential modeling fo,Journal Article
+42142411,2025-09-19,2026-04-28,221,Object-centric image editing via position-structure guided diffusion.,Journal Article
+42142410,2025-06-03,2026-05-08,339,A simultaneous dual watermarking scheme for deep learning models.,Journal Article
+42142409,2026-01-03,2026-05-08,125,MIRA: Multi-scale invertible dual-attention redundancy-aware network for high-ca,Journal Article
+42140147,2025-12-12,2026-05-02,141,"CogniSNN: Enabling neuron-expandability, pathway-reusability, and dynamic-config",Journal Article
+42140146,2025-06-13,2026-05-06,327,Are LLMs qualified evaluators and generators of one-liner jokes.,Journal Article
+42140145,2025-12-28,2026-05-08,131,WEANet: Bridging wavelet inductive bias with network parameter initialization fo,Journal Article
+42140144,2025-09-30,2026-05-01,213,MedSAM-guided geometry-aware 2D-3D feature fusion for medical image registration,Journal Article
+42140143,2025-09-24,2026-04-28,216,WA-SAND: Wavelet attention diffusion with spatially adaptive noising for multi-v,Journal Article
+42127867,2025-07-31,2026-05-06,279,fastSeizureNet: Accurate and efficient knowledge-data fusion for semi-supervised,Journal Article
+42127866,2025-09-06,2026-05-06,242,Fed-DiTTab: Diffusion transformer for tabular data generation in federated learn,Journal Article
+42127865,2025-06-05,2026-05-03,332,"A comprehensive review of use cases, misuses, and potential mitigation technique",Journal Article|Review
+42119263,2025-10-19,2026-05-02,195,Transfer learning strategies for vulnerability detection in software binaries.,Journal Article
+42119262,2025-09-15,2026-05-05,232,SPD-DANN: An SPD manifold unsupervised domain adaptation method for cross subjec,Journal Article
+42114301,2025-11-18,2026-05-02,165,Learning forward-compatible and domain-invariant representations for cross-domai,Journal Article
+42107421,2025-05-20,2026-04-28,343,Not all regions are equal: Spatially adaptive representation learning for effici,Journal Article
+42107420,2024-11-06,2026-04-28,538,Quantum-inspired interpretable deep learning architecture for text sentiment ana,Journal Article
+42107419,2025-08-25,2026-05-02,250,Stability analysis of impulsive systems with impulse-dependent varying delay: A ,Journal Article
+42107418,2025-12-02,2026-04-28,147,Real-time soybean pest detection system integrating UAV and Jetson based on impr,Journal Article
+42105482,2025-12-09,2026-04-26,138,Coupled gradient-evolutionary learning in sparse memristive neuromorphic network,Journal Article
+42105481,2025-07-02,2026-04-28,300,Coverage-constrained multi-objective evolutionary recommendation algorithm for b,Journal Article
+42105480,2025-06-15,2026-04-28,317,MB-GLOM: An attentive GLOM with multi-head projection and bottleneck residual.,Journal Article
+42105479,2025-11-26,2026-04-23,148,Integrating orthogonal supervision for sparse semi-supervised 3D medical image s,Journal Article
+42102556,2025-10-04,2026-04-26,204,ProMA-Net: MR-TRUS prostate registration via a dual-stream Swin Transformer-base,Journal Article
+42102555,2025-12-22,2026-04-29,128,The role of hyperedge overlap in reshaping dynamics of neural networks with high,Journal Article
+42102554,2025-12-04,2026-04-28,145,Probingformer: Modeling cross-dimension dependencies via pretraining-probing for,Journal Article
+42102553,2025-08-30,2026-04-28,241,Hypergraph multi-modal learning for EEG-based emotion recognition in conversatio,Journal Article
+42102552,2026-01-16,2026-04-29,103,TDP-DETR: Temporal dynamics perception framework for video moment retrieval and ,Journal Article
+42102551,2025-06-21,2026-04-24,307,Contrastive diffusion model for exploring mathematical expressions from data.,Journal Article
+42102550,2025-09-16,2026-04-21,217,A multi-scale patch transformer for cross-sequence forecasting: Application to E,Journal Article
+42102549,2025-02-11,2026-04-17,430,Delving into the adversarial robustness of semantic segmentation with decision-b,Journal Article
+42096886,2025-10-29,2026-04-28,181,Non-target divergence hypothesis: Toward understanding modality differences in c,Journal Article
+42096885,2025-10-05,2026-04-29,206,Evolving classifiers with background suppression transformer for open-set long-t,Journal Article
+42096884,2025-12-04,2026-04-29,146,SecReEvalBench: A real-world scenario-based security resilience benchmark for la,Journal Article
+42096883,2025-04-22,2026-04-24,367,Multi-particle neural operator transformer for solving partial differential equa,Journal Article
+42096882,2025-11-20,2026-04-17,148,A quantifier-reversal approximation paradigm for recurrent neural networks.,Journal Article
+42090871,2024-11-19,2026-04-27,524,FRE-GAN : Full-resolution efficient convolutional generative adversarial network,Journal Article
+42090870,2025-08-05,2026-04-28,266,LLM-driven human-AI collaborative decision support system for complex industrial,Journal Article
+42090869,2025-04-16,2026-04-28,377,Biologically inspired spiking diffusion model with adaptive lateral selection me,Journal Article
+42090868,2026-02-08,2026-04-28,79,Contrastive graph clustering with Structure-Robust learning and stable prototype,Journal Article
+42090867,2025-05-26,2026-04-21,330,Weighted neural network and weighted least square estimators under censorship.,Journal Article
+42090866,2025-10-09,2026-04-18,191,SynerNet: Broad-to-precise CAM synergy for weakly supervised semantic segmentati,Journal Article
+42090865,2025-09-12,2026-04-13,213,DeCAF: Decentralized consensus-and-factorization for low-rank adaptation of foun,Journal Article

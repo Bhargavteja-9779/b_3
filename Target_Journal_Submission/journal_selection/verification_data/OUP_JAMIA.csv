@@ -1,0 +1,201 @@
+pmid,received,accepted,days,title,pubtypes
+42173162,2026-04-20,2026-04-20,0,Systematic reviews on hot methods topics.,Journal Article
+41990328,2026-01-22,2026-03-28,65,Targeted use of large language models for EHR-based computable phenotyping.,Journal Article
+41990239,2025-11-18,2026-02-24,98,Applying natural language processing and large language models to clinical notes,Journal Article|Systematic Review
+41984621,2025-12-09,2026-03-23,104,Federated learning's uncomfortable truth: why human networks matter more than ne,Journal Article
+41979031,2025-12-05,2026-03-16,101,Opportunities for informatics to improve patient experiences: observations and r,Journal Article
+41974103,2025-07-29,2026-03-10,224,Automating infection indicator extraction in home healthcare through instruction,Journal Article
+41967052,2025-11-20,2026-03-24,124,Electronic health record-based prediction models for dementia detection: a syste,Journal Article|Systematic Review
+41947590,2025-12-01,2026-03-12,101,Leveraging clinical epidemiology concepts to strengthen machine learning fairnes,Journal Article
+41921511,2025-12-08,2026-03-10,92,A critical evaluation of generative query expansion on biomedical literature ret,Journal Article|Evaluation Study
+41921502,2025-08-30,2026-03-05,187,"A systematic methodological review of best practices, pitfalls, and opportunitie",Journal Article|Systematic Review
+41914796,2025-09-02,2026-02-26,177,Predictive performance precision analysis in medicine: identification of low-con,Journal Article
+41911388,2025-07-04,2026-03-09,248,Impact of announced wait time information on emergency department overcrowding m,Journal Article
+41911386,2026-02-06,2026-03-12,34,Is one run enough? Reproducibility of flagship large language models across temp,Journal Article
+41911379,2025-12-12,2026-03-11,89,Med.ai ASK: an agentic system for biomedical question answering.,Journal Article
+41830958,2025-12-29,2026-02-25,58,Systematic review of foundation models for structured electronic health records.,Journal Article|Systematic Review
+41806382,2025-10-29,2026-02-24,118,MedRep: medical concept representations for general electronic health record fou,Journal Article
+42054484,2026-03-25,2026-03-25,0,Healthcare providers and human-centered health informatics and artificial intell,Journal Article
+41841357,2025-09-09,2026-02-23,167,Implementation of a clinical decision support tool for hypertension in a rural h,Journal Article|Randomized Controlled Trial
+41812143,2025-11-11,2026-02-10,91,Current methods for analyzing time-series patient-generated health data to asses,Journal Article|Scoping Review
+41801982,2025-09-01,2026-01-17,138,Interactive active learning for literature screening: finetuning GPT with DeepSe,Journal Article
+41801970,2025-06-16,2026-02-14,243,Fairness aware subset selection for advancing equity in skin cancer detection.,Journal Article
+41801964,2025-10-18,2026-02-14,119,Evaluating the potential of fast healthcare interoperability resources for clini,Journal Article
+41739499,2025-08-27,2025-12-08,103,Bridging the governance gap in health artificial intelligence: integrating nursi,Journal Article
+41729180,2025-12-15,2026-01-19,35,Comparing ambient scribes: a randomized crossover clinical trial addressing ambi,Journal Article|Randomized Controlled Trial|Comparative Study
+41719167,2025-09-29,2026-01-17,110,Human-Large Language Model collaboration for systematic ontology updates: a case,Journal Article
+41719163,2025-09-04,2026-01-05,123,Factors influencing the effectiveness of artificial intelligence-assisted decisi,Scoping Review|Journal Article
+41707178,2025-07-23,2025-12-04,134,Closing the digital divide for hemodialysis patients: implementing technology tr,Journal Article
+41700937,2025-06-30,2025-11-23,146,A conceptual model for provider scheduling: insights from an EHR implementation.,Journal Article
+41691655,2025-10-16,2025-10-20,4,Evidence-based medicine on FHIR augments the standards-based approach to digital,Journal Article
+41691654,2025-10-24,2026-01-10,78,The impact of artificial intelligence scribes on physician and advanced practice,Journal Article
+41691653,2025-10-01,2025-10-04,3,Benchmarking LLMs for hospital-course summarisation: aligning metrics with clini,Journal Article
+41672745,2025-10-29,2025-11-02,4,Advancing intelligent closed-loop quality control in nursing documentation: oppo,Journal Article
+41671029,2025-09-08,2026-01-14,128,Healthcare provider burden reduction and estimated cost savings realized with el,Journal Article
+41671017,2025-11-23,2026-01-13,51,Automated Logical Observation Identifiers Names and Codes mapping with biomedica,Journal Article
+41670956,2025-07-21,2026-01-12,175,"Validation of 13 102 International Classification of Diseases, Tenth Revision, C",Journal Article|Validation Study
+41990731,2026-02-17,2026-02-17,0,"Informatics matters beyond biological and medical influences on health, well-bei",Journal Article
+41921501,2025-05-23,2025-12-09,200,Optimizing patient portal user interface boosts activation rates for Spanish-spe,Journal Article
+41854262,2025-09-11,2026-01-12,123,The Potential Implications of Informatics for Value-Based Bare.,Journal Article
+41851042,2025-03-28,2026-01-17,295,Accuracy of an XGBoost-based privacy preserving record linkage system compared w,Journal Article|Comparative Study
+41842607,2025-02-28,2025-10-31,245,Life events extraction from healthcare notes for veteran acute suicide risk pred,Journal Article
+41830956,2025-07-22,2025-11-06,107,Exploring approaches to computational representation and classification of user-,Journal Article
+41746783,2025-11-01,2026-02-02,93,CPGPrompt: translating clinical guidelines into large language model-executable ,Journal Article
+41729191,2025-11-18,2026-01-30,73,Adapting machine learning models to temporal drift: oral mucositis prediction in,Journal Article
+41719162,2025-09-29,2026-01-17,110,Association of patient complexity with information processing and usability of e,Journal Article|Multicenter Study
+41677193,2025-10-07,2026-01-14,99,Conceptualizing and measuring integration of telehealth and in-person services f,Journal Article
+41666081,2025-08-08,2026-01-25,170,Interviews with clinicians about an ambient artificial intelligence documentatio,Journal Article
+41666048,2025-11-07,2026-01-22,76,Causal modeling of chronic kidney disease in a participatory framework for infor,Journal Article
+41649331,2025-05-23,2026-01-12,234,Development of BERT-based large language models for emergency department triage ,Journal Article
+41649326,2025-07-14,2026-01-14,184,"The subtleties of abolishing ""race correction"" in clinical artificial intelligen",Journal Article
+41637159,2025-11-11,2026-01-06,56,Translating evidence into practice: adapting TrialGPT for real-world clinical tr,Journal Article
+41617202,2025-07-15,2025-12-30,168,NutriRAG: unleashing the power of large language models for food identification ,Journal Article|Randomized Controlled Trial
+41615922,2025-10-14,2026-01-10,88,On embedding-based automatic mapping of clinical classification system: handling,Journal Article
+41556955,2025-08-29,2026-01-04,128,From use cases to infrastructure: a cross-institutional survey of priorities in ,Journal Article
+41553008,2025-07-30,2025-11-12,105,Contextualizing key principles to promote a justice-oriented informatics researc,Journal Article
+41552993,2025-09-16,2025-12-07,82,Positive act of reporting negative results in large language model research: a c,Journal Article
+41453141,2025-10-14,2025-10-16,2,Toward semantic interoperability of imaging and clinical data: reflections on th,Journal Article
+41818773,2026-01-19,2026-01-19,0,Improved evaluation frameworks are required to move application of LLMs from res,Journal Article
+41691647,2025-06-25,2025-11-09,137,Beyond metrics to methods: a scoping review of transformers and large language m,Journal Article|Scoping Review
+41533750,2025-04-29,2025-11-13,198,Information extraction from clinical notes: are we ready to switch to large lang,Journal Article
+41528460,2025-08-19,2025-12-21,124,Measuring the accuracy of electronic health record-based phenotyping in the All ,Journal Article
+41528439,2025-06-27,2025-11-13,139,Digital interdependence: impact of work spillover during clinical team handoffs.,Journal Article
+41528321,2025-06-26,2025-12-22,179,Auditor models to suppress poor artificial intelligence predictions can improve ,Journal Article
+41528313,2025-06-17,2025-12-21,187,Testing and evaluation of generative large language models in electronic health ,Journal Article|Systematic Review
+41528308,2025-10-31,2025-12-21,51,Digital health literacy as mediator between language preference and telehealth u,Journal Article
+41524720,2025-08-13,2025-11-12,91,"GARDE-Chat: a scalable, open-source platform for building and deploying health c",Journal Article
+41520192,2025-09-02,2025-12-12,101,Structural insights into clinical large language models and their barriers to tr,Journal Article|Review
+41460187,2025-09-02,2025-12-07,96,Clinical decision support for population health management: development and vali,Journal Article|Validation Study
+41453133,2025-07-16,2025-12-10,147,Ethical considerations for clinical adoption of ambient digital scribe technolog,Journal Article
+41445428,2025-08-19,2025-12-07,110,Heterogenous effect of automated alerts on mortality.,Journal Article|Meta-Analysis
+41442443,2025-08-19,2025-12-12,115,Multi-site analysis of COVID-19 and new-onset diabetes reveals need for improved,Journal Article
+41435508,2025-06-05,2025-12-08,186,AutoReporter: development of an artificial intelligence tool for automated asses,Journal Article
+41423834,2024-12-20,2025-09-16,270,Identifying and supporting trafficked individuals: provider and community organi,Journal Article
+41411018,2025-06-27,2025-11-30,156,Knowledge graph-augmented large language models for reconstructing life course r,Journal Article
+41379022,2025-06-07,2025-11-10,156,Patient perspectives on gender identity and anatomy data collection in electroni,Journal Article
+41338229,2025-06-24,2025-11-10,139,Scalable confounding adjustment in real-world evidence: benchmarking data-adapti,Journal Article
+41317034,2025-05-20,2025-10-07,140,Determining optimal strategies for personalized atrial fibrillation treatment in,Journal Article
+41259033,2025-05-21,2025-10-31,163,A lossless one-shot distributed algorithm for addressing heterogeneity in multi-,Journal Article
+41159698,2025-04-25,2025-09-19,147,Interpretable machine learning for identifying ICU readmission risk in subgroups,Journal Article
+41144319,2025-03-20,2025-08-10,143,A novel analysis methodology for assessment of re-identification risks for the N,Journal Article
+41144289,2025-05-28,2025-09-03,98,Compliance and factuality of large language models for clinical research documen,Journal Article
+41592336,2025-12-15,2025-12-15,0,"Clinician, patient, and organizational perspectives on ambient AI scribes.",Journal Article
+41350107,2025-08-27,2025-11-23,88,Patient attitudes toward ambient artificial intelligence scribes in clinical car,Journal Article
+41340524,2025-08-08,2025-11-13,97,Listening to the note: clinician perspectives on ambient artificial intelligence,Journal Article
+41317042,2025-06-12,2025-10-13,123,Are asynchronous or synchronous clinical decision support more likely to change ,Journal Article|Randomized Controlled Trial
+41299889,2025-04-01,2025-10-30,212,Ensemble transfer learning for classifying physical examinations in GP consultat,Journal Article
+41293989,2025-04-10,2025-11-10,214,Evaluation of trajectory analysis for disease risk assessment: a scoping review.,Journal Article|Scoping Review
+41293980,2025-05-14,2025-11-09,179,Comparison of clinical outcomes of sepsis patients in two county emergency depar,Journal Article|Comparative Study
+41285155,2025-07-29,2025-11-07,101,Mapping social media analytics in firearm injury exposure research: a scoping re,Journal Article|Scoping Review
+41285144,2025-08-19,2025-11-09,82,Gaps in artificial intelligence research for rural health in the United States: ,Journal Article|Scoping Review
+41252182,2025-06-02,2025-11-03,154,Does it save me money? The economic impact of mobile health interventions on med,Journal Article|Systematic Review|Meta-Analysis
+41241949,2025-03-12,2025-10-18,220,Improving patient understanding of radiology reports using generative artificial,Journal Article
+41223037,2025-05-20,2025-09-16,119,Development of a robust corpus for automated evaluation of online health informa,Journal Article
+41223026,2025-03-28,2025-10-30,216,PhenoFit: a framework for determining computable phenotyping algorithm fitness f,Journal Article
+41217035,2025-06-19,2025-10-25,128,"A novel, standardised approach to balancing effectiveness, efficiency and utilit",Journal Article
+41211699,2025-08-01,2025-10-07,67,Supporting electronic health record data usage in research for teams with varyin,Journal Article
+41211696,2025-05-30,2025-10-20,143,Assessing genetic counseling efficiency with natural language processing.,Journal Article
+41206907,2025-04-11,2025-10-25,197,Automated detection of stigmatizing language in Electronic Health Records (EHRs),Journal Article
+41189089,2025-04-30,2025-10-14,167,A scoping review of models to identify transgender patients in electronic health,Journal Article|Scoping Review
+41175896,2025-04-14,2025-10-01,170,Enterprise-wide simultaneous deployment of ambient scribe technology: lessons le,Journal Article
+41144321,2025-06-09,2025-09-19,102,Health interoperability across phenotypes of family physician practices.,Journal Article
+41144304,2025-05-30,2025-09-29,122,Observer: creation of a novel multimodal dataset for outpatient care research.,Journal Article
+41144298,2025-04-03,2025-08-12,131,Transfer-learning on federated observational healthcare data for prediction mode,Journal Article
+41144296,2025-04-01,2025-09-19,171,Biases in an artificial intelligence image-generator's depictions of healthy agi,Journal Article
+41133785,2025-07-08,2025-10-03,87,An exploratory analysis of SNOMED CT national editions.,Journal Article
+41128352,2024-10-18,2025-09-27,344,A multifaceted approach to advancing data quality and fitness standards in multi,Journal Article
+41124298,2025-06-11,2025-09-15,96,AcuKG: a comprehensive knowledge graph for medical acupuncture.,Dataset|Journal Article
+41105504,2025-07-15,2025-09-28,75,Re-identification risk for common privacy preserving patient matching strategies,Journal Article
+41101774,2025-05-02,,,Artificial intelligence and computer-aided diagnosis in diagnostic decisions: 5 ,Journal Article|Review
+41100159,2025-05-22,2025-09-27,128,Evaluating ambient artificial intelligence documentation: effects on work effici,Journal Article
+41093300,2025-04-23,2025-09-15,145,Derivation and validation of an algorithm for maternal-child linkage in electron,Journal Article|Validation Study
+41093296,2025-03-14,2025-09-16,186,Using natural language processing to extract information from clinical text in e,Journal Article|Systematic Review
+41481494,2025-11-12,2025-11-12,0,Interdisciplinary development and application of computational methods in inform,Journal Article
+40907963,2024-08-30,2025-08-05,340,Navigating the landscape of personalized oncology: overcoming challenges and exp,Journal Article
+40901720,2024-08-28,,,Transport-based transfer learning on Electronic Health Records: application to d,Journal Article
+40795396,2024-06-25,2025-07-12,382,SMART: a new patient similarity estimation framework for enhanced predictive mod,Journal Article
+40795063,2024-09-02,2025-07-06,307,Enhancing end-stage renal disease outcome prediction: a multisourced data-driven,Journal Article
+40743458,2024-09-03,2025-07-14,314,Predicting intracranial pressure monitor placement in children with traumatic br,Journal Article|Observational Study
+40711844,2024-08-31,2025-07-17,320,Using transfer learning to improve prediction of suicide risk in acute care hosp,Journal Article
+40576204,2024-06-28,2025-06-05,342,In vitro to in vivo translation of artificial intelligence for clinical use: scr,Journal Article
+40574694,2024-08-21,2025-05-28,280,Enhancing diagnostic precision for rare diseases using case-based reasoning.,Comparative Study|Journal Article
+40493530,2024-08-30,2025-06-02,276,SDoH-GPT: using large language models to extract social determinants of health.,Journal Article
+40354591,2024-09-17,2025-04-21,216,Dependence of premature ventricular complexes on heart rate-it's not that simple,Journal Article
+40261883,2024-02-15,,,Improving clinical decision support through interpretable machine learning and e,Journal Article
+40152125,2024-03-25,2025-03-11,351,AI-Techniques Loss-Based Algorithm for Severity Classification (ATLAS): a novel ,Journal Article
+40036283,2024-06-05,2025-02-17,257,A perspective on individualized treatment effects estimation from time-series he,Journal Article|Review
+39965087,2024-06-17,2025-02-11,239,"Integrating state-space modeling, parameter estimation, deep learning, and docki",Journal Article
+39890454,2024-08-01,2025-01-14,166,myAURA: a personalized health library for epilepsy management via knowledge grap,Journal Article
+39862440,2024-08-27,2025-01-17,143,Machine learning-based risk prediction of outcomes in patients hospitalized with,Journal Article
+39847478,2024-09-03,2025-01-08,127,VIEWER: an extensible visual analytics framework for enhancing mental healthcare,Journal Article
+39823373,2024-09-08,2025-01-02,116,Interdisciplinary systems may restore the healthcare professional-patient relati,Journal Article
+39792998,2024-08-08,2024-12-23,137,Smart Imitator: Learning from Imperfect Clinical Decisions.,Journal Article
+39661754,2024-06-21,2024-11-25,157,Using large language models to detect outcomes in qualitative studies of adolesc,Journal Article
+39576664,2024-01-26,2024-10-29,277,Predicting mortality in hospitalized influenza patients: integration of deep lea,Journal Article
+39569428,2024-02-14,2024-10-11,240,DySurv: dynamic deep learning model for survival analysis with conditional varia,Journal Article
+41289523,2025-10-22,2025-10-22,0,Frameworks and methods.,Journal Article
+41082356,2025-05-02,2025-08-28,118,FHIR-Former: enhancing clinical predictions through Fast Healthcare Interoperabi,"Journal Article|Research Support, Non-U.S. Gov't"
+41071911,2025-02-04,,,Efficient extraction of medication information from clinical notes: an evaluatio,Journal Article|Evaluation Study
+41069048,2025-03-28,2025-09-13,169,Should we synthesize more than we need: impact of synthetic data generation for ,"Journal Article|Research Support, Non-U.S. Gov't"
+41069025,2024-12-06,2025-09-20,288,A SNAPpy use of large language models: using large language models to classify t,"Journal Article|Validation Study|Research Support, Non-U.S. Gov't"
+41060255,2025-03-06,2025-08-17,164,Zero-shot medical event prediction using a generative pretrained transformer on ,"Journal Article|Research Support, Non-U.S. Gov't"
+41032388,2025-05-05,2025-08-29,116,A standards-based approach to digital health research: implementing the people h,"Journal Article|Research Support, Non-U.S. Gov't"
+41032045,2025-06-05,2025-08-14,70,"Supporting public transit research in healthcare settings: testing a free, fast,",Journal Article
+41032036,2025-04-25,2025-08-27,124,Machine learning based prediction of medication adherence in heart failure using,"Journal Article|Research Support, Non-U.S. Gov't|Research Support, U.S. Gov't, P.H.S."
+40990064,2024-10-09,2025-08-01,296,A communication-efficient federated learning algorithm to assess racial disparit,"Journal Article|Research Support, N.I.H., Extramural|Research Support, U.S. Gov't, P.H.S.|Research Support, Non-U.S. Gov't|Research Support, U.S. Gov't, Non-P.H.S."
+40985463,2025-04-01,,,Including AI in diffusion-weighted breast MRI has potential to increase reader c,"Journal Article|Research Support, Non-U.S. Gov't"
+40985459,2025-03-30,2025-09-02,156,Development and application of desiderata for automated clinical ordering.,Journal Article|Validation Study
+40977378,2025-03-10,2025-08-01,144,Large language models accurately identify immunosuppression in intensive care un,"Journal Article|Research Support, Non-U.S. Gov't|Research Support, N.I.H., Extramural|Research Support, U.S. Gov't, P.H.S."
+40977375,2025-05-20,2025-09-01,104,Predicting treatment retention in medication for opioid use disorder: a machine ,"Journal Article|Research Support, Non-U.S. Gov't|Research Support, N.I.H., Extramural|Research Support, U.S. Gov't, P.H.S."
+40977370,2025-01-31,2025-08-28,209,A scalable framework for benchmark embedding models in semantic health-care task,"Journal Article|Research Support, N.I.H., Extramural"
+40973169,2025-06-19,2025-08-31,73,Improving postoperative length of stay forecasting with retrieval-augmented pred,"Journal Article|Research Support, N.I.H., Extramural"
+40973098,2025-05-30,2025-08-31,93,Hillclimb-Causal Inference: a data-driven approach to identify causal pathways a,"Journal Article|Research Support, N.I.H., Extramural|Research Support, N.I.H., Intramural"
+41252586,,,,Retraction and replacement of: Electronic connectivity between hospital pairs: i,Journal Article|Retraction Notice
+41252585,2025-09-19,2025-09-19,0,"Bias, artificial intelligence, and humans.",Journal Article
+41252584,2023-07-07,2023-09-30,85,Electronic connectivity between hospital pairs: impact on emergency department-r,"Journal Article|Research Support, N.I.H., Extramural"
+41093301,2025-05-15,2025-09-09,117,The real-world impact of artificial intelligence ethics frameworks across a deca,"Journal Article|Scoping Review|Research Support, Non-U.S. Gov't"
+41051963,2025-04-03,2025-08-21,140,What patients want from healthcare chatbots: insights from a mixed-methods study,"Journal Article|Research Support, Non-U.S. Gov't"
+41003645,2025-05-07,2025-08-14,99,Enhancing Structured Team Communication in Acute Care Settings with Ambient AI S,Journal Article
+40999782,2024-11-09,2025-07-25,258,Towards responsible artificial intelligence in healthcare-getting real about rea,Journal Article|Consensus Statement
+40971613,2025-05-07,2025-08-18,103,Establishing and implementing a responsible artificial intelligence framework: a,Journal Article
+40971609,2025-04-01,2025-08-28,149,A self-report measure of digital skills needed to use digital health tools among,"Journal Article|Research Support, N.I.H., Extramural"
+40966762,2025-02-28,2025-09-01,185,Comparison of rule- and large language model-based phenotype extraction from cli,"Journal Article|Comparative Study|Research Support, N.I.H., Extramural|Research Support, U.S. Gov't, P.H.S."
+40966445,2025-02-25,2025-08-26,182,Bridging language gaps in healthcare: a systematic review of the practical imple,Journal Article|Systematic Review
+40901703,2025-05-29,2025-08-02,65,Multimodal deep learning for immunotherapy response prediction and biomarker dis,"Journal Article|Research Support, Non-U.S. Gov't"
+40901701,2025-01-24,,,Incorporating preprints in systematic reviews: a preliminary study of a novel me,"Journal Article|Research Support, N.I.H., Extramural|Research Support, U.S. Gov't, P.H.S."
+40886713,2025-03-27,2025-08-04,130,Prediction of postoperative infections by strategic data imputation and explaina,"Journal Article|Research Support, Non-U.S. Gov't"
+40886699,2025-04-03,2025-08-01,120,Enabling inclusive systematic reviews: incorporating preprint articles with larg,"Journal Article|Research Support, N.I.H., Extramural|Research Support, U.S. Gov't, P.H.S."
+40848279,2025-01-26,2025-08-04,190,Envisioning the future of primary care: intervention strategies to support patie,"Journal Article|Research Support, N.I.H., Extramural"
+40814956,2025-03-16,2025-08-01,138,Examining housing insecurity and transportation barriers in pediatric hospital r,"Journal Article|Research Support, N.I.H., Extramural"
+40981527,2025-08-20,2025-08-20,0,Harnessing data to advance health and health equity.,Journal Article
+40981526,2025-01-14,,,Toward digital twins in the intensive care unit: a medication management case st,"Journal Article|Research Support, N.I.H., Extramural|Research Support, U.S. Gov't, P.H.S."
+40966468,2025-05-16,2025-08-06,82,Genetic data normalization for genomic medicine: a Fast Healthcare Interoperabil,Journal Article
+40901706,2025-02-14,2025-07-23,159,Negative descriptors in electronic health records of patients with diabetes.,"Journal Article|Research Support, N.I.H., Extramural"
+40857647,2025-05-28,,,Electronic health records-based algorithms to screen for U.S. Centers for Diseas,"Journal Article|Scoping Review|Research Support, N.I.H., Extramural|Research Support, U.S. Gov't, P.H.S."
+40853269,2025-03-24,2025-08-01,130,Effect of electronic drug-drug interaction alerts on patient and clinician outco,"Journal Article|Systematic Review|Research Support, Non-U.S. Gov't"
+40760905,2025-02-21,2025-07-16,145,MMRAG: multi-mode retrieval-augmented generation with large language models for ,"Journal Article|Research Support, U.S. Gov't, P.H.S.|Research Support, N.I.H., Extramural"
+40737353,2025-02-18,2025-07-17,149,Evaluating privacy policies of AI-powered mHealth iOS applications.,Journal Article
+40720634,2025-04-23,2025-07-17,85,Real-world evaluation of user engagement with an artificial intelligence-powered,"Journal Article|Research Support, Non-U.S. Gov't"
+40720632,2025-03-26,2025-07-14,110,SBDH-Reader: a large language model-powered method for extracting social and beh,"Journal Article|Validation Study|Research Support, N.I.H., Extramural|Research Support, U.S. Gov't, P.H.S."
+40705952,2025-03-31,2025-07-14,105,Preparing clinical research data for artificial intelligence readiness: insights,"Journal Article|Research Support, N.I.H., Extramural"
+40694817,2025-01-15,,,Early clinical evaluation of a vendor developed pediatric artificial intelligenc,"Journal Article|Validation Study|Research Support, N.I.H., Extramural"
+40694809,2025-01-15,2025-06-13,149,Human performance evaluation of a pediatric artificial intelligence sepsis model,"Journal Article|Research Support, N.I.H., Extramural"
+40680297,2025-02-06,2025-05-29,112,Breaking data silos: incorporating the DICOM imaging standard into the OMOP CDM ,Journal Article
+40668938,2025-03-09,2025-06-30,113,A DeepSeek-powered locally deployed closed-loop system for enhancing quality con,"Journal Article|Validation Study|Research Support, Non-U.S. Gov't"
+40827309,2025-07-21,2025-07-21,0,Clinical decision-making and artificial intelligence.,Journal Article
+40700686,2025-03-04,2025-07-09,127,Explaining alerts from a pediatric risk prediction model using clinical text.,"Journal Article|Research Support, N.I.H., Extramural"
+40694804,2025-04-23,2025-07-07,75,Evaluation of the impact of defining observable time in real-world data on outco,Journal Article
+40680299,2025-03-25,2025-07-04,101,Automated analyses of risk of bias and critical appraisal of systematic reviews ,"Journal Article|Comparative Study|Research Support, Non-U.S. Gov't"
+40680294,2025-01-20,2025-07-05,166,Comparing patient-reported symptoms and structured clinician documentation in el,"Journal Article|Comparative Study|Research Support, Non-U.S. Gov't"
+40680291,2025-01-10,2025-07-04,175,The influence of recommendation algorithms on users' intention to adopt health i,"Journal Article|Research Support, Non-U.S. Gov't"
+40668943,2025-03-12,2025-07-04,114,Diagnostic accuracy differences in detecting wound maceration between humans and,"Journal Article|Comparative Study|Research Support, Non-U.S. Gov't"
+40657875,2025-01-31,2025-06-28,148,Human-centered explainability evaluation in clinical decision-making: a critical,Journal Article|Review
+40657868,2025-03-20,2025-06-13,85,SNOMED CT entity linking challenge.,"Journal Article|Research Support, Non-U.S. Gov't"
+40646683,2025-03-21,2025-07-09,110,Differences in physician electronic health record use by telemedicine intensity:,"Journal Article|Multicenter Study|Research Support, N.I.H., Extramural|Research Support, U.S. Gov't, P.H.S."
+40644430,2025-03-05,2025-06-20,107,In defense of empathic informatics.,Journal Article
+40581801,2025-03-18,2025-06-06,80,Supporting clinical reasoning through visual summarization and presentation of p,Journal Article|Systematic Review
+40576211,2024-12-05,2025-06-05,182,Identifying family structures from obituaries and matching them to patients in a,Journal Article
+40686006,2025-06-20,2025-06-20,0,People and organizations: the human side of biomedical and health informatics.,Journal Article
+40577098,2024-12-10,2025-06-02,174,An empirical assessment of differential privacy in real-world observational data,"Journal Article|Research Support, Non-U.S. Gov't"
+40574698,2025-02-13,2025-05-27,103,RAPID: Reliable and efficient Automatic generation of submission rePortIng check,"Journal Article|Research Support, Non-U.S. Gov't"
+40574695,2025-03-12,2025-06-03,83,Confidence-linked and uncertainty-based staged framework for phenotype validatio,"Journal Article|Validation Study|Research Support, Non-U.S. Gov't"

@@ -1,0 +1,251 @@
+pmid,received,accepted,days,title,pubtypes
+42365708,2026-01-13,2026-06-05,143,Facial iPPG heatmap patterns based on period-aware autoencoder show association ,Journal Article
+42365707,2025-10-09,2026-06-23,257,Explainable machine learning models predict liver fibrosis risk and outcome in t,Journal Article|Validation Study
+42364629,2025-11-14,2026-06-21,219,Evaluation of surrogate endpoints for survival outcomes using the surrogate pack,Journal Article
+42364628,2026-03-05,2026-06-15,102,Relative spectral and frication-based descriptors as numerical indicators of pla,Journal Article
+42364627,2026-03-19,2026-06-23,96,Leaflet resection improves valve expansion and hemodynamic performance in redo T,Journal Article
+42361702,2026-02-07,2026-06-15,128,Spectral super-resolution for Parkinson's voice via representation-level methods,Journal Article
+42361701,2026-02-06,2026-06-21,135,Non-invasive coronary fractional flow reserve prediction using a neural network ,Journal Article
+42348982,2025-12-09,2026-06-18,191,AneuSI: A software tool to isolate a region of interest in cerebral aneurysms fr,Journal Article
+42341360,2025-08-26,2026-06-04,282,Deep learning-based segmentation of human oocytes with cross-dataset evaluation.,Journal Article
+42341359,2026-02-03,2026-06-11,128,SPELL: A scalable NLP method using regular expressions and large language models,Journal Article
+42330594,2026-02-09,2026-06-04,115,Deep learning based hair removal on ultraviolet-induced fluorescence dermatoscop,Journal Article
+42322753,2025-11-12,2026-06-08,208,Data-driven system identification in cancer systems biology: A multiscale modeli,Journal Article
+42320193,2026-01-23,2026-06-12,140,Dual-CNN-based AI framework for patient-specific design of short femoral stems.,Journal Article
+42320192,2025-11-16,2026-06-10,206,DDVMM: A dual-branch pyramid model for mono-modal medical image registration.,Journal Article
+42314562,2025-12-16,2026-05-27,162,Clinically-aligned explainable AI for atrial fibrillation detection: A U-Net ins,Journal Article
+42314561,2026-02-27,2026-06-11,104,A novel 0D-1D-3D multi-scale blood flow model: Application to atherosclerotic pl,Journal Article
+42308717,2026-01-23,2026-06-06,134,Synaptic regulatory flux dynamics: Stiffness and homeostatic failure in Alzheime,Journal Article
+42308716,2025-10-11,2026-06-09,241,BoneContourNet-Vis: a lightweight end-to-end deep learning framework for real-ti,Journal Article
+42308715,2026-02-22,2026-06-09,107,"Validation of the ""protective flow attenuation"" hypothesis: Numerical and clinic",Journal Article|Validation Study
+42308714,2025-10-18,2026-05-30,224,A shortest-path and ADMM-based fluence-level optimization framework for discreti,Journal Article
+42308713,2026-02-04,2026-06-11,127,An integrated calibration-uncertainty framework for improving the reliability of,Journal Article
+42302594,2025-12-18,2026-06-10,174,Tonometer- and ultrasound-based pulse wave analysis - a comparative study.,Journal Article|Comparative Study
+42302593,2025-10-19,2026-06-06,230,A robust machine learning approach for breast cancer subtype classification usin,Journal Article
+42296791,2025-10-23,2026-05-22,211,AutoVARP - A framework for automated reproducible inducibility testing in comput,Journal Article
+42296790,2026-02-11,2026-06-04,113,Strategies for incorporating alternative splicing variants in thyroid nodule bio,Journal Article
+42287773,2025-09-19,2026-06-09,263,Graph sample and aggregate-based deep operator network for accelerating one-dime,Journal Article
+42285014,2026-02-12,2026-06-04,112,FSCL-BC: Federated supervised contrastive learning for breast cancer diagnosis w,Journal Article
+42275844,2025-10-31,2026-05-27,208,From black-box to clinical reasoning: CARE-MD a novel framework for Self-eXplain,Journal Article
+42263543,2025-12-29,2026-06-02,155,Development and clinical usability assessment of a web-based AI platform for aut,Journal Article
+42250321,2025-12-28,2026-05-26,149,Perceptual quality assessment in digital pathology: Modeling diagnostic usabilit,Journal Article
+42248130,2026-02-10,2026-05-20,99,Application of multimodal large language models for HER2/CEN17 FISH signal detec,Journal Article
+42248129,2025-12-12,2026-05-28,167,PMB-NN: Physiology-centered hybrid AI for personalized hemodynamic monitoring fr,Journal Article
+42248128,2025-06-24,2026-05-25,335,Real time prediction of instantaneous wave-free ratio based on lumped parameter ,Journal Article
+42248127,2025-09-30,2026-05-27,239,AI and radiomics for improving the medical workflow for Multiple Sclerosis.,Journal Article
+42242041,2025-11-12,2026-05-23,192,Robust and Interpretable AI for Acute Appendicitis: A Simulation-to-Clinical Val,Journal Article|Validation Study
+42242040,2026-03-05,2026-05-31,87,A VOF-CFD investigation of mucus transport dynamics with non-Newtonian rheology ,Journal Article
+42242039,2025-11-13,2026-05-27,195,PyMeshTool - A framework for building efficient automated image-based cardiac an,Journal Article
+42235310,2026-02-14,2026-05-25,100,Pre-stimulus oculomotor signatures of deception in the Concealed Information Tes,Journal Article
+42235309,2026-02-05,2026-05-14,98,Transparent augmented-reality head-mounted displays vs medical-grade monitor in ,Journal Article|Comparative Study
+42229036,2025-11-10,2026-05-18,189,Feasibility of single-beat detection of ventricular late potentials on standard ,Journal Article
+42224852,2025-12-22,2026-05-25,154,Cell segmentation in microscopy images using a SAM-based U-Net architecture and ,Journal Article
+42224851,2026-01-13,2026-05-24,131,Memory-augmented graph neural networks for multi-class cardiovascular disease re,Journal Article
+42224850,2025-09-06,2026-05-22,258,Enhancing patient-specific computational modeling of cardiac mechanics by levera,Journal Article
+42235274,2025-12-21,2026-05-22,152,"PySERA: Open-source standardized python library for automated, scalable, and rep",Journal Article
+42224791,2025-10-03,2026-05-25,234,Stratification of children with myocarditis using radiomics signatures in LGE ca,Journal Article
+42224790,2025-12-16,2026-05-27,162,"Animove: a low-cost, easy-to-use, fast and high-resolution system to evaluate sw",Journal Article
+42224789,2025-12-28,2026-05-22,145,DS-MTNet: A dual-stream multi-task network for histopathology localization and h,Journal Article
+42214815,2025-05-07,2026-05-15,373,Ultrasound-guided robotic percutaneous puncture for liver tumors with respirator,Journal Article
+42190447,2025-10-02,2026-05-18,228,Automatic detection of uterine contractions before and during labor using EHG: A,Journal Article|Systematic Review
+42190446,2024-10-29,2026-05-18,566,Knowledge distillation for TBI prognosis: Addressing feature mismatch in heterog,Journal Article
+42190445,2026-01-13,2026-05-15,122,Federated learning: A new frontier in the exploration of multi-institutional med,Journal Article|Review
+42190444,2026-02-10,2026-05-14,93,Patient-specific continuous non-invasive blood pressure waveform in computed tom,Journal Article|Comparative Study
+42190443,2025-12-23,2026-05-15,143,Noise-Pressure Constrained Liutex method for robust vortex identification in 4D ,Journal Article
+42190442,2025-04-30,2026-05-15,380,Deep learning-driven automatic segmentation of uterine peristalsis in intracavit,Journal Article
+42177842,2025-11-27,2026-05-17,171,Predicting intrinsic clearance using deep learning-based drug-metabolic enzyme i,Journal Article
+42177841,2025-07-14,2026-05-15,305,Liver point cloud registration via multi-feature fusion and hyperbolic embedding,Journal Article
+42176411,2026-01-05,2026-05-14,129,CardioRadNet: Cardiac mass diagnosis through integrated segmentation and radiomi,Journal Article
+42167009,2025-11-06,2026-05-11,186,Pulmonary nodule growth prediction with anisotropic reaction-diffusion.,Journal Article
+42172695,2025-12-24,2026-05-18,145,Physics-informed DynUNet for brain metastasis segmentation.,Journal Article
+42161036,2025-11-19,2026-05-13,175,The latent shape space of intracranial saccular aneurysms.,Journal Article
+42161035,2026-02-01,2026-05-12,100,Predicting Avatrombopag response in children with immune thrombocytopenia: A mul,Journal Article
+42161034,2025-10-22,2026-04-28,188,Aortic stiffening after thoracic aortic stent grafting: A multi-patient specific,Journal Article
+42155350,2025-11-08,2026-05-08,181,Zero-shot arbitrary-scale super resolution in susceptibility-weighted imaging fo,Journal Article
+42155349,2026-02-04,2026-05-05,90,Detecting cardiovascular diseases using ECG scans and explainable artificial int,Journal Article
+42143961,2026-01-14,2026-05-05,111,A 3D parametric model of the endothelial monolayer to predict its barrier integr,Journal Article
+42143960,2025-06-03,2026-05-10,341,The challenge of data scarcity and imbalanced classes in radiomics performance.,Journal Article
+42139796,2025-09-20,2026-05-07,229,Glo-MMF: A modular multi-model framework for automated morphometry of glomerular,Journal Article
+42139795,2025-12-14,2026-05-08,145,Antiangiogenic therapy enhances CAR-T cell efficacy in solid tumors: Insights fr,Journal Article
+42134076,2025-10-26,2026-05-07,193,"Morphology-, noise-, and resolution-robust ultrasound elasticity imaging with Fo",Journal Article
+42114465,2025-08-05,2026-04-23,261,High-resolution 3D flow reconstruction of cerebrospinal fluid microcirculation u,Journal Article
+42107321,2025-10-11,2026-05-05,206,Uncertainty‑aware sepsis survival prediction using conformal XGBoost on minimal ,Journal Article
+42105445,2026-02-11,2026-04-26,74,Neural estimates of language comprehension of sentences with selected action ver,Journal Article
+42105444,2026-01-13,2026-04-27,104,PPG-basis: A python-based toolbox for fast photoplethysmogram decomposition and ,Journal Article
+42107155,2026-02-05,2026-04-20,74,From 2D to 3D: Automated ultrasound segmentation and cross-sectional validation ,Journal Article|Validation Study
+42105676,2025-08-18,2026-04-06,231,A novel qVGG-4 model for optimizing a parameterized quantum circuit in a quantum,Journal Article
+42102639,2025-10-21,2026-04-29,190,IML-UNet: A brain-inspired spatiotemporal collaborative encoding method for medi,Journal Article
+42096748,2025-08-11,2026-04-28,260,Time-resolved aortic 3D shape reconstruction from a limited number of cine 2D MR,Journal Article
+42092369,2026-02-13,2026-04-19,65,Radiomic feature-based classification of BI-RADS 4/5 breast lesions on contrast-,Journal Article
+42092368,2026-01-21,2026-04-25,94,Hybrid learning/numerical framework for fast and robust electric field simulatio,Journal Article
+42092367,2026-02-19,2026-04-26,66,Calibrated ROI-gated conditional computation for high-throughput and backbone-ag,Journal Article
+42092366,2025-08-02,2026-04-16,257,A MiXed-Reality automatic system for enhanced precision in craniotomy procedure ,Journal Article|Multicenter Study
+42085882,2026-02-08,2026-04-18,69,Three-dimensional oxygen maps of tumors in real time - Analysis in the context o,Journal Article
+42081855,2025-11-17,2026-04-24,158,HIPPA-DGCN: Survival analysis on whole slide images via hyper-image patches and ,Journal Article
+42070482,2026-01-25,2026-04-24,89,Multi-view semi-supervised adversarial attention network for drug repurposing.,Journal Article
+42070481,2026-02-15,2026-04-26,70,Integrating evolutionary game theory with SEIRS models: A spatial epidemic simul,Journal Article
+42070480,2025-07-05,2026-04-26,295,A lightweight vision transformer with context-aware convolution and uniformity n,Journal Article
+42070479,2025-09-25,2026-04-13,200,CEP-IP: An explainable framework for cell subpopulation identification in single,Journal Article
+42068720,2025-08-09,2026-04-16,250,Blood cancer differentiation based on IR spectroscopy and chemometrics.,Journal Article
+42068719,2025-07-23,2026-04-26,277,Unveiling the causal pathway of Parkinson's disease dysphonia: A voice causal ge,Journal Article
+42066382,2024-12-28,2026-04-26,484,Video-based computational analysis of spontaneous movements in preterm infants: ,Journal Article
+42066381,2025-09-25,2026-04-23,210,"In silico modeling of transcatheter heart valve oversizing and ellipticity, Part",Journal Article
+42061168,2025-12-12,2026-04-16,125,MRI-based CFD simulations of transient blood flow in compliant aortas using the ,Journal Article
+42061167,2026-02-03,2026-04-19,75,Integrating EMT dynamics in model-based metastasis prediction.,Journal Article
+42054969,2025-08-05,2026-04-16,254,Tracheostomy weaning in patients with severe acquired brain injury: External val,Journal Article|Validation Study|Multicenter Study
+42048917,2025-02-05,2026-04-15,434,Antibiotic resistance prediction with an attention-based bi-LSTM clinical decisi,Journal Article
+42048916,2026-02-12,2026-04-19,66,Color image security technique combining encryption and data hiding for healthca,Journal Article
+42048915,2025-05-29,2026-04-09,315,TrCN-HDC: Enhancing patient security with graphical authentication and cloud-ass,Journal Article
+42044548,2026-01-28,2026-04-13,75,MRI-based two-way fluid-structure interaction simulation for discriminating symp,Journal Article
+42033972,2025-08-01,2026-04-11,253,AngioCAD: A public x-ray angiography dataset and an adaptive fusion framework fo,Journal Article
+42033971,2025-12-17,2026-04-20,124,Multimodal neural operators for real-time biomechanical modelling of traumatic b,Journal Article
+42030700,2025-11-24,2026-04-15,142,CrohnTwin-X: An explainable digital twin framework for predicting postoperative ,Journal Article
+42030699,2025-09-02,2026-04-16,226,Few-shot learning for surgical phase recognition: Performance and generalization,Journal Article
+42025230,2026-01-21,2026-04-16,85,Synthesis of coronary 4D CT Image by denoising diffusion probabilistic model.,Journal Article
+42019354,2025-10-10,2026-04-14,186,Uncertainty-aware AI for tumor subtyping with histology and immunohistochemistry,Journal Article|Multicenter Study
+42019353,2025-11-20,2026-04-16,147,Automatic selection of optical coherence tomography images for prognostic predic,Journal Article
+42013559,2026-02-03,2026-04-14,70,A modular deep learning pipeline for stromal TILs scoring in breast cancer H&E s,Journal Article
+42019103,2025-07-04,2026-04-01,271,Exploring three-dimensional reconstruction with Neural Radiance Field (NeRF) for,Journal Article
+42019102,2025-08-11,2026-04-15,247,Echo-SMADS: A hierarchical planning model for predicting ejection fraction using,Journal Article
+42013641,2025-11-19,2026-04-12,144,MUSIOMICS: A multi-region radiomics framework that outperforms single-region ana,Journal Article
+42013640,2025-11-15,2026-04-16,152,Enhancing breast mass detection: Super-resolution multi-spectral transmission im,Journal Article
+42001655,2025-09-25,2026-04-06,193,"In silico modeling of transcatheter heart valve oversizing and ellipticity, Part",Journal Article
+42001654,2025-06-30,2026-04-14,288,Radiomics Applicability Domain Analysis Classification Framework (RADAN-CF): A m,Journal Article
+42000636,2025-12-04,2026-04-13,130,Decoupling lactylation-associated metabolic remodelling in Asthma: Integrated mu,Journal Article
+41990405,2026-02-05,2026-04-08,62,Actinic keratosis staging in multimodal image data.,Journal Article
+41980296,2025-02-24,2026-04-09,409,Connection density affects the behavior of functional brain network metrics.,Journal Article
+41980295,2025-02-19,2026-04-09,414,PR,Journal Article
+41967268,2025-07-14,2026-04-01,261,Non-invasive classification of coronary perfusion pressure during CPR using smar,Journal Article
+41966797,2025-03-23,2026-03-25,367,Image pre-processing impact on generative model performance for Unsupervised Ven,Journal Article
+41966796,2025-12-10,2026-03-31,111,BoneMesh: An open-source 3D slicer framework for automated mesh generation and m,Journal Article
+41966795,2025-10-29,2026-03-31,153,Performance evaluation of quantum support vector machine for COVID-19 biomarker ,Journal Article
+41962341,2025-12-04,2026-03-31,117,Multiscale insights into thrombus growth and detachment under non-physiological ,Journal Article
+41955908,2025-08-17,2026-03-23,218,A Parameter-free unsupervised framework for fMRI data analysis using batch learn,Journal Article
+41955907,2025-11-16,2026-03-30,134,PAC-KENReg: An interpretable hypergraph framework capturing nonlinear and dynami,Journal Article
+41950616,2025-09-13,2026-04-01,200,Frequency-Domain Dynamic Light Scattering (FEDSA) for in vivo screening of breas,Journal Article
+41950615,2025-06-17,2026-04-06,293,Skeleton-guided sparse anchors for rotated instance segmentation in cell microsc,Journal Article
+41950614,2025-11-25,2026-04-01,127,An algorithm-enhanced stool DNA system improves the differential diagnosis of co,Journal Article
+41945973,2026-02-03,2026-04-01,57,Semi-automatic generation of selected cerebral vessels for the objective evaluat,Journal Article
+41941851,2025-06-07,2026-04-01,298,Assessing apparent cell stiffness on fibrous substrates: A comparison of numeric,Journal Article|Comparative Study
+41936192,2025-12-05,2026-03-23,108,Machine learning classification of normal and malignant cells on the basis of th,Journal Article
+41933519,2025-12-10,2026-03-23,103,Dual-branch attention-enhanced network integrating CT images and clinicoradiogra,Journal Article|Multicenter Study
+41916093,2025-12-17,2026-03-19,92,Unified stability conditions for explicit finite-difference Biot-type poroelasto,Journal Article
+41911607,2025-10-07,2026-03-21,165,In silico modelling of changes in spinal cord blood flow after endovascular aort,Journal Article
+41905158,2025-10-27,2026-03-18,142,Patient-ventilator interaction-Development of a mathematical model of the respir,Journal Article
+41905157,2025-10-20,2026-03-16,147,Discrimination of vascular proliferation in eyelid surgery using multimodal hype,Journal Article
+41895217,2025-09-13,2026-03-14,182,Microbubble cavitation in low-intensity focused ultrasound stimulation: A multi-,Journal Article
+41895216,2025-09-15,2026-03-19,185,A systematic review of generative artificial intelligence techniques for synthet,Journal Article|Systematic Review
+41886802,2025-08-10,2026-03-21,223,Identification of physiological parameters and missing inputs in glucose dynamic,Journal Article
+41880959,2025-11-21,2026-03-19,118,Prediction of femoral shaft fracture healing and clinical decision support throu,Journal Article
+41875848,2025-09-17,2026-03-13,177,dMMR prediction from colorectal cancer histopathology: Leveraging non-tumor and ,Journal Article
+41875847,2025-11-29,2026-03-19,110,A hybrid implicit-explicit finite element framework for real-time bioheat transf,Journal Article
+41871485,2025-12-23,2026-03-19,86,MOSAIC: Multi-scale orientation-aware segmentation and instance classification n,Journal Article
+41863886,2025-07-31,2026-03-09,221,PIBAdb: a public cohort of multimodal colonoscopy videos and images including po,Journal Article
+41861422,2025-10-24,2026-03-15,142,Non-invasive characterization of tumors using Bayesian inference and Virtual Ele,Journal Article
+41850037,2025-10-26,2026-03-09,134,Med-ViX-Ray: Enhancing explainable chest X-ray analysis with clinical knowledge ,Journal Article
+41850036,2025-12-03,2026-03-06,93,A robust topology optimization based biomechanical computational framework for p,Journal Article
+41833256,2025-10-23,2026-03-09,137,CRMIPred: Identifying the spatial interactions among cis-regulatory modules via ,Journal Article
+41830842,2025-11-21,2026-03-09,108,Inhalation exposure and particle deposition across 16 nonhuman primate airway mo,Journal Article
+41830841,2025-10-25,2026-03-07,133,Robust prediction of parameterized cardiovascular hemodynamics using deep operat,Journal Article
+41825293,2025-08-14,2026-03-09,207,Dual modal data-driven virtual reality-based mild cognitive Impairment assessmen,Journal Article
+41825292,2025-03-15,2026-02-25,347,A deep clustering Gaussian process algorithm for motor progression prediction of,Journal Article
+41825291,2025-09-09,2026-03-05,177,Geometry-aware PointNet for rapid prediction of cerebral aneurysm hemodynamics.,Journal Article
+41806548,2025-07-24,2026-02-24,215,Graph empirical mode decomposition and multiscale feature extraction for EEG-bas,Journal Article
+41806547,2025-12-18,2026-03-07,79,A new computational pipeline for multicompartment modeling of liver perfusion.,Journal Article
+41797008,2025-03-11,2026-03-01,355,Integrating machine learning of bulk and single cell RNA data to characterize im,Journal Article
+41793967,2025-12-13,2026-02-28,77,Integrating multimodal data and deep learning for functional assessment and reha,Journal Article
+41785538,2025-10-01,2026-02-24,146,Assessment of socioeconomic and demographic risk factors for low birth weight us,Journal Article
+41775141,2025-02-13,2026-02-21,373,Explainable machine learning framework for the molecular classification of tripl,Journal Article
+41771197,2025-05-19,2026-02-25,282,Continuous vs pulsatile arterial cannula flow for venoarterial extracorporeal me,Journal Article
+41764784,2025-05-22,2026-02-22,276,Reliable detection of focal onset impaired awareness seizures in patients with e,Journal Article|Validation Study|Multicenter Study
+41759488,2025-08-10,2026-02-17,191,A multimodal data-based model for breast cancer diagnosis.,Journal Article
+41759487,2025-06-16,2026-02-01,230,Optimal design for multi-compartment cell elasticity estimation using AFM and su,Journal Article
+41759486,2025-08-22,2026-02-18,180,An automated computational pipeline for generating large-scale cohorts of patien,Journal Article
+41759485,2025-06-12,2026-02-19,252,A Multi-physics model of flow from coronary angiography: Insights to microvascul,Journal Article
+41740542,2025-12-11,2026-02-20,71,Hemodynamic characteristics of type I Endoleak and intra-prosthetic thrombus fol,Journal Article
+41734496,2025-09-03,2026-02-18,168,Prompt-to-policy: Leveraging large language models to guide deep reinforcement l,Journal Article
+41734495,2025-09-14,2026-02-22,161,CardioSynth: Parameter-driven cardiac MRI generation via oriented bounding boxes,Journal Article
+41734494,2025-09-05,2026-02-14,162,Emboli transport in a full patient-specific aortic tree: Assessment of abdominal,Journal Article
+41719782,2025-10-02,2026-02-14,135,Towards lightweight stress monitoring on biometric data for IoMT environments.,Journal Article
+41719685,2025-08-22,2026-02-03,165,A novel indirect method for deriving reference intervals through iterative data ,Journal Article
+41702231,2025-06-30,2026-02-11,226,Computational hemodynamic analysis of idealized coronary arteries with cylindric,Journal Article
+41691877,2025-08-06,2026-02-07,185,Identifying neurotrophic factor related genes at the crosstalk between glioblast,Journal Article
+41691876,2025-09-21,2026-02-06,138,Harnessing angular geometry in deep learning for protein-ligand binding affinity,Journal Article
+41690261,2025-04-28,2026-02-05,283,Effects of tibial fracture-induced gait alterations on healing outcomes: Implica,Journal Article
+41690260,2025-09-30,2026-02-08,131,Patient-specific fluid-structure interaction modeling of cerebral aneurysm: infl,Journal Article
+41678979,2025-08-31,2026-02-02,155,DNA-Driven EEG monitoring for rapid seizure prediction in healthcare.,Journal Article
+41678978,2025-05-02,2026-02-05,279,Stable EEG source estimation for standardized Kalman filter using rate-of-change,Journal Article
+41671705,2025-03-14,2026-02-01,324,A computational approach for classification of HIV drug resistance based on the ,Journal Article
+41643489,2025-08-15,2026-01-26,164,Artificial intelligence approaches for non-invasive diabetes prediction using EC,Journal Article|Systematic Review
+41643488,2025-11-04,2026-01-25,82,Detecting optimal biomarkers in ovarian cancer cells from high-dimensional mRNA ,Journal Article
+41633067,2026-01-05,2026-01-23,18,HCAR1 antagonist screening based on boundary-selected negative sampling strategy,Journal Article
+41621344,2025-07-11,2026-01-28,201,Correlative analysis between ocular surface features and carotid plaque : A mult,Journal Article|Review
+41619710,2025-05-24,2026-01-28,249,Explainable reinforcement learning for glucose monitoring based on shapley value,Journal Article
+41621229,2025-06-28,2026-01-20,206,Decoding metabolic reprogramming heterogeneity across bladder cancer stages usin,Journal Article
+41621228,2025-08-27,2026-01-04,130,Application of artificial intelligence in colonoscopy imaging for polyp analysis,Journal Article|Systematic Review
+41581326,2025-09-22,2026-01-19,119,Enhancing accuracy and explainability in colorectal lesion classification with a,Journal Article
+41581325,2025-07-14,2026-01-15,185,Effect of Doppler ultrasound and high-frame-rate ultrasound particle image veloc,Journal Article
+41576780,2025-04-19,2026-01-14,270,Robust multimodal mental workload classification: A cross-physiological conditio,Journal Article
+41576779,2025-09-07,2025-12-12,96,CellViT,Journal Article
+41576778,2025-07-21,2026-01-08,171,In silico modelling of aortic annuloplasty: hemodynamic assessment through in vi,Journal Article
+41576777,2025-06-17,2026-01-09,206,A diagnosis tool for early detection and classification of heart disease in indi,Journal Article
+41576776,2025-06-05,2026-01-15,224,Towards open-set myoelectric gesture recognition via dual-perspective inconsiste,Journal Article
+41564629,2025-04-16,2026-01-14,273,Shape matters: Predicting Huntington's disease using progression modelling.,Journal Article
+41547216,2025-07-25,2026-01-05,164,A novel multi-field interaction cutting model for ultrasonically activated surgi,Journal Article
+41544541,2025-04-15,2026-01-02,262,Prey capture enhanced Harris hawks optimizer for wrapper-based feature selection,Journal Article
+41534156,2025-08-20,2026-01-08,141,Automated hemodynamic modeling to explore arterial curvature effects on intracra,Journal Article
+41534155,2025-09-25,2026-01-09,106,Multi-scale heart simulation augments the explainability of artificial intellige,Journal Article
+41529595,2025-09-30,2026-01-08,100,HeartUnloadNet: A cycle-consistent graph network with reduced supervision for pr,Journal Article
+41529594,2025-07-21,2026-01-04,167,Physiological-model-based neural network for modeling the metabolic-heart rate r,Journal Article
+41529593,2024-12-07,2026-01-09,398,Machine learning for the prediction of atrial fibrillation recurrence after cath,Journal Article|Systematic Review|Meta-Analysis
+41520577,2025-06-05,2026-01-08,217,Visual prompt tuning for task-flexible medical image synthesis.,Journal Article
+41518844,2025-08-04,2026-01-01,150,Beyond a single mode: GAN ensembles for diverse medical data generation.,Journal Article
+41534469,2025-08-06,2026-01-02,149,"Impact of different blood flow modes on hemodynamic environment, thrombosis risk",Journal Article
+41519096,2025-05-26,2026-01-01,220,ADHTransNet-based radiomics on multimodal pituitary MRI for non-invasive hormone,Journal Article
+41519095,2025-08-11,2026-01-05,147,Oblique lateral interbody fusion: role of the elastic modulus of the cage materi,Journal Article
+41512382,2025-07-29,2025-12-18,142,SegRenal: AI-Driven segmentation of frozen sections in transplant kidney biopsie,Journal Article|Comparative Study
+41506000,2025-07-24,2025-12-21,150,Resolving high frequency fluctuations in cerebral aneurysm hemodynamics: the cri,Journal Article
+41505999,2025-09-07,2026-01-01,116,Liver cancer segmentator: Metadata-guided confidence scoring for reliable segmen,Journal Article
+41505998,2025-06-19,2026-01-02,197,Noninvasive real-time dynamic monitoring of white blood cells based on microscop,Journal Article
+41494286,2025-04-11,2025-12-26,259,Rethinking the value of dynamic and static feature planes in 4D reconstruction o,Journal Article
+41490517,2024-10-15,2025-12-01,412,MEFA-Unet: Multi-scale feature extraction and fusion attentional unet for segmen,Journal Article
+41483547,2025-08-10,2025-12-18,130,Fitting high-dimensional mixture cure models using the hdcuremodelsR package.,Journal Article
+41483546,2025-08-28,2025-12-24,118,Data-driven bifurcation handling in physics-based reduced-order vascular hemodyn,Journal Article
+41481943,2025-07-31,2025-12-25,147,Application of blockchain-based digital twin technology in healthcare: A scoping,Journal Article|Scoping Review
+41478061,2025-05-27,2025-12-23,210,The role of plaque morphology and composition in vulnerability assessment: Compu,Journal Article
+41478060,2025-07-17,2025-12-21,157,Hemolysis performance investigation of aortic valve pump based on computational ,Journal Article
+41478059,2025-06-11,2025-12-22,194,Development of an automated assessment of ultrasound measured diaphragm thicknes,Journal Article
+41475189,2025-08-08,2025-12-17,131,Machine learning-assisted prognosis of multiple myeloma side population cells vi,Journal Article
+41475188,2025-05-12,2025-12-18,220,An In Silico Platform for 3D Ultrasound and Collateral Ligament Mechanics to Val,Journal Article
+41475187,2025-06-19,2025-12-22,186,Dynamic mode decomposition as a framework for denoising ultrafast power doppler ,Journal Article
+41455414,2025-07-11,2025-12-23,165,Automatic construction of interconnected cable models of cardiac propagation on ,Journal Article
+41442988,2025-08-31,2025-12-18,109,TPVNet: A domain-aware graph-based framework for reliable multivariate physiolog,Journal Article
+41442987,2025-07-23,2025-11-29,129,Random forests for individual treatment effect estimation with the R package ITE,Journal Article
+41442986,2025-07-22,2025-12-18,149,Biomarker discovery study design consistent with the receiver-operator character,Journal Article
+41435585,2025-07-16,2025-12-20,157,MSDRN: Multi-scale deep residual network for fluorescence molecular tomography.,Journal Article
+41421021,2025-07-21,2025-12-16,148,Online calibration of focal spot drift for a high-resolution micro-CT system.,Journal Article
+41418582,2025-05-08,2025-12-04,210,Cluster-Based Insights into Cardiovascular and Autonomic Responses to Head-Up Ti,Journal Article
+41418581,2025-08-21,2025-12-10,111,Development of a predictive model for Ki-67 index of meningiomas by integrating ,Journal Article
+41411777,2025-01-21,2025-12-14,327,A subject-based association network defines new pediatric sleep apnea phenotypes,Journal Article
+41411776,2025-03-18,2025-12-10,267,Explainable feature selection combining particle swarm optimisation with adaptiv,Journal Article
+41411775,2025-07-07,2025-12-12,158,A novel multimodal diagnostic framework integrating hyperspectral imaging and de,Journal Article|Validation Study
+41401595,2025-06-20,2025-12-12,175,FRET-SAM: SAM_Med2D-based automatic FRET two-hybrid analysis.,Journal Article
+41389675,2025-05-06,2025-12-06,214,INTELLI-PVA: Informative sample annotation-based contrastive active learning for,Journal Article
+41380612,2024-12-19,2025-12-01,347,A comparative study of computer vision models for oral cancer detection from ora,Journal Article|Comparative Study
+41371087,2025-05-01,2025-12-02,215,Development of advanced lung cancer inflammation index-based machine learning mo,Journal Article|Comparative Study
+41371086,2024-12-18,2025-11-28,345,Novel multi-level optimization-driven 2D/3D matching for reconstructing 3D fetal,Journal Article
+41365141,2025-01-04,2025-11-29,329,CT-free attenuation correction of ,Journal Article
+41353986,2025-04-21,2025-11-29,222,Building and validating a machine learning model to predict coronary heart disea,Journal Article|Validation Study
+41349439,2025-06-19,2025-11-28,162,Prediction of respiratory rate from schlieren images using artificial intelligen,Journal Article
+41349438,2025-05-22,2025-11-25,187,The added value of radiomic analysis for predicting spontaneous preterm birth in,Journal Article
+41349437,2025-07-11,2025-11-08,120,Revealing EEG signatures of intervention in disorder of consciousness using arti,Journal Article
+41349436,2025-06-29,2025-12-02,156,TiDE-Net: A time-guided dual-encoder ResUNet for Positron Emission Tomography (P,Journal Article
+41349435,2025-06-19,2025-11-18,152,Novel machine learning framework for multidimensional biological age estimation ,Journal Article
+41349434,2025-08-31,2025-12-01,92,Integrating lesser omentum adipose CT in dual-phase tumor imaging: A multi-label,Journal Article
+41344271,2025-08-04,2025-11-18,106,Benchmarking foundation models and parameter-efficient fine-tuning for prognosis,Journal Article
+41344270,2025-08-07,2025-11-25,110,Digital pathology-based prognostic model for hepatocellular carcinoma: Integrati,Journal Article|Multicenter Study
+41338024,2025-05-13,2025-11-28,199,Patient-specific prediction of 3D ablation zones via oncological feature-conditi,Journal Article
+41330093,2025-08-21,2025-11-26,97,ElasticMorph: Plug-and-play second-order elastic regularization for medical imag,Journal Article
+41319559,2025-06-27,2025-11-25,151,An uncertainty-aware dynamic decision framework for progressive multi-omics inte,Journal Article
+41319412,2025-04-10,2025-11-17,221,Triggers and maintenance of idiopathic atrial fibrillation: A multiscale computa,Journal Article
+41313924,2025-07-01,2025-11-20,142,Adapt or specialize? A comprehensive evaluation of adapted SAM versus task-speci,Journal Article

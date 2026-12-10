@@ -1,0 +1,764 @@
+{
+ "Frontiers in Aging": {
+  "JIF": 4.9,
+  "CiteScore": 5.9,
+  "JIFq": "Q2",
+  "CSq": "Q2"
+ },
+ "Frontiers in Aging Neuroscience": {
+  "JIF": 5.2,
+  "CiteScore": 10.0,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Agronomy": {
+  "JIF": 4.2,
+  "CiteScore": 6.8,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Allergy": {
+  "JIF": 3.4,
+  "CiteScore": 4.3,
+  "JIFq": "Q2",
+  "CSq": "Q2"
+ },
+ "Frontiers in Analytical Science": {
+  "JIF": 2.5,
+  "CiteScore": 4.3,
+  "JIFq": "Q3",
+  "CSq": "Q2"
+ },
+ "Frontiers in Animal Science": {
+  "JIF": 2.8,
+  "CiteScore": 4.2,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Antibiotics": {
+  "JIF": 3.9,
+  "CiteScore": 5.0,
+  "JIFq": "Q2",
+  "CSq": "Q2"
+ },
+ "Frontiers in Applied Mathematics and Statistics": {
+  "JIF": 2.0,
+  "CiteScore": 3.6,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Artificial Intelligence": {
+  "JIF": 6.7,
+  "CiteScore": 8.0,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Astronomy and Space Sciences": {
+  "JIF": 2.4,
+  "CiteScore": 5.5,
+  "JIFq": "Q2",
+  "CSq": "Q2"
+ },
+ "Frontiers in Behavioral Neuroscience": {
+  "JIF": 3.4,
+  "CiteScore": 6.9,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Big Data": {
+  "JIF": 3.8,
+  "CiteScore": 7.3,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Bioengineering and Biotechnology": {
+  "JIF": 5.8,
+  "CiteScore": 10.6,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Bioinformatics": {
+  "JIF": 3.6,
+  "CiteScore": 6.6,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Blockchain": {
+  "JIF": 3.1,
+  "CiteScore": 5.1,
+  "JIFq": "Q3",
+  "CSq": "Q1"
+ },
+ "Frontiers in Built Environment": {
+  "JIF": 3.0,
+  "CiteScore": 5.4,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Cardiovascular Medicine": {
+  "JIF": 3.0,
+  "CiteScore": 6.1,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Cell and Developmental Biology": {
+  "JIF": 5.3,
+  "CiteScore": 9.9,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Cellular and Infection Microbiology": {
+  "JIF": 5.5,
+  "CiteScore": 9.6,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Cellular Neuroscience": {
+  "JIF": 4.4,
+  "CiteScore": 8.9,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Chemical Engineering": {
+  "JIF": 4.0,
+  "CiteScore": 6.7,
+  "JIFq": "Q2",
+  "CSq": "Q2"
+ },
+ "Frontiers in Chemistry": {
+  "JIF": 5.3,
+  "CiteScore": 10.2,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Child and Adolescent Psychiatry": {
+  "JIF": 1.5,
+  "CiteScore": 1.8,
+  "JIFq": "Q3",
+  "CSq": "Q3"
+ },
+ "Frontiers in Climate": {
+  "JIF": 3.9,
+  "CiteScore": 7.7,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Clinical Diabetes and Healthcare": {
+  "JIF": 3.5,
+  "CiteScore": 3.5,
+  "JIFq": "Q2",
+  "CSq": "Q3"
+ },
+ "Frontiers in Cognition": {
+  "JIF": 2.6,
+  "CiteScore": 1.9,
+  "JIFq": "Q2",
+  "CSq": "Q3"
+ },
+ "Frontiers in Communication": {
+  "JIF": 2.0,
+  "CiteScore": 2.9,
+  "JIFq": "Q2",
+  "CSq": "Q2"
+ },
+ "Frontiers in Communications and Networks": {
+  "JIF": 2.7,
+  "CiteScore": 4.7,
+  "JIFq": "Q3",
+  "CSq": "Q2"
+ },
+ "Frontiers in Computational Neuroscience": {
+  "JIF": 3.3,
+  "CiteScore": 6.1,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Computer Science": {
+  "JIF": 3.4,
+  "CiteScore": 6.2,
+  "JIFq": "Q3",
+  "CSq": "Q1"
+ },
+ "Frontiers in Conservation Science": {
+  "JIF": 2.6,
+  "CiteScore": 3.7,
+  "JIFq": "Q2",
+  "CSq": "Q2"
+ },
+ "Frontiers in Dementia": {
+  "JIF": 2.7,
+  "CiteScore": 1.9,
+  "JIFq": "Q3",
+  "CSq": "Q2"
+ },
+ "Frontiers in Dental Medicine": {
+  "JIF": 2.7,
+  "CiteScore": 2.7,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Digital Health": {
+  "JIF": 5.2,
+  "CiteScore": 6.8,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Drug Delivery": {
+  "JIF": 4.4,
+  "CiteScore": 6.4,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Drug Discovery": {
+  "JIF": 5.8,
+  "CiteScore": 5.0,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Earth Science": {
+  "JIF": 2.3,
+  "CiteScore": 4.9,
+  "JIFq": "Q3",
+  "CSq": "Q1"
+ },
+ "Frontiers in Ecology and Evolution": {
+  "JIF": 3.2,
+  "CiteScore": 6.6,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Education": {
+  "JIF": 2.6,
+  "CiteScore": 4.3,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Endocrinology": {
+  "JIF": 5.7,
+  "CiteScore": 9.1,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Environmental Archaeology": {
+  "JIF": 2.1,
+  "CiteScore": 1.7,
+  "JIFq": "Q3",
+  "CSq": "Q1"
+ },
+ "Frontiers in Environmental Chemistry": {
+  "JIF": 4.7,
+  "CiteScore": 5.3,
+  "JIFq": "Q2",
+  "CSq": "Q2"
+ },
+ "Frontiers in Environmental Economics": {
+  "JIF": 2.6,
+  "CiteScore": 2.5,
+  "JIFq": "Q2",
+  "CSq": "Q3"
+ },
+ "Frontiers in Environmental Science": {
+  "JIF": 4.4,
+  "CiteScore": 9.2,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Epidemiology": {
+  "JIF": 2.9,
+  "CiteScore": 3.5,
+  "JIFq": "Q2",
+  "CSq": "Q2"
+ },
+ "Frontiers in Food Science and Technology": {
+  "JIF": 3.8,
+  "CiteScore": 4.4,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Forests and Global Change": {
+  "JIF": 4.3,
+  "CiteScore": 7.2,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Fungal Biology": {
+  "JIF": 4.3,
+  "CiteScore": 6.3,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Future Transportation": {
+  "JIF": 1.9,
+  "CiteScore": 3.7,
+  "JIFq": "Q3",
+  "CSq": "Q2"
+ },
+ "Frontiers in Gastroenterology": {
+  "JIF": 1.2,
+  "CiteScore": 1.7,
+  "JIFq": "Q4",
+  "CSq": "Q3"
+ },
+ "Frontiers in Genetics": {
+  "JIF": 3.0,
+  "CiteScore": 6.9,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Genome Editing": {
+  "JIF": 5.9,
+  "CiteScore": 9.8,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Global Women's Health": {
+  "JIF": 2.5,
+  "CiteScore": 3.6,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Health Services": {
+  "JIF": 2.6,
+  "CiteScore": 3.6,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Hematology": {
+  "JIF": 1.2,
+  "CiteScore": 1.2,
+  "JIFq": "Q4",
+  "CSq": "Q3"
+ },
+ "Frontiers in Horticulture": {
+  "JIF": 3.0,
+  "CiteScore": 3.3,
+  "JIFq": "Q2",
+  "CSq": "Q2"
+ },
+ "Frontiers in Human Dynamics": {
+  "JIF": 2.8,
+  "CiteScore": 3.4,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Human Neuroscience": {
+  "JIF": 3.6,
+  "CiteScore": 5.9,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Immunology": {
+  "JIF": 7.0,
+  "CiteScore": 11.3,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Insect Science": {
+  "JIF": 3.7,
+  "CiteScore": 5.1,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Integrative Neuroscience": {
+  "JIF": 3.0,
+  "CiteScore": 7.8,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Language Sciences": {
+  "JIF": 1.4,
+  "CiteScore": 1.2,
+  "JIFq": "Q2",
+  "CSq": "Q2"
+ },
+ "Frontiers in Marine Science": {
+  "JIF": 3.4,
+  "CiteScore": 6.5,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Materials": {
+  "JIF": 3.5,
+  "CiteScore": 7.0,
+  "JIFq": "Q3",
+  "CSq": "Q2"
+ },
+ "Frontiers in Mechanical Engineering": {
+  "JIF": 3.3,
+  "CiteScore": 5.2,
+  "JIFq": "Q2",
+  "CSq": "Q2"
+ },
+ "Frontiers in Medical Technology": {
+  "JIF": 4.6,
+  "CiteScore": 7.8,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Medicine": {
+  "JIF": 3.6,
+  "CiteScore": 5.4,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Microbiology": {
+  "JIF": 5.8,
+  "CiteScore": 9.9,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Microbiomes": {
+  "JIF": 3.0,
+  "CiteScore": 3.2,
+  "JIFq": "Q3",
+  "CSq": "Q2"
+ },
+ "Frontiers in Molecular Biosciences": {
+  "JIF": 4.4,
+  "CiteScore": 8.9,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Molecular Neuroscience": {
+  "JIF": 4.4,
+  "CiteScore": 9.3,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Nanotechnology": {
+  "JIF": 5.8,
+  "CiteScore": 9.1,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Nephrology": {
+  "JIF": 2.9,
+  "CiteScore": 2.7,
+  "JIFq": "Q2",
+  "CSq": "Q3"
+ },
+ "Frontiers in Network Physiology": {
+  "JIF": 3.1,
+  "CiteScore": 4.7,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Neural Circuits": {
+  "JIF": 2.9,
+  "CiteScore": 6.7,
+  "JIFq": "Q3",
+  "CSq": "Q1"
+ },
+ "Frontiers in Neuroanatomy": {
+  "JIF": 2.4,
+  "CiteScore": 5.1,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Neuroergonomics": {
+  "JIF": 3.1,
+  "CiteScore": 5.1,
+  "JIFq": "Q2",
+  "CSq": "Q2"
+ },
+ "Frontiers in Neuroimaging": {
+  "JIF": 2.5,
+  "CiteScore": 3.9,
+  "JIFq": "Q3",
+  "CSq": "Q2"
+ },
+ "Frontiers in Neuroinformatics": {
+  "JIF": 2.9,
+  "CiteScore": 6.9,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Neurology": {
+  "JIF": 3.3,
+  "CiteScore": 5.4,
+  "JIFq": "Q2",
+  "CSq": "Q2"
+ },
+ "Frontiers in Neurorobotics": {
+  "JIF": 3.5,
+  "CiteScore": 8.6,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Neuroscience": {
+  "JIF": 4.0,
+  "CiteScore": 7.4,
+  "JIFq": "Q2",
+  "CSq": "Q2"
+ },
+ "Frontiers in Nuclear Engineering": {
+  "JIF": 1.9,
+  "CiteScore": 2.5,
+  "JIFq": "Q2",
+  "CSq": "Q2"
+ },
+ "Frontiers in Nuclear Medicine": {
+  "JIF": 2.5,
+  "CiteScore": 3.1,
+  "JIFq": "Q2",
+  "CSq": "Q2"
+ },
+ "Frontiers in Nutrition": {
+  "JIF": 5.5,
+  "CiteScore": 9.6,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Oncology": {
+  "JIF": 3.4,
+  "CiteScore": 6.6,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Ophthalmology": {
+  "JIF": 2.4,
+  "CiteScore": 2.4,
+  "JIFq": "Q2",
+  "CSq": "Q2"
+ },
+ "Frontiers in Oral Health": {
+  "JIF": 3.4,
+  "CiteScore": 3.6,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Pain Research": {
+  "JIF": 3.5,
+  "CiteScore": 5.0,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Parasitology": {
+  "JIF": 2.1,
+  "CiteScore": 2.9,
+  "JIFq": "Q2",
+  "CSq": "Q2"
+ },
+ "Frontiers in Pediatrics": {
+  "JIF": 2.2,
+  "CiteScore": 4.2,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Pharmacology": {
+  "JIF": 5.4,
+  "CiteScore": 9.5,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Photonics": {
+  "JIF": 1.9,
+  "CiteScore": 4.7,
+  "JIFq": "Q3",
+  "CSq": "Q2"
+ },
+ "Frontiers in Physics": {
+  "JIF": 2.2,
+  "CiteScore": 5.2,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Physiology": {
+  "JIF": 4.3,
+  "CiteScore": 8.0,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Plant Science": {
+  "JIF": 5.9,
+  "CiteScore": 10.8,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Political Science": {
+  "JIF": 2.0,
+  "CiteScore": 2.5,
+  "JIFq": "Q2",
+  "CSq": "Q2"
+ },
+ "Frontiers in Psychiatry": {
+  "JIF": 3.8,
+  "CiteScore": 6.3,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Psychology": {
+  "JIF": 3.8,
+  "CiteScore": 7.0,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Public Health": {
+  "JIF": 4.1,
+  "CiteScore": 6.4,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Radiology": {
+  "JIF": 4.0,
+  "CiteScore": 3.9,
+  "JIFq": "Q1",
+  "CSq": "Q2"
+ },
+ "Frontiers in Rehabilitation Sciences": {
+  "JIF": 2.5,
+  "CiteScore": 3.5,
+  "JIFq": "Q1",
+  "CSq": "Q2"
+ },
+ "Frontiers in Remote Sensing": {
+  "JIF": 3.5,
+  "CiteScore": 6.9,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Reproductive Health": {
+  "JIF": 3.1,
+  "CiteScore": 4.2,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Research Metrics and Analytics": {
+  "JIF": 3.1,
+  "CiteScore": 3.8,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Robotics and AI": {
+  "JIF": 3.7,
+  "CiteScore": 7.0,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Signal Processing": {
+  "JIF": 2.6,
+  "CiteScore": 7.5,
+  "JIFq": "Q3",
+  "CSq": "Q1"
+ },
+ "Frontiers in Sleep": {
+  "JIF": 2.0,
+  "CiteScore": 2.0,
+  "JIFq": "Q3",
+  "CSq": "Q3"
+ },
+ "Frontiers in Sociology": {
+  "JIF": 2.3,
+  "CiteScore": 4.0,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Soil Science": {
+  "JIF": 6.0,
+  "CiteScore": 7.8,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Sports and Active Living": {
+  "JIF": 3.0,
+  "CiteScore": 3.9,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Stroke": {
+  "JIF": 1.2,
+  "CiteScore": 1.1,
+  "JIFq": "Q4",
+  "CSq": "Q3"
+ },
+ "Frontiers in Surgery": {
+  "JIF": 1.9,
+  "CiteScore": 3.9,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Sustainability": {
+  "JIF": 4.2,
+  "CiteScore": 6.3,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Sustainable Cities": {
+  "JIF": 3.3,
+  "CiteScore": 5.1,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Sustainable Food Systems": {
+  "JIF": 4.1,
+  "CiteScore": 6.0,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Sustainable Tourism": {
+  "JIF": 1.7,
+  "CiteScore": 2.0,
+  "JIFq": "Q3",
+  "CSq": "Q3"
+ },
+ "Frontiers in Synaptic Neuroscience": {
+  "JIF": 6.9,
+  "CiteScore": 9.9,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Systems Biology": {
+  "JIF": 2.6,
+  "CiteScore": 4.7,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Systems Neuroscience": {
+  "JIF": 3.6,
+  "CiteScore": 8.6,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Toxicology": {
+  "JIF": 5.1,
+  "CiteScore": 7.5,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Transplantation": {
+  "JIF": 2.1,
+  "CiteScore": 2.2,
+  "JIFq": "Q3",
+  "CSq": "Q2"
+ },
+ "Frontiers in Urology": {
+  "JIF": 1.7,
+  "CiteScore": 2.2,
+  "JIFq": "Q3",
+  "CSq": "Q3"
+ },
+ "Frontiers in Veterinary Science": {
+  "JIF": 3.1,
+  "CiteScore": 5.3,
+  "JIFq": "Q1",
+  "CSq": "Q1"
+ },
+ "Frontiers in Virology": {
+  "JIF": 2.3,
+  "CiteScore": 4.1,
+  "JIFq": "Q3",
+  "CSq": "Q2"
+ },
+ "Frontiers in Virtual Reality": {
+  "JIF": 3.9,
+  "CiteScore": 7.9,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ },
+ "Frontiers in Water": {
+  "JIF": 3.7,
+  "CiteScore": 6.2,
+  "JIFq": "Q2",
+  "CSq": "Q1"
+ }
+}

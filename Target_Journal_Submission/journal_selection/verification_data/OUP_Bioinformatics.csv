@@ -1,0 +1,201 @@
+pmid,received,accepted,days,title,pubtypes
+42348220,2026-02-06,2026-06-11,125,A-liner: linear alignment visualizer for genome comparisons.,"Journal Article|Research Support, Non-U.S. Gov't"
+42348199,2025-12-24,2026-05-13,140,ReadChop: a high-performance demultiplexer for long-read sequencing data.,"Journal Article|Research Support, Non-U.S. Gov't"
+42334940,2026-01-28,2026-06-02,125,CycleVI: isolating cell cycle variation with an interpretable deep generative mo,Journal Article
+42330364,2025-12-02,2026-06-07,187,ssHiCstuff: a package for the design and analysis of ssDNA-specific Hi-C experim,"Journal Article|Research Support, Non-U.S. Gov't"
+42320030,2026-01-29,2026-06-16,138,ChromBERT-tools: a versatile toolkit for context-specific regulatory representat,"Journal Article|Research Support, Non-U.S. Gov't"
+42316814,2026-02-12,2026-06-10,118,Membrane Kymograph Generator: a cross-platform GUI software for automated genera,"Journal Article|Research Support, N.I.H., Extramural"
+42316799,2026-03-23,2026-06-04,73,GMHAN: a heterogeneous graph attention framework for prioritizing coding and non,"Journal Article|Research Support, Non-U.S. Gov't"
+42308558,2025-12-31,2026-06-04,155,Praxis-BGM: clustering of omics data using semi-supervised transfer learning for,"Journal Article|Research Support, N.I.H., Extramural"
+42308553,2026-02-25,2026-06-02,97,DyMamba: dynamic Mamba for microscopy image semantic segmentation.,"Journal Article|Research Support, Non-U.S. Gov't"
+42302398,2026-03-13,2026-06-10,89,NanoSimFormer: an end-to-end transformer-based nanopore signal simulator with ba,"Journal Article|Research Support, Non-U.S. Gov't"
+42302391,2026-01-21,2026-06-07,137,barbieQ: an R software package for analysing barcode count data from clonal trac,"Journal Article|Research Support, Non-U.S. Gov't"
+42296384,2026-02-16,2026-06-04,108,EAGP: an efficient generative augmentation framework for phage protein classific,"Journal Article|Research Support, Non-U.S. Gov't"
+42296380,2026-02-12,2026-05-20,97,HyperSeg-DG: multi-scale hyper feature context for domain-generalized medical im,"Journal Article|Research Support, Non-U.S. Gov't"
+42296338,2025-12-10,2026-06-04,176,SECTOR: structural entropy-based learning of spatiotemporal organisation in spat,"Journal Article|Research Support, Non-U.S. Gov't"
+42295831,2025-12-26,2026-05-01,126,LinearCapR: linear-time computation of per-nucleotide structural-context probabi,"Journal Article|Research Support, Non-U.S. Gov't"
+42294550,2026-02-07,2026-06-10,123,spAttClu: a spatial domain clustering model leveraging spatially weighted graph ,"Journal Article|Research Support, Non-U.S. Gov't"
+42289978,2026-03-16,2026-06-04,80,PMGen: from peptide-MHC structure prediction to peptide generation.,"Journal Article|Research Support, Non-U.S. Gov't"
+42287723,2026-03-08,2026-06-08,92,CistromeMeta: a large language model powered tool for automated ChIP-seq metadat,"Journal Article|Research Support, N.I.H., Extramural"
+42286344,2025-10-24,2026-06-10,229,SEMPLR: an R package for transcription factor binding prediction.,"Journal Article|Research Support, N.I.H., Extramural"
+42274222,2025-07-27,2026-06-04,312,BioNeuralNet: a graph neural network based Multi-Omics network data analysis too,"Journal Article|Research Support, N.I.H., Extramural"
+42271624,2025-10-16,2026-06-04,231,LCR-modules: a collection of workflows for cancer genome analysis.,"Journal Article|Research Support, Non-U.S. Gov't"
+42262904,2025-12-04,2026-05-11,158,AEGIS: an annotation extraction and genomic integration resource.,"Journal Article|Research Support, Non-U.S. Gov't"
+42246943,2025-11-10,2026-05-28,199,BioMedGraphica: an all-in-one platform for joint textual biomedical prior knowle,"Journal Article|Research Support, N.I.H., Extramural"
+42244114,2025-07-08,2026-05-28,324,A unified multimodal model for generalizable zero-shot and supervised protein fu,Journal Article
+42244101,2026-01-30,2026-05-18,108,Batch correction for large-scale mass spectrometry imaging experiments.,"Journal Article|Research Support, Non-U.S. Gov't"
+42244099,2026-01-21,2026-05-15,114,Predicting enhancer-promoter interactions using a stacking-based ensemble strate,"Journal Article|Research Support, Non-U.S. Gov't"
+42242168,2025-07-15,2026-05-27,316,scTACL: a multitask topology-aware contrastive learning approach for single-cell,"Journal Article|Research Support, Non-U.S. Gov't"
+42241229,2025-11-13,2026-05-27,195,EPIC: multi-objective guided diffusion for epitope design in TCR-pMHC complexes.,"Journal Article|Research Support, Non-U.S. Gov't"
+42241225,2025-06-10,2026-05-12,336,Evaluation of epistasis detection methods for quantitative phenotypes.,"Journal Article|Research Support, N.I.H., Extramural"
+42236260,2026-01-08,2026-05-06,118,momapy: a Python library to work with molecular maps.,"Journal Article|Research Support, Non-U.S. Gov't"
+42234838,2025-09-17,2026-05-21,246,Network methods for diagonal integration of unpaired single-cell multiomics data,"Journal Article|Review|Research Support, Non-U.S. Gov't"
+42234518,2026-02-26,2026-05-21,84,Benchmarking deep learning methods for Cα atom prediction in cryo-EM density map,"Journal Article|Research Support, Non-U.S. Gov't"
+42233292,2026-02-03,2026-05-12,98,Barbell reveals and resolves demultiplexing and trimming issues in Nanopore data,"Journal Article|Research Support, Non-U.S. Gov't"
+42225598,2025-05-08,2026-05-11,368,CeSpGRN: inferring cell-specific gene regulatory networks from single-cell multi,"Journal Article|Research Support, N.I.H., Extramural"
+42213081,2026-03-31,2026-05-14,44,HisCMCL: cross-modal contrastive learning with hierarchical multi-scale fusion f,Journal Article
+42213080,2025-10-06,2026-05-07,213,VisPan: real-time visualisation of multiplex amplicon-based sequencing panels fo,"Journal Article|Research Support, Non-U.S. Gov't"
+42213079,2025-11-17,2026-05-13,177,Genomics-informed approach identifies which cell types regulate the metabolome.,"Journal Article|Research Support, N.I.H., Extramural"
+42209442,2025-11-12,2026-05-11,180,PathwayEmbed: a computational tool to quantify intracellular signaling transduct,"Journal Article|Research Support, N.I.H., Extramural"
+42209437,2026-01-14,2026-05-20,126,MethyNano: supervised contrastive pretraining enables robust and generalizable m,"Journal Article|Research Support, Non-U.S. Gov't"
+42209436,2025-12-23,2026-05-15,143,Integrated multi-omics strategies for identifying novel therapies in psoriasis.,"Journal Article|Research Support, Non-U.S. Gov't"
+42203690,2026-01-14,2026-05-18,124,"microntology: a lightweight, data-driven controlled vocabulary to describe earth","Journal Article|Research Support, Non-U.S. Gov't"
+42203687,2025-10-22,2026-05-01,191,Lift&Add-rapid and robust addition of new species to alignments of conserved non,Journal Article
+42203685,2025-12-01,2026-05-11,161,Using cancer profiles to identify synthetic lethal therapeutic targets and predi,"Journal Article|Research Support, Non-U.S. Gov't"
+42191659,2025-12-08,2026-05-11,154,mmContext: an open framework for multimodal contrastive learning of omics and te,"Journal Article|Research Support, Non-U.S. Gov't"
+42191651,2026-02-14,2026-04-20,65,A variational framework with composite sparse regularization for cryo-electron t,"Journal Article|Research Support, Non-U.S. Gov't"
+42184281,2026-02-10,2026-05-14,93,MolPIF: a parameter interpolation flow model for molecule generation.,"Journal Article|Research Support, Non-U.S. Gov't"
+42179166,2025-11-20,2026-05-01,162,HKD-CPI: high-order knowledge distillation enhanced inductive compound-protein i,"Journal Article|Research Support, Non-U.S. Gov't"
+42179165,2025-12-18,2026-05-07,140,slideimp: efficient imputation of DNA methylation data.,Journal Article
+42178395,2026-01-14,2026-05-18,124,MetaStrainer: accurate reconstruction of bacterial strain genotypes from short-r,"Journal Article|Research Support, N.I.H., Extramural"
+42178383,2025-09-03,2026-04-17,226,Control-guided refinement of partially specified Boolean networks: applications ,Journal Article
+42178371,2025-06-30,2026-04-15,289,MarkerMatch: a proximity-based probe-matching algorithm for joint analysis of co,Journal Article
+42178345,2025-12-23,2026-05-12,140,ChromCall: assigning chromatin status to defined genomic regions using epigenomi,"Journal Article|Research Support, Non-U.S. Gov't"
+42178226,2026-01-27,2026-05-18,111,A masked generative graph representation learning framework empowering precise s,"Journal Article|Research Support, Non-U.S. Gov't"
+42178219,2025-11-28,2026-05-18,171,"Trimmomatic: a decade of feature-rich, high-performance NGS read preprocessing.","Journal Article|Research Support, Non-U.S. Gov't"
+42178206,2026-01-15,2026-05-12,117,DA-BioNER: data augmentation based on few-shot learning and distant supervision ,"Journal Article|Research Support, Non-U.S. Gov't"
+42178203,2026-01-28,2026-05-18,110,Clarifying the scope and capabilities of ROTS in differential expression analysi,Journal Article
+42178201,2025-11-19,2026-05-18,180,Atlas-level single-cell integration and clustering-free differential expression ,Journal Article
+42172599,2025-11-26,2026-05-12,167,GLiNER-BioMed: a suite of efficient models for open biomedical named entity reco,Journal Article
+42172598,2026-01-17,2026-05-11,114,CryoPromptSeg: prompt-guided segmentation with integrated denoising for cryo-EM ,"Journal Article|Research Support, Non-U.S. Gov't"
+42172593,2026-02-04,2026-05-18,103,3D registration-guided deformable residual inpainting for ssEM restoration.,"Journal Article|Research Support, Non-U.S. Gov't"
+42172582,2025-10-03,2026-05-12,221,eFEL: electrophysiology feature extraction library.,"Journal Article|Research Support, Non-U.S. Gov't"
+42166739,2025-10-17,2026-04-20,185,"Detecting unannotated splicing events in short-read RNA-seq with SAMI, a UMI-awa",Journal Article
+42166723,2025-05-07,2026-05-15,373,INDIGENA: inductive prediction of disease-gene associations using phenotype onto,"Journal Article|Research Support, Non-U.S. Gov't"
+42162964,2026-01-09,2026-05-12,123,MetaNet: a scalable and integrated tool for reproducible omics network analysis.,"Journal Article|Research Support, Non-U.S. Gov't"
+42162957,2025-08-25,2026-05-08,256,"TriosCompass: a snakemake workflow for integrated detection of SNVs, indels, STR","Journal Article|Research Support, N.I.H., Intramural"
+42152185,2025-09-10,2026-05-01,233,Mitigating bias in multilabel medical text classification: a cooperative trainin,"Journal Article|Research Support, Non-U.S. Gov't"
+42149824,2025-12-05,2026-05-06,152,intmap: fast and flexible mapping of mobile DNA integration for basic and transl,"Journal Article|Research Support, N.I.H., Extramural"
+42143610,2025-09-22,2026-05-01,221,Predicting gene-specific regulation with transcriptomic and epigenetic single-ce,"Journal Article|Research Support, Non-U.S. Gov't"
+42135951,2025-09-11,2026-05-07,238,PEStimate: predicting offspring disease risk after polygenic embryo screening.,"Journal Article|Research Support, N.I.H., Extramural"
+42135943,2025-09-17,2026-05-05,230,BindPred: a framework for predicting protein-protein binding affinity from langu,Journal Article
+42114082,2025-11-14,2026-04-28,165,SNaQ.jl: Improved scalability for level-1 phylogenetic network inference.,"Journal Article|Research Support, Non-U.S. Gov't"
+42108565,2025-11-10,2026-04-22,163,CodonMoE: DNA language models for codon-dependent mRNA prediction.,"Journal Article|Research Support, N.I.H., Extramural"
+42108553,2025-10-19,2026-04-28,191,PEARL: integrative multi-omics classification and omics feature discovery via de,"Journal Article|Research Support, Non-U.S. Gov't"
+42108549,2025-08-18,2026-03-31,225,anndataR improves interoperability between R and Python in single-cell transcrip,"Journal Article|Research Support, Non-U.S. Gov't"
+42103986,2025-12-03,2026-04-16,134,Drug response profile-based machine learning enables strategic cell line and com,"Journal Article|Research Support, Non-U.S. Gov't"
+42087329,2025-10-17,2026-03-12,146,Disentangled diffusion model for 3D molecular generation with protein-ligand int,"Journal Article|Research Support, Non-U.S. Gov't"
+42085479,2026-01-22,2026-04-27,95,FourierDrug: a domain generalization framework for robust drug response predicti,"Journal Article|Research Support, Non-U.S. Gov't"
+42083796,2025-08-27,2026-03-25,210,Fault-tolerant pedigree reconstruction from pairwise kinship relations.,"Journal Article|Research Support, N.I.H., Extramural"
+42063212,2025-12-10,2026-04-22,133,Interpretable deep survival analysis of Alzheimer's disease via metabolic geneti,"Journal Article|Research Support, Non-U.S. Gov't"
+41808444,2025-07-11,2026-02-23,227,PULPO: pipeline of understanding large-scale patterns of oncogenomic signatures.,Journal Article
+40459855,2024-12-04,,,NEFFy: a versatile tool for computing the number of effective sequences.,"Journal Article|Research Support, Non-U.S. Gov't"
+42178392,2025-08-11,2026-04-22,254,Sassy: fuzzy searching DNA sequences using SIMD.,"Journal Article|Research Support, Non-U.S. Gov't"
+42162949,2025-12-10,2026-04-27,138,CancerOmicsStudio (CoS): a web server for integrative and interpretable analysis,"Journal Article|Research Support, Non-U.S. Gov't"
+42149830,2025-12-29,2026-05-07,129,MetaCCI: meta cell-cell interaction inference and its application to CCIs charac,"Journal Article|Research Support, Non-U.S. Gov't"
+42133828,2026-02-23,2026-05-07,73,EMERALD-UI: an interactive web application to unveil novel protein biology hidde,"Journal Article|Research Support, Non-U.S. Gov't"
+42133825,2025-12-05,2026-05-01,147,Yomix: an interactive tool for the exploration of low-dimensional embeddings in ,"Journal Article|Research Support, Non-U.S. Gov't"
+42128011,2025-05-30,2026-04-28,333,A novel method for across-chromosome phasing without relative data.,"Journal Article|Research Support, N.I.H., Extramural"
+42114088,2025-10-29,2026-04-28,181,SCUDDO: an unsupervised clustering algorithm for single-cell Hi-C maps using dia,"Journal Article|Research Support, Non-U.S. Gov't"
+42105215,2025-11-28,2026-05-05,158,IDAP: an integrated literature- and knowledge-graph-driven evidence prioritizati,"Journal Article|Research Support, Non-U.S. Gov't"
+42105214,2026-01-25,2026-04-28,93,TSEDTA: a transformer-based neural network with SMILES transformer and ESM2 embe,"Journal Article|Research Support, Non-U.S. Gov't"
+42105210,2026-01-26,2026-04-22,86,Protein language model embeddings improve HIV drug resistance prediction: a comp,Journal Article
+42104120,2025-07-30,2026-04-23,267,dAMN: a genome-scale neural-mechanistic hybrid model to predict bacterial growth,"Journal Article|Research Support, Non-U.S. Gov't"
+42104046,2025-03-17,2026-04-27,406,Utilization of long-read sequencing for the detection of structural rearrangemen,"Journal Article|Research Support, Non-U.S. Gov't"
+42103971,2025-09-24,2026-03-23,180,KG-bench: benchmarking graph neural network algorithms for drug repurposing.,"Journal Article|Research Support, Non-U.S. Gov't"
+42097304,2026-01-24,2026-04-28,94,EMTscore infers divergent EMT pathways from omics data and enables rapid screeni,"Journal Article|Research Support, N.I.H., Extramural"
+42097292,2025-11-27,2026-04-21,145,StrainMake: reproducible hybrid metagenomics with MAG recovery and strain-level ,"Journal Article|Research Support, Non-U.S. Gov't"
+42097287,2026-01-28,2026-04-24,86,Integrating plant phenotypic and genotypic data in the AGENT project: a BrAPI se,"Journal Article|Research Support, Non-U.S. Gov't"
+42095604,2026-02-09,2026-04-28,78,"PyFgsea: a Rust-powered, fgseaMultilevel-aligned GSEA framework with rolling-win","Journal Article|Research Support, Non-U.S. Gov't"
+42087325,2023-10-06,2024-03-19,165,Segzoo: a turnkey system that summarizes genome annotations.,"Journal Article|Research Support, Non-U.S. Gov't"
+42085496,2025-11-21,2026-04-28,158,Learning protein representations with conformational dynamics.,Journal Article
+42085485,2025-10-16,2026-04-20,186,FuFiHLA: a tool for full-field HLA typing from long-read data.,"Journal Article|Research Support, N.I.H., Extramural"
+42085481,2026-01-23,2026-04-28,95,Learning drug synergy through environment-conditioned feature modulation.,"Journal Article|Research Support, Non-U.S. Gov't"
+42085453,2026-01-08,2026-04-21,103,RAREsim2: flexible simulation of rare variant genetic data using real haplotypes,"Journal Article|Research Support, N.I.H., Extramural"
+42083807,2025-07-24,2026-04-28,278,AXOLOTL: an accurate method for detecting aberrant gene expression in rare disea,"Journal Article|Research Support, Non-U.S. Gov't"
+42082430,2025-07-15,2026-03-31,259,A framework to infer de novo exonic variants when parental genotypes are missing,"Journal Article|Research Support, Non-U.S. Gov't|Research Support, N.I.H., Extramural"
+42082398,2025-09-03,2026-04-16,225,REACTOR: REgulon Activity analysis and Comparison Tool for single-cell transcrip,"Journal Article|Research Support, Non-U.S. Gov't"
+42082388,2025-11-13,2026-04-21,159,Cell-o1 : training LLMs to solve single-cell reasoning puzzles with reinforcemen,Journal Article
+42057295,2025-07-23,2026-04-10,261,nf-core/viralmetagenome: A novel pipeline for untargeted viral genome reconstruc,"Journal Article|Research Support, Non-U.S. Gov't"
+42057294,2025-11-05,2026-03-12,127,Metappuccino: large language model-driven reconstruction of sequence read archiv,"Journal Article|Research Support, Non-U.S. Gov't"
+42057285,2025-08-18,2026-04-15,240,MuFaDDG: a sequence-based multiscale feature fusion framework for protein stabil,Journal Article
+42057265,2025-11-24,2026-04-16,143,FUSE: data-driven functional segmentation of DNA methylation data.,"Journal Article|Research Support, Non-U.S. Gov't"
+42048142,2025-11-18,2026-04-20,153,Inferring the qualities of protein-RNA models with graph transformers.,"Journal Article|Research Support, N.I.H., Extramural"
+42048124,2026-02-16,2026-04-21,64,ChASM: a statistically rigorous method for the detection of chromosomal aneuploi,"Journal Article|Research Support, Non-U.S. Gov't"
+42046229,2025-10-14,2026-04-10,178,Duplex-Indel: a Snakemake pipeline for somatic Indel calling in Tn5 transposase-,"Journal Article|Research Support, N.I.H., Extramural"
+42046210,2025-08-26,2026-02-23,181,MS-ConTab: multi-scale contrastive learning of mutation signatures for Pan-Cance,Journal Article
+42036821,2025-08-06,2026-03-25,231,Much ado about nothing: modeling amino acid replacement with predicted protein s,Journal Article
+42036810,2025-06-25,2026-04-17,296,Refining sequence-to-expression modelling with chromatin accessibility.,"Journal Article|Research Support, Non-U.S. Gov't"
+42036805,2026-01-20,2026-04-21,91,GR2ST: spatial transcriptomics prediction based on graph-enhanced multimodal con,"Journal Article|Research Support, Non-U.S. Gov't"
+42032806,2026-01-29,2026-04-17,78,Supervised fine-tuning enhances unsupervised learning from 45 million amino acid,"Journal Article|Research Support, Non-U.S. Gov't"
+42026905,2025-08-27,2026-04-15,231,A cross-attentive multi-task graph learning framework for chemical reaction mode,"Journal Article|Research Support, Non-U.S. Gov't"
+42024618,2025-12-22,2026-04-10,109,treestructure: an R package to detect population structure in phylogenetic trees,"Journal Article|Research Support, Non-U.S. Gov't"
+42024616,2025-04-16,2026-04-10,359,Trajectory-guided dimensionality reduction for multi-sample single-cell RNA-seq ,"Journal Article|Research Support, N.I.H., Extramural"
+42024582,2025-12-13,2026-04-10,118,StrucPTM: a database of structurally validated protein modifications and their c,"Journal Article|Research Support, Non-U.S. Gov't"
+42018742,2025-08-22,2026-04-09,230,Treemble: a graphical tool to generate Newick strings from phylogenetic tree ima,"Journal Article|Research Support, Non-U.S. Gov't"
+42015361,2025-12-05,2026-04-16,132,Spark: sparse hierarchical energy minimization for scalable prediction of RNA ps,"Journal Article|Research Support, Non-U.S. Gov't"
+42011154,2026-01-15,2026-04-10,85,"NAViFluX: a visualization‑centric platform for interactive analysis, refinement ","Journal Article|Research Support, Non-U.S. Gov't"
+41999209,2024-08-07,2026-03-02,572,Reconstructing cell-cell interaction network in single-cell spatial transcriptom,"Journal Article|Research Support, Non-U.S. Gov't"
+41999207,2025-10-18,2026-03-31,164,HySimODE: a hybrid stochastic-deterministic simulation framework for multiscale ,Journal Article
+41992497,2026-01-10,2026-04-10,90,BABAPPAlign: a multiple sequence alignment engine with a learned residue-level s,Journal Article
+41992491,2025-10-16,2026-04-10,176,A large-scale neutral comparison study of survival models on low-dimensional dat,"Journal Article|Comparative Study|Research Support, Non-U.S. Gov't"
+41987573,2025-07-16,2026-03-25,252,From atoms to fragments: a coarse representation for efficient and functional pr,Journal Article
+41987571,2025-06-13,2026-03-20,280,QCatch: a framework for quality control assessment and analysis of single-cell s,"Journal Article|Research Support, N.I.H., Extramural"
+41984820,2026-02-15,2026-03-25,38,Bidirectional Mamba-2 boosts EEG super-resolution via regression and diffusion.,Journal Article
+41981735,2025-11-04,2026-04-09,156,Singletrack: an algorithm for improving memory consumption and performance of ga,"Journal Article|Research Support, Non-U.S. Gov't"
+41981726,2025-10-21,2026-03-31,161,Molecular fingerprints are strong models for peptide function prediction.,"Journal Article|Research Support, Non-U.S. Gov't"
+41967847,2025-10-15,2026-03-12,148,DTH: a nonparametric test for homogeneity of multivariate dispersions.,"Journal Article|Research Support, N.I.H., Extramural"
+41967838,2025-09-28,2026-03-31,184,Accelerated long-read variant calling with Clair3 for whole-genome sequencing.,"Journal Article|Research Support, Non-U.S. Gov't"
+41965069,2025-08-27,2026-03-23,208,Accurate SPARQL generation via in-context learning and schema-based query constr,Journal Article
+41936073,2025-11-11,2026-03-23,132,HybridGNN: a graph neural network approach for human miRNA-disease association p,"Journal Article|Research Support, Non-U.S. Gov't"
+41936071,2025-10-28,2026-03-31,154,HybridMolGen: a unified framework for goal-directed molecular generation via mul,Journal Article
+41934621,2025-05-19,2026-03-25,310,Nested co-expression network analysis identifies compact gene clusters in a blac,"Journal Article|Research Support, Non-U.S. Gov't"
+41934619,2025-12-23,2026-03-25,92,MZSGO: multimodal zero-shot protein function annotation via evolutionary signals,"Journal Article|Research Support, Non-U.S. Gov't"
+41934088,2025-07-21,2026-01-08,171,Identification of high-risk cells in single-cell spatially resolved transcriptom,"Journal Article|Research Support, N.I.H., Extramural"
+41915021,2025-04-19,2026-02-10,297,Local transcriptional covariation produces accurate estimates of cell phenotype.,Journal Article
+41913056,2025-12-10,2026-03-23,103,FALCON2: compression-based metagenomic classification of ancient viruses.,Journal Article
+41883158,2025-12-10,2026-03-13,93,CpGene: a web application for epigenetic signature identification from DNA methy,"Journal Article|Research Support, Non-U.S. Gov't"
+41883150,2025-08-18,2026-03-12,206,NCBoost v2: a classifier for non-coding single-nucleotide variants in Mendelian ,"Journal Article|Research Support, Non-U.S. Gov't"
+41872019,2025-11-26,2026-03-18,112,Diagnosing scientific replicability through probabilistic distinguishability.,"Journal Article|Research Support, N.I.H., Extramural"
+41863347,2025-04-16,2026-03-12,330,MegaPX: fast and space-efficient peptide assignment method using IBF-based multi,"Journal Article|Research Support, Non-U.S. Gov't"
+41863303,2025-07-25,2026-02-23,213,Whole-genome prediction of bacterial pathogenic capacity on novel bacteria using,"Journal Article|Research Support, Non-U.S. Gov't"
+41838407,2025-09-01,2026-02-23,175,Tractor workflow: a scalable Nextflow framework for local ancestry-aware genome-,"Journal Article|Research Support, N.I.H., Extramural"
+41719195,2025-07-07,2026-01-30,207,Secure bioinformatics: privacy-preserving federated analytics using homomorphic ,"Journal Article|Research Support, Non-U.S. Gov't"
+41537237,2025-10-09,2026-01-06,89,A causal inference framework for identifying essential genes to enhance drug syn,"Journal Article|Research Support, Non-U.S. Gov't"
+41530103,2022-11-23,2025-03-28,856,Best practices when benchmarking CATCH for the design of genome enrichment probe,Journal Article
+41984823,2025-12-01,2026-03-31,120,Fast prediction of protein flexibility.,Journal Article
+41984821,2025-12-18,2026-03-17,89,MAISNet: a multi-species integrated graph neural network for acetylcholinesteras,"Journal Article|Research Support, Non-U.S. Gov't"
+41967853,2025-10-17,2026-03-31,165,Harvesting more reads from single-cell combinatorial barcoding data with scarecr,"Journal Article|Research Support, Non-U.S. Gov't"
+41967848,2025-04-09,2026-02-02,299,DrugBLIP: exploring the protein-molecule interaction mechanisms with a multi-tas,"Journal Article|Research Support, Non-U.S. Gov't"
+41967841,2025-12-23,2026-04-02,100,"MDCompress: better, faster compression of molecular dynamics simulation trajecto","Journal Article|Research Support, Non-U.S. Gov't"
+41967836,2025-11-26,2026-03-25,119,CurrentView: a tool for visualization and comparison of nanopore ionic current s,"Journal Article|Research Support, N.I.H., Extramural"
+41965079,2025-12-31,2026-03-31,90,Predicting condition-aware drug-induced transcriptional responses via a latent d,"Journal Article|Research Support, Non-U.S. Gov't"
+41965071,2025-11-12,2026-03-31,139,gMISpy: integration of complex regulatory networks and genome scale metabolic mo,"Journal Article|Research Support, Non-U.S. Gov't"
+41965064,2025-09-19,2026-03-12,174,Splitpea: a Python package for protein-protein interaction network rewiring anal,"Journal Article|Research Support, Non-U.S. Gov't"
+41955426,2026-01-28,2026-03-25,56,NumMolFormer: an explicit functional group number-guided framework for structure,"Journal Article|Research Support, Non-U.S. Gov't"
+41955310,2026-01-07,2026-03-19,71,Sharkmer: repurposing PCR primers for targeted genome assembly using in silico P,Journal Article
+41926752,2025-08-09,2026-03-18,221,Protein FID: improved evaluation of protein structure generative models.,"Journal Article|Research Support, Non-U.S. Gov't"
+41923365,2025-07-21,2026-01-30,193,TaxTriage: an open-source metagenomic sequencing data analysis pipeline enabling,"Journal Article|Research Support, Non-U.S. Gov't"
+41923360,2025-10-29,2026-03-25,147,Umi-pipeline-nf: a modular and scalable workflow for UMI-tagged nanopore amplico,Journal Article
+41923359,2025-11-28,2026-03-25,117,A novel deep learning-driven framework for improving lncRNA comprehensive annota,Journal Article
+41902842,2025-08-21,2026-03-18,209,Enhancing mutation impact prediction in protein-protein interactions through int,"Journal Article|Research Support, Non-U.S. Gov't"
+41902832,2025-09-05,2026-03-17,193,ONEST: a web-based platform for the rapid and robust analysis of protein excited,"Journal Article|Research Support, Non-U.S. Gov't"
+41896197,2025-12-05,2026-03-23,108,DeeDeeExperiment: building an infrastructure for integrating and managing omics ,"Journal Article|Research Support, Non-U.S. Gov't"
+41896196,2025-04-29,2026-01-22,268,Hypergraph representations of single-cell RNA sequencing data for improved cell ,"Journal Article|Research Support, Non-U.S. Gov't"
+41896185,2025-12-16,2026-03-17,91,GlycanGT: a pretrained graph transformer framework for glycan graph representati,Journal Article
+41886347,2025-11-18,2026-03-19,121,DeepLMI: deep feature mining with a globally enhanced graph convolutional networ,"Journal Article|Research Support, Non-U.S. Gov't"
+41886314,2025-11-04,2026-03-13,129,fRagmentomics: an R package for integrating cell-free DNA fragment features with,"Journal Article|Research Support, Non-U.S. Gov't"
+41883144,2025-08-12,2026-03-17,217,GRNFormer: accurate gene regulatory network inference using graph transformer.,"Journal Article|Research Support, Non-U.S. Gov't"
+41883143,2025-08-14,2026-02-23,193,A scalable HPC framework for bioinformatics in resource-limited settings: design,Journal Article
+41883139,2025-11-17,2026-03-19,122,STAR-GO: improving protein function prediction by learning to hierarchically int,"Journal Article|Research Support, Non-U.S. Gov't"
+41883130,2025-11-05,2026-03-17,132,phylobar: an R package for multiresolution compositional barplots in omics studi,"Journal Article|Research Support, N.I.H., Extramural"
+41872014,2025-08-21,2026-03-17,208,Pretraining improves prediction of genomic datasets across species.,"Journal Article|Research Support, N.I.H., Extramural"
+41871930,2025-11-25,2026-03-17,112,AutoGERN: single-cell RNA-seq gene regulatory network inference via explicit lin,"Journal Article|Research Support, Non-U.S. Gov't"
+41871923,2025-09-04,2026-03-17,194,Enzyme association for environmental biotransformation reactions through contras,Journal Article
+41863333,2025-08-14,2026-02-23,193,Structure-preserving multivariate hypothesis testing for mass spectrometry imagi,"Journal Article|Research Support, Non-U.S. Gov't"
+41863324,2025-08-19,2026-03-12,205,Evaluating deep learning based structure prediction methods on antibody-antigen ,Journal Article
+41863296,2025-12-25,2026-03-13,78,SA2E: spatial-aware auto-encoder for cell type deconvolution of spatial transcri,"Journal Article|Research Support, Non-U.S. Gov't"
+41858229,2025-03-27,2026-02-25,335,SpliceHarmonization: an integrated method for identifying RNA splicing events in,Journal Article
+41826803,2025-09-01,2026-03-05,185,ET-Pfam: ensemble transfer learning for protein family prediction.,"Journal Article|Research Support, Non-U.S. Gov't"
+41812046,2025-11-04,2026-02-27,115,mirtronDB 2.0: enhanced database with novel mirtron discoveries.,Journal Article
+41808454,2025-11-17,2026-02-27,102,igv-reports: embedding interactive genomic visualizations in HTML reports to aid,"Journal Article|Research Support, N.I.H., Extramural"
+41808445,2025-08-15,2026-02-27,196,Predicting antibody-antigen affinity with a dual-level representation model.,"Journal Article|Research Support, Non-U.S. Gov't"
+41803074,2025-08-08,2026-02-16,192,VDJ-Insights: simplifying the annotation of genomic immunoglobulin and T cell re,"Journal Article|Research Support, Non-U.S. Gov't"
+41803064,2025-10-13,2026-03-02,140,HXMS: a standardized file format for HX-MS data.,"Journal Article|Research Support, N.I.H., Extramural"
+41872022,2025-11-18,2026-03-02,104,FFC: a scalable FASTA compressor.,Journal Article
+41858073,2025-08-27,2026-01-28,154,UPDhmm: detecting uniparental disomy from NGS trio data.,"Journal Article|Research Support, Non-U.S. Gov't"
+41838411,2025-09-14,2026-02-19,158,HaDeX2: multi-dimensional analysis of hydrogen-deuterium exchange mass spectrome,"Journal Article|Research Support, Non-U.S. Gov't"
+41838401,2025-11-21,2026-02-23,94,Identification of autosomal and sex chromosome aneuploidies using next generatio,"Journal Article|Research Support, Non-U.S. Gov't"
+41826799,2025-08-12,2026-02-23,195,Competing subclones and fitness diversity shape tumor evolution across cancer ty,"Journal Article|Research Support, N.I.H., Extramural"
+41826798,2025-09-08,2026-03-03,176,Finding low-complexity DNA sequences with longdust.,"Journal Article|Research Support, N.I.H., Extramural"
+41826796,2025-07-23,2026-02-25,217,Mixtum: a graphical tool for two-way admixture analysis in population genetics b,"Journal Article|Research Support, Non-U.S. Gov't"
