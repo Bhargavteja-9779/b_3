@@ -15,7 +15,8 @@ from ..validation.estimators import (pearson, cv_estimate, repeated_random_cv, i
 _G = {}   # per-process globals set by init_worker (copy-on-write under fork)
 
 def init_worker(store, ds, cfg):
-    limit_threads(cfg["runtime"].get("threads_per_worker", 1))
+    n = cfg["runtime"].get("threads_per_worker", 1)
+    limit_threads(n)
     _G.update(store=store, ds=ds, cfg=cfg, device=detect_device())
 
 def _fp_factory(model, ctx, y_all):

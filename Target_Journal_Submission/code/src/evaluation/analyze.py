@@ -25,7 +25,7 @@ def add_null_baseline(w):
         for i, r in g.iterrows():
             o = g[g.target_group != r.target_group].realized
             out.append((i, o.mean() if len(o) else np.nan))
-    s = pd.Series(dict(out)); w = w.copy(); w["null"] = s
+    s = pd.Series(dict(out)); w = w.copy(); w["null_mean"] = s
     return w
 
 def cells(w, estimators):
@@ -41,7 +41,7 @@ def analyze(res_dir, cfg):
     res = pathlib.Path(res_dir)
     rows = pd.read_csv(res / "raw_results.csv"); diag = pd.read_csv(res / "diagnostics.csv")
     w = add_null_baseline(to_wide(rows)); w.to_csv(res / "wide_results.csv", index=False)
-    ests = [e for e in CORE + WC + ABL + ["null"] if e in w.columns]
+    ests = [e for e in CORE + WC + ABL + ["null_mean"] if e in w.columns]
     C = cells(w, ests); C.to_csv(res / "cells.csv", index=False)
     M, S = {}, {}
     nb = cfg["stats"]["bootstrap"]
@@ -59,7 +59,7 @@ def analyze(res_dir, cfg):
             tab.append(r)
     T = pd.DataFrame(tab); T.to_csv(res / "estimator_error_table.csv", index=False); M["estimator_errors"] = tab
     # ---- Exp 2: primary paired comparisons (GBLUP) ----
-    prim, base = cfg["stats"]["primary_estimator"], cfg["stats"]["primary_baselines"] + ["null"]
+    prim, base = cfg["stats"]["primary_estimator"], cfg["stats"]["primary_baselines"] + ["null_mean"]
     pairs, pv = [], []
     g0 = C[C.model == "gblup"]
     for d, g in g0.groupby("dataset"):

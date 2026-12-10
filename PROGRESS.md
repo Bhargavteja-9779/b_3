@@ -32,3 +32,13 @@ Blocked (403/418): sciencedirect, academic.oup.com, ieeexplore, scimago, doaj. J
 - NEXT: Phase 5-8 (RQs, experimental design doc, leakage audit), then build code at Target_Journal_Submission/code/ (config, src/, run_all.py quick/full).
 - [2026-12-10] Phases 3-8 DONE: supplementary/{literature_matrix.csv, gap_and_novelty.md, experiment_design.md(pre-registered, leakage audit), references_verified.json (44 refs verified via Crossref/OpenAlex; build with code/scripts/build_refs.py)}.
 - NEXT: BUILD CODE in Target_Journal_Submission/code (see experiment_design.md for exact spec). Order: utils/config -> data download+loaders -> preprocessing (G via pool-freq centering using S=MM' trick) -> models (gblup HE in-fold) -> estimators (rcv,ccv,gcv,iwcv,cd_theory,knndm,null) -> scenario runner (cache per scenario) -> stats -> figures/tables -> run_all.py quick/full. Benchmark fit speed before fixing replicates R.
+
+## 2026-12-10 — code package built, quick run verified, FULL RUN LAUNCHED
+- Code committed (b9a1d0d). pytest: 8 passed (kernel, HE/REML, CD-theory simulation, folds, group folds, leakage invariance).
+- `run_all.py --mode quick` ran end-to-end (676 rows). First quick run took 1905 s because BLAS/torch threads were oversubscribed in forked workers
+  -> fixed with threadpoolctl + torch.set_num_threads in `limit_threads` (1 thread per worker; single-scenario timing: GBLUP 7.5 s, +LightGBM ~88 s, +MLP ~68 s).
+- Null baseline renamed `null_mean` (pandas parses the string "null" as NaN).
+- FULL run launched in background: `python run_all.py --mode full` (4 workers; est. ~70 min; log results/experiment_logs/study.log; per-scenario cache => resumable:
+  just re-run the same command after a restart).
+- Full-mode size: soynam 240 scenarios x 5 traits (1200 usable), rice 20 x 32 (618), wheat 18 x 4 (72); secondary models on 40/15/12 scenario-traits.
+- NEXT (while it runs): src/visualization/figures.py, src/evaluation/tables.py, README/requirements/environment.yml; then analysis re-run (`--skip-run`), manuscript, 10 review rounds.

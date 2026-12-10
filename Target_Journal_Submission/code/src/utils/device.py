@@ -25,6 +25,16 @@ def hardware_report():
     return info
 
 def limit_threads(n=1):
-    """Avoid BLAS oversubscription inside worker processes."""
+    """Avoid BLAS/OpenMP oversubscription inside worker processes.
+    Environment variables only act before numpy/torch are first imported, so the already-loaded libraries are also limited at run time."""
     for v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "NUMEXPR_NUM_THREADS"):
         os.environ[v] = str(n)
+    try:
+        from threadpoolctl import threadpool_limits
+        threadpool_limits(limits=n)
+    except Exception:
+        pass
+    try:
+        import torch; torch.set_num_threads(n)
+    except Exception:
+        pass
