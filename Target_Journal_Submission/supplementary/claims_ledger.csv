@@ -28,7 +28,7 @@ dsum.wheat.n_markers_used,1210.0,"1,210",tokens_dataset.json
 lam.soynam.n,60.0,60,lambda_sensitivity.csv
 lam.rice.n,40.0,40,lambda_sensitivity.csv
 lam.wheat.n,24.0,24,lambda_sensitivity.csv
-design.n_deviations,11.0,11,supplementary/experiment_design.md
+design.n_deviations,16.0,16,supplementary/experiment_design.md
 n.scenarios,278.0,278,scenarios.csv
 n.scenarios.soynam,240.0,240,scenarios.csv
 n.scenarios.rice,20.0,20,scenarios.csv
@@ -351,4 +351,4 @@ n.cell_groups.wheat,6.0,6,cells.csv
 cc.max_deff|1,13.24802026979076,13.2,cluster_check.csv
 err.wheat.rkhs.rcv.n,12.0,12,estimator_error_table.csv
 err.soynam.rkhs.rcv.n,40.0,40,estimator_error_table.csv
-design.n_deviations,11.0,11,supplementary/experiment_design.md
+design.n_deviations,16.0,16,supplementary/experiment_design.md

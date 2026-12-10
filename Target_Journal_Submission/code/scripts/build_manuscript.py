@@ -236,7 +236,7 @@ def build(mode, out_dir):
                 elif line.startswith("- "): M.bullet(line[2:])
                 else: M.para(line, align="justify")
     M.h("References", 1); M.references(C.reference_list())
-    out_dir.mkdir(parents=True, exist_ok=True); docx = out_dir / "Final_Manuscript.docx"; M.save(docx)
+    out_dir.mkdir(parents=True, exist_ok=True); docx = out_dir / "Final_Manuscript.docx"; M.save(docx, title=front["title"])
     led = pd.DataFrame(T.ledger); (SUB / "supplementary").mkdir(exist_ok=True); led.to_csv(SUB / "supplementary/claims_ledger.csv", index=False)
     print(f"saved {docx}; {len(led)} token substitutions; {len(C.used)} references cited")
     return docx

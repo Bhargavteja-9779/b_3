@@ -94,4 +94,8 @@ class Manuscript:
         for r in refs:
             p = self.doc.add_paragraph(); add_runs(p, r, 10); p.paragraph_format.left_indent = Cm(0.8); p.paragraph_format.first_line_indent = Cm(-0.8); p.paragraph_format.space_after = Pt(3)
     def page_break(self): self.doc.add_page_break()
-    def save(self, path): self.doc.save(str(path))
+    def save(self, path, title=""):
+        cp = self.doc.core_properties
+        cp.author = "[authors to be completed]"; cp.last_modified_by = ""; cp.comments = ""
+        if title: cp.title = title
+        self.doc.save(str(path))
