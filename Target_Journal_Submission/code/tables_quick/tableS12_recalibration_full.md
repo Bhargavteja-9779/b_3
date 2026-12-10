@@ -25,7 +25,7 @@
 | Rice diversity | Cluster CV | raw | 8 | -0.183 | 0.183 | 0.169 | 0.196 |
 | SoyNAM | Cluster CV | raw | 24 | -0.043 | 0.155 | 0.091 | 0.23 |
 | CIMMYT wheat | Cluster CV | raw | 8 | -0.095 | 0.1 | 0.059 | 0.141 |
-| SoyNAM | Cluster CV | offset | 24 | -0.0 | 0.149 | 0.087 | 0.229 |
+| SoyNAM | Cluster CV | offset | 24 | 0.0 | 0.149 | 0.087 | 0.229 |
 | Rice diversity | Cluster CV | offset_lodo | 8 | -0.127 | 0.144 | 0.123 | 0.166 |
 | SoyNAM | Cluster CV | offset_lodo | 24 | 0.095 | 0.143 | 0.095 | 0.218 |
 | CIMMYT wheat | Cluster CV | offset_lodo | 8 | -0.016 | 0.061 | 0.059 | 0.063 |
@@ -47,13 +47,13 @@
 | Rice diversity | CD/PEV theory | raw | 8 | -0.098 | 0.1 | 0.084 | 0.117 |
 | SoyNAM | CD/PEV theory | raw | 24 | 0.271 | 0.271 | 0.203 | 0.369 |
 | CIMMYT wheat | CD/PEV theory | raw | 8 | 0.24 | 0.24 | 0.222 | 0.257 |
-| SoyNAM | CD/PEV theory | offset | 24 | -0.0 | 0.177 | 0.11 | 0.277 |
+| SoyNAM | CD/PEV theory | offset | 24 | 0.0 | 0.177 | 0.11 | 0.277 |
 | Rice diversity | CD/PEV theory | offset_lodo | 8 | -0.361 | 0.361 | 0.347 | 0.375 |
 | SoyNAM | CD/PEV theory | offset_lodo | 24 | 0.2 | 0.205 | 0.138 | 0.303 |
 | CIMMYT wheat | CD/PEV theory | offset_lodo | 8 | 0.061 | 0.104 | 0.092 | 0.116 |
-| SoyNAM | CD/PEV theory | linear | 24 | -0.006 | 0.176 | 0.106 | 0.267 |
+| SoyNAM | CD/PEV theory | linear | 24 | -0.007 | 0.176 | 0.105 | 0.267 |
 | Rice diversity | CD/PEV theory | linear_lodo | 8 | -0.387 | 0.387 | 0.368 | 0.406 |
-| SoyNAM | CD/PEV theory | linear_lodo | 24 | -0.108 | 0.259 | 0.197 | 0.341 |
+| SoyNAM | CD/PEV theory | linear_lodo | 24 | -0.109 | 0.259 | 0.197 | 0.341 |
 | CIMMYT wheat | CD/PEV theory | linear_lodo | 8 | 0.15 | 0.15 | 0.128 | 0.173 |
 | Rice diversity | kNNDM-CV (proposed) | raw | 8 | -0.042 | 0.159 | 0.147 | 0.171 |
 | SoyNAM | kNNDM-CV (proposed) | raw | 24 | 0.052 | 0.194 | 0.134 | 0.266 |
@@ -69,7 +69,7 @@
 | Rice diversity | Relatedness ladder (RLI) | raw | 8 | -0.111 | 0.304 | 0.221 | 0.386 |
 | SoyNAM | Relatedness ladder (RLI) | raw | 24 | 0.086 | 0.191 | 0.101 | 0.329 |
 | CIMMYT wheat | Relatedness ladder (RLI) | raw | 8 | 0.093 | 0.096 | 0.078 | 0.115 |
-| SoyNAM | Relatedness ladder (RLI) | offset | 24 | 0.0 | 0.209 | 0.122 | 0.332 |
+| SoyNAM | Relatedness ladder (RLI) | offset | 24 | -0.0 | 0.209 | 0.122 | 0.332 |
 | Rice diversity | Relatedness ladder (RLI) | offset_lodo | 8 | -0.199 | 0.348 | 0.221 | 0.474 |
 | SoyNAM | Relatedness ladder (RLI) | offset_lodo | 24 | 0.095 | 0.193 | 0.102 | 0.331 |
 | CIMMYT wheat | Relatedness ladder (RLI) | offset_lodo | 8 | 0.056 | 0.078 | 0.055 | 0.102 |

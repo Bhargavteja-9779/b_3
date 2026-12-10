@@ -101,7 +101,7 @@ def load_rice(raw):
     sub = gp.set_index("NSFTV.ID")["Sub-population"]
     groups = np.array([sub.get(i, "NA") for i in nsftv])
     Y = ph.reindex(nsftv); Y.index = nsftv.astype(str)
-    drop_cols = [c for c in Y.columns if Y[c].notna().sum() < 250 or Y[c].nunique() < 10]   # continuous traits only (pre-registered, deviation #1)
+    drop_cols = [c for c in Y.columns if Y[c].notna().sum() < 250 or Y[c].nunique() < 10]   # continuous traits only (pre-specified, deviation #1)
     meta = {"description": "Rice Diversity Panel 1 (413 accessions, 44K SNP array)", "source": "ricediversity.org 44kgwas", "traits_dropped_lt250": drop_cols}
     return Dataset("rice", M, nsftv.astype(str), Y.drop(columns=drop_cols), groups, meta)
 

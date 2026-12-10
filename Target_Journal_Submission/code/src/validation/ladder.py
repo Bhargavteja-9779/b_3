@@ -1,4 +1,4 @@
-"""Relatedness-ladder interpolation (RLI), Addendum A / N1 of the pre-registered design.
+"""Relatedness-ladder interpolation (RLI), Addendum A / N1 of the pre-specified design.
 Idea: CV designs differ in how close validation lines are to their training lines. Running a *ladder* of target-independent designs gives
 pairs (u, r): mean nearest-neighbour genomic distance of the validation lines to the training part, and the CV accuracy. The deployment
 accuracy is read off the fitted accuracy-vs-distance relation at the target's mean nearest-neighbour distance u_T (genotypes only).

@@ -1,4 +1,4 @@
-"""Group-level re-test of the 15 pre-registered comparisons (exploratory; added after review round 1).
+"""Group-level re-test of the 15 pre-specified comparisons (exploratory; added after review round 1).
 
 Cells that share a target group are not independent. For each primary comparison (kNNDM-CV versus a baseline, GBLUP) this module
 estimates the intra-class correlation (ICC(1)) of the paired absolute-error differences within target groups, the resulting design effect and
@@ -44,6 +44,6 @@ def write_cluster_check(cfg):
                              min_attainable_p=float(2 / 2 ** len(gm)) if len(gm) <= 16 else 0.0))
     if not rows: return None
     R = pd.DataFrame(rows); R["p_cell_holm"] = holm_adjust(R.p_cell); R["p_group_holm"] = holm_adjust(R.p_group_signflip)
-    R["supported_cell"] = (R.p_cell_holm < 0.05) & ((1 - R.mae_knndm / R.mae_base) > 0.0)   # direction only; the pre-registered rule is in paired_tests.csv
+    R["supported_cell"] = (R.p_cell_holm < 0.05) & ((1 - R.mae_knndm / R.mae_base) > 0.0)   # direction only; the pre-specified rule is in paired_tests.csv
     R["group_level_significant"] = (R.p_group_holm < 0.05) & (R.mae_knndm < R.mae_base)
     R.to_csv(res / "cluster_check.csv", index=False); return R

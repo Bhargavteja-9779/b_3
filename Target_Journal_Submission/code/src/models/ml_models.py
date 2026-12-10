@@ -1,4 +1,4 @@
-"""Non-linear learners on raw marker dosages with FIXED, pre-registered hyper-parameters (no tuning on validation data)."""
+"""Non-linear learners on raw marker dosages with FIXED, pre-specified hyper-parameters (no tuning on validation data)."""
 import numpy as np
 
 class LightGBMModel:

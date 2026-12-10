@@ -21,6 +21,21 @@ Device detection (`src/utils/device.py`) covers CPU, CUDA and Apple MPS; the ker
 Each worker process is limited to one BLAS/OpenMP thread; `runtime.workers` in `config/default.yaml` sets the number of processes (default 4).
 The reported results were produced on 4 CPU cores, 15 GB RAM, no GPU (see `results/experiment_logs/study.log` for the exact hardware record and timings).
 
+Measured wall-clock times on that machine (4 cores, one BLAS thread per worker, 4 worker processes):
+
+| Stage | Time |
+|---|---|
+| `--mode quick` (clean clone, data download excluded; two independent runs) | 433 s and 455 s |
+| `--mode full`, main study (278 scenarios, 26,437 result rows) | about 76 min (`results/experiment_logs/study.log`) |
+| `--mode full`, post-run (ladder, sensitivity, cluster/lambda checks, figures, tables) | about 19 min (`post_stdout.log`: 1,120 s) |
+| Timing benchmark `--cost` (kNNDM fold search at a pool of 1,000 lines / random 5-fold CV / CD-PEV) | 0.30 s / 0.11 s / 0.31 s |
+
+## Reproducibility statement (checked, see `REVIEW/review_05.md`)
+* Two independent clean-clone runs of `python run_all.py --mode quick` produced bit-identical `raw_results.csv` (676 rows, maximum absolute difference 0).
+* Three full-run scenarios (SoyNAM, rice, wheat; 592 stored GBLUP values) were recomputed from scratch in a fresh process with the cache disabled and matched the stored values exactly (maximum absolute difference 0).
+* The values depend on the pinned library versions (`requirements.txt`) and on one BLAS thread per worker; a different BLAS or a different number of threads can change the last digits of floating-point results, which is why the checks above are exact only on the same environment.
+* `results/experiment_logs/full_stdout.log` ends with a `KeyError` traceback: the first invocation of the full run finished all scenarios and then failed in the analysis stage; the analysis code was fixed and the analysis, ladder, sensitivity, figures and tables were re-run from the cached scenario results (`post_stdout.log`). No scenario result was recomputed (deviation 14 in `supplementary/experiment_design.md`).
+
 ## Resuming after an interruption
 Every (scenario) result is written to `results/scenario_cache/<hash>.json` as soon as it is finished. Re-running the same command resumes from the cache; set `runtime.overwrite: true` to recompute.
 Seeds are derived from one master seed (`seed.master` in the config; declared before any run) through SHA-256 of (dataset, target group, condition, replicate), so a re-run reproduces the same pools, folds and model seeds.
@@ -34,7 +49,8 @@ Seeds are derived from one master seed (`seed.master` in the config; declared be
 | `src/models` | GBLUP/kernel ridge (Haseman–Elston and REML variance components), LightGBM, MLP |
 | `src/validation` | fold constructors (random, cluster, group, genomic kNNDM) and the estimators (CV, importance-weighted CV, CD/PEV theory) |
 | `src/training` | scenario runner, pipeline, post-hoc sensitivity analyses |
-| `src/evaluation`, `src/statistics` | metrics, paired tests (Wilcoxon, Holm, cluster bootstrap), tables, dataset descriptors |
+| `src/validation/ladder.py`, `src/training/ladder_run.py` | relatedness-ladder interpolation (RLI) estimators |
+| `src/evaluation`, `src/statistics` | metrics, paired tests (Wilcoxon, Holm, cluster bootstrap), recalibration, group-conformal intervals, decision metrics, tables, dataset descriptors; `cluster_check.py` (group-level re-test, design effect) and `lambda_check.py` (ridge-penalty sensitivity) were added after review rounds 1 and 2 |
 | `src/visualization` | figures (300 dpi PNG + vector PDF, 85/180 mm widths) |
 | `experiments/exp_cost.py` | timing benchmark (Experiment 8) |
 | `tests/` | unit tests: kernel identity, variance-component recovery, CD theory vs. simulation, fold properties, **no-leakage invariance**, statistics |

@@ -1,4 +1,4 @@
-| Dataset | Baseline | Cells | Groups | MAE kNNDM | MAE baseline | Rel. MAE reduction | 95% CI | Rel. reduction of median |error| | Wilcoxon p | Holm p (Wilcoxon) | Holm p (bootstrap) | Rank-biserial r | Supported (pre-registered) | Supported (strict) | Holm p (group-level Wilcoxon) | Supported (group-level) |
+| Dataset | Baseline | Cells | Groups | MAE kNNDM | MAE baseline | Rel. MAE reduction | 95% CI | Rel. reduction of median |error| | Wilcoxon p | Holm p (Wilcoxon) | Holm p (bootstrap) | Rank-biserial r | Supported (pre-specified) | Supported (strict) | Holm p (group-level Wilcoxon) | Supported (group-level) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Rice diversity | Random CV | 314 | 5 | 0.227 | 0.3109 | 0.27 | [0.06, 0.41] | 0.2794 | <0.001 | <0.001 | 0.002 | 0.4335 | True | True | 0.562 | False |
 | Rice diversity | Cluster CV | 314 | 5 | 0.227 | 0.2506 | 0.0943 | [-0.10, 0.32] | 0.1002 | 0.065 | 0.261 | 1.000 | 0.1343 | False | False | 1.000 | False |

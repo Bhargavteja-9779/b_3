@@ -7,3 +7,21 @@
 2026-12-10 06:10:39,978 INFO ladder: wheat: 599 lines, 1210/1279 markers kept after call-rate/MAF filter
 2026-12-10 06:10:39,990 INFO ladder: wheat: ladder on 4 scenarios x 2 traits
 2026-12-10 06:10:41,507 INFO ladder: wheat: 4/4 (2s)
+2026-12-10 15:10:27,210 INFO ladder: soynam: 5544 lines, 4287/4611 markers kept after call-rate/MAF filter
+2026-12-10 15:10:28,400 INFO ladder: soynam: ladder on 12 scenarios x 2 traits
+2026-12-10 15:10:28,581 INFO ladder: soynam: 12/12 (0s)
+2026-12-10 15:10:43,332 INFO ladder: rice: 413 lines, 29564/36901 markers kept after call-rate/MAF filter
+2026-12-10 15:10:43,990 INFO ladder: rice: ladder on 4 scenarios x 2 traits
+2026-12-10 15:10:44,201 INFO ladder: rice: 4/4 (0s)
+2026-12-10 15:10:44,326 INFO ladder: wheat: 599 lines, 1210/1279 markers kept after call-rate/MAF filter
+2026-12-10 15:10:44,355 INFO ladder: wheat: ladder on 4 scenarios x 2 traits
+2026-12-10 15:10:44,550 INFO ladder: wheat: 4/4 (0s)
+2026-12-10 15:21:48,257 INFO ladder: soynam: 5544 lines, 4287/4611 markers kept after call-rate/MAF filter
+2026-12-10 15:21:49,084 INFO ladder: soynam: ladder on 12 scenarios x 2 traits
+2026-12-10 15:22:05,487 INFO ladder: soynam: 12/12 (16s)
+2026-12-10 15:22:20,342 INFO ladder: rice: 413 lines, 29564/36901 markers kept after call-rate/MAF filter
+2026-12-10 15:22:20,571 INFO ladder: rice: ladder on 4 scenarios x 2 traits
+2026-12-10 15:22:21,298 INFO ladder: rice: 4/4 (1s)
+2026-12-10 15:22:21,391 INFO ladder: wheat: 599 lines, 1210/1279 markers kept after call-rate/MAF filter
+2026-12-10 15:22:21,401 INFO ladder: wheat: ladder on 4 scenarios x 2 traits
+2026-12-10 15:22:22,135 INFO ladder: wheat: 4/4 (1s)

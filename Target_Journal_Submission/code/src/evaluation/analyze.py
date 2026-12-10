@@ -75,14 +75,14 @@ def analyze(res_dir, cfg):
             sub = g.dropna(subset=["err_" + prim, "err_" + b])
             r = paired_abs_error_test(sub["err_" + prim], sub["err_" + b], sub.target_group, nb, seed=7)
             r.update(dataset=d, proposed=prim, baseline=b); pairs.append(r); pv.append(r["wilcoxon_p"])
-    # Holm correction within the PRE-REGISTERED primary family (3 datasets x 5 baselines); comparisons with the null baseline are a separate exploratory family.
+    # Holm correction within the PRE-SPECIFIED primary family (3 datasets x 5 baselines); comparisons with the null baseline are a separate exploratory family.
     for fam, sel in (("primary", [i for i, r in enumerate(pairs) if r["baseline"] != "null_mean"]), ("null", [i for i, r in enumerate(pairs) if r["baseline"] == "null_mean"])):
         ok = [i for i in sel if not np.isnan(pairs[i]["wilcoxon_p"])]
         if not ok: continue
         adj = holm([pairs[i]["wilcoxon_p"] for i in ok]); adjb = holm([pairs[i]["boot_p"] for i in ok])
         for j, i in enumerate(ok):
             r = pairs[i]; r["family"] = fam; r["wilcoxon_p_holm"] = float(adj[j]); r["boot_p_holm"] = float(adjb[j])
-            # pre-registered rule: Holm-adjusted Wilcoxon p < alpha AND >= 10 % reduction of the MEDIAN |error|; 'supported_strict' additionally needs the cluster-bootstrap test
+            # pre-specified rule: Holm-adjusted Wilcoxon p < alpha AND >= 10 % reduction of the MEDIAN |error|; 'supported_strict' additionally needs the cluster-bootstrap test
             r["supported"] = bool(r["wilcoxon_p_holm"] < cfg["stats"]["alpha"] and r["med_rel_reduction"] >= cfg["stats"]["min_rel_reduction"])
             r["supported_strict"] = bool(r["supported"] and r["boot_p_holm"] < cfg["stats"]["alpha"] and r["rel_reduction"] >= cfg["stats"]["min_rel_reduction"])
     # Addendum A / N1: ladder estimators vs the six comparators, separate Holm family (exploratory-secondary)
@@ -123,7 +123,7 @@ def analyze(res_dir, cfg):
             x = sub["err_" + e].to_numpy()
             wp = float(wilcoxon(x).pvalue) if np.any(x != 0) else np.nan
             h1.append(dict(dataset=d, estimator=e, mean_signed_error=pt, median_signed_error=float(np.median(x)), frac_optimistic=float((x > 0).mean()), ci_lo=lo, ci_hi=hi, boot_p=p, wilcoxon_p=wp, n=int(len(sub))))
-    # H1 (pre-registered): median signed error of RANDOM CV > 0; Holm across the 3 datasets
+    # H1 (pre-specified): median signed error of RANDOM CV > 0; Holm across the 3 datasets
     rc = [i for i, r in enumerate(h1) if r["estimator"] == "rcv" and not np.isnan(r["wilcoxon_p"])]
     for j, a in zip(rc, holm([h1[i]["wilcoxon_p"] for i in rc]) if rc else []): h1[j]["wilcoxon_p_holm_h1"] = float(a)
     S["signed_error_vs_zero"] = h1; pd.DataFrame(h1).to_csv(res / "signed_error_tests.csv", index=False)

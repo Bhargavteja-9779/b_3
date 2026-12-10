@@ -1269,5 +1269,57 @@
   "first_author_matches": true,
   "year_matches": true,
   "abstract": "Reliable estimation of predictive performance is essential for spatial environmental modeling... We introduce a deployment-oriented validation framework based on weighted CV ... importance-weighted cross-validation (IWCV) and a calibration-based approach, Target-Weighted Cross-Validation (TWCV), which uses spatially meaningful task descriptors such as environmental covariates and prediction distance. (abstract truncated; read via OpenAlex 2026-12-10; record not in Crossref)"
+ },
+ "scutari2016": {
+  "key": "scutari2016",
+  "query_doi": "10.1371/journal.pgen.1006288",
+  "query_title": null,
+  "crossref_ok": true,
+  "doi": "10.1371/journal.pgen.1006288",
+  "title": "Using Genetic Distance to Infer the Accuracy of Genomic Prediction",
+  "authors": [
+   "Scutari, Marco",
+   "Mackay, Ian",
+   "Balding, David"
+  ],
+  "year": 2016,
+  "venue": "PLOS Genetics",
+  "type": "journal-article",
+  "volume": "12",
+  "issue": "9",
+  "pages": "e1006288",
+  "first_author_matches": true,
+  "year_matches": true,
+  "abstract": "(Crossref record has no abstract; text read from the arXiv version arXiv:1509.00415v4 of the same paper) The prediction of phenotypic traits using high-density genomic data has many applications ... In this paper we propose an approach based on clustering and resampling to investigate the effect of increasing genetic distance between training and target populations when predicting quantitative traits. ... We find that the correlation between true and predicted values decays approximately linearly with respect to either FST or mean kinship between the training and the target populations. We illustrate this relationship using simulations and a collection of data sets from mice, wheat and human genetics.",
+  "citation_year": 2016
+ },
+ "werner2020": {
+  "key": "werner2020",
+  "query_doi": "10.3389/fpls.2020.592977",
+  "query_title": null,
+  "crossref_ok": true,
+  "doi": "10.3389/fpls.2020.592977",
+  "title": "How Population Structure Impacts Genomic Selection Accuracy in Cross-Validation: Implications for Practical Breeding",
+  "authors": [
+   "Werner, Christian R.",
+   "Gaynor, R. Chris",
+   "Gorjanc, Gregor",
+   "Hickey, John M.",
+   "Kox, Tobias",
+   "Abbadi, Amine",
+   "Leckband, Gunhild",
+   "Snowdon, Rod J.",
+   "Stahl, Andreas"
+  ],
+  "year": 2020,
+  "venue": "Frontiers in Plant Science",
+  "type": "journal-article",
+  "volume": "11",
+  "issue": null,
+  "pages": "592977",
+  "first_author_matches": true,
+  "year_matches": true,
+  "abstract": "Over the last two decades, the application of genomic selection has been extensively studied in various crop species, and it has become a common practice to report prediction accuracies using cross validation. However, genomic prediction accuracies obtained from random cross validation can be strongly inflated due to population or family structure, a characteristic shared by many breeding populations. An understanding of the effect of population and family structure on prediction accuracy is essential for the successful application of genomic selection in plant breeding programs. The objective of this study was to make this effect and its implications for practical breeding programs comprehensible for breeders and scientists with a limited background in quantitative genetics and genomic selection theory. We, therefore, compared genomic prediction accuracies obtained from different random cross validation approaches and within-family prediction in three different prediction scenarios. We used a highly structured population of 940\n                    Brassica napus\n                    hybrids coming from 46 testcross families and two subpopulations. Our demonstrations show how genomic prediction accuracies obtained from among-family predictions in random cross validation and within-family predictions capture different measures of prediction accuracy. While among-family prediction accuracy measures prediction accuracy of both the parent average component and the Mendelian sampling term, within-family prediction only measures how accurately the Mendelian sampling term can be predicted. With this paper we aim to foster a critical approach to different measures of genomic prediction accuracy and a careful analysis of values observed in genomic selection experiments and reported in literature.",
+  "citation_year": 2020
  }
 }

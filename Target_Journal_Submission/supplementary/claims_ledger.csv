@@ -1,10 +1,8 @@
 token,raw,rendered,source
 n.scenarios,278.0,278,scenarios.csv
-n.cells.gblup,954.0,954,cells.csv
 se.soynam.rcv.mean_signed_error|s2,0.27150343484788947,+0.27,signed_error_tests.csv
 se.rice.rcv.mean_signed_error|s2,0.2842576197291213,+0.28,signed_error_tests.csv
 se.wheat.rcv.mean_signed_error|s2,0.18570768868389248,+0.19,signed_error_tests.csv
-err.soynam.gblup.cd_theory.bias|s2,0.36661159896434453,+0.37,estimator_error_table.csv
 err.soynam.gblup.knndm.mae|3,0.16266618429159996,0.163,estimator_error_table.csv
 err.soynam.gblup.rcv.mae|3,0.27391357218905,0.274,estimator_error_table.csv
 err.soynam.gblup.gcv.mae|3,0.09916020422788137,0.099,estimator_error_table.csv
@@ -15,6 +13,8 @@ pcount.group_signflip,3.0,3,cluster_check.csv
 recal.soynam.rcv.raw.mae|3,0.27391357218905,0.274,recalibration_table.csv
 recal.soynam.rcv.offset.mae|3,0.15034664478348891,0.150,recalibration_table.csv
 cf.soynam.knndm.raw.logo.mean_width|2,0.7499783488269298,0.75,conformal_table.csv
+dec.soynam.rcv.0.5.fgr|pct,0.984,98%,decision_table.csv
+dec.soynam.knndm.0.5.fgr|pct,0.4693333333333333,47%,decision_table.csv
 dsum.soynam.n_lines,5544.0,"5,544",tokens_dataset.json
 dsum.soynam.n_groups_all,40.0,40,tokens_dataset.json
 dsum.soynam.n_markers_raw,4611.0,"4,611",tokens_dataset.json

@@ -40,8 +40,8 @@ def paired_abs_error_test(err_a, err_b, clusters, n_boot=10000, seed=0):
     out["rank_biserial"] = rank_biserial(d); out["median_delta"] = float(np.median(d))
     out["rel_reduction"] = float((b.mean() - a.mean()) / b.mean()) if b.mean() > 0 else np.nan       # on MAE (mean |error|)
     out["median_abs_err_a"], out["median_abs_err_b"] = float(np.median(a)), float(np.median(b))
-    out["med_rel_reduction"] = float((np.median(b) - np.median(a)) / np.median(b)) if np.median(b) > 0 else np.nan   # pre-registered effect-size criterion
-    # robustness (exploratory, NOT pre-registered): average the paired differences within each target group first, then Wilcoxon over groups (n = number of groups)
+    out["med_rel_reduction"] = float((np.median(b) - np.median(a)) / np.median(b)) if np.median(b) > 0 else np.nan   # pre-specified effect-size criterion
+    # robustness (exploratory, NOT pre-specified): average the paired differences within each target group first, then Wilcoxon over groups (n = number of groups)
     gm = np.array([d[cl == c].mean() for c in np.unique(cl)])
     out["n_groups_tested"] = int(len(gm)); out["wilcoxon_p_group"] = float(wilcoxon(gm, zero_method="wilcox").pvalue) if len(gm) >= 5 and np.any(gm != 0) else np.nan
     out["rank_biserial_group"] = rank_biserial(gm)

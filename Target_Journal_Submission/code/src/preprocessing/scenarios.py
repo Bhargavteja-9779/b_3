@@ -1,6 +1,6 @@
 """Deployment-scenario construction. A scenario fixes (dataset, target group, pool condition, replicate); traits are
 evaluated within it. Pools are drawn with a seed derived from (master seed, dataset, target, condition, replicate) so draws are
-reproducible and independent of the trait. Exclusion rules (pre-registered) are applied per trait in `usable_for_trait`."""
+reproducible and independent of the trait. Exclusion rules (pre-specified) are applied per trait in `usable_for_trait`."""
 from dataclasses import dataclass
 import numpy as np
 from ..utils.seed import rng_for
