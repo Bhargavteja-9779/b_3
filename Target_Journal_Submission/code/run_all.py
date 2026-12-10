@@ -12,11 +12,15 @@ from src.evaluation.analyze import analyze
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--mode", choices=["quick", "full"], default="quick")
     ap.add_argument("--skip-run", action="store_true", help="only re-run analysis/figures/tables from cached results")
+    ap.add_argument("--skip-ladder", action="store_true", help="skip the relatedness-ladder run (Addendum A / N1)")
     ap.add_argument("--skip-sensitivity", action="store_true", help="skip the Exp-6 robustness analyses (k=10, REML, SoyNAM environment-effect re-estimation)")
     ap.add_argument("--cost", action="store_true", help="also run the Exp-8 timing benchmark (run on an otherwise idle machine)")
     a = ap.parse_args(); cfg = load_config(a.mode); set_global_seed(cfg["seed"]["master"]); t0 = time.time()
     res = ROOT / cfg["paths"]["results"]
     if not a.skip_run: run_study(cfg)
+    if not a.skip_ladder:
+        from src.training.ladder_run import run_ladder
+        run_ladder(cfg)                                    # cached per scenario; writes ladder_raw.csv / ladder_estimates.csv used by the analysis
     analyze(res, cfg)
     if not a.skip_sensitivity and cfg.get("sensitivity"):
         from src.training.sensitivity import run_sensitivity, summarize_sensitivity
