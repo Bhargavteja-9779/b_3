@@ -27,10 +27,12 @@ Every number in the prose must come from a `{{token}}` (see claims_ledger.csv). 
 
 All design constants match: True
 
-Hard-coded numeric strings in prose: 71
+Hard-coded numeric strings in prose: 163
 
 | file | number | context |
 |---|---|---|
+| 01_abstract.md | 90 | …ut its MAE (⟦tok⟧ to ⟦tok⟧). Group-conformal 90% intervals had nominal coverage bu… |
+| 01_abstract.md | 0.5 | …⟧ for kNNDM-CV in SoyNAM); at a threshold of 0.5 the SoyNAM false-go rate was ⟦tok⟧… |
 | 02_introduction.md | 1 | …# 1 Introduction… |
 | 03_methods.md | 2 | …# 2 Materials and methods… |
 | 03_methods.md | 2.1 | …## 2.1 Datasets All datasets are public a… |
@@ -69,14 +71,18 @@ Hard-coded numeric strings in prose: 71
 | 03_methods.md | 4 | …oratory (Supplementary design log, deviation 4).… |
 | 03_methods.md | 2.6 | …## 2.6 Relatedness-gap diagnostic For eve… |
 | 03_methods.md | 2.7 | …## 2.7 Endpoints and statistics The unit … |
-| 03_methods.md | 15 | …errors with Holm correction ⟦cit⟧ across the 15 pre-registered comparisons (3 data… |
-| 03_methods.md | 3 | …t⟧ across the 15 pre-registered comparisons (3 datasets × 5 baselines). A compari… |
-| 03_methods.md | 5 | … 15 pre-registered comparisons (3 datasets × 5 baselines). A comparison is called… |
+| 03_methods.md | 15 | …errors with Holm correction ⟦cit⟧ across the 15 pre-specified comparisons (3 datas… |
+| 03_methods.md | 3 | …it⟧ across the 15 pre-specified comparisons (3 datasets × 5 baselines). A compari… |
+| 03_methods.md | 5 | …e 15 pre-specified comparisons (3 datasets × 5 baselines). A comparison is called… |
 | 03_methods.md | 0.05 | …supported* if the Holm-adjusted *p* is below 0.05 and the median absolute error is a… |
 | 03_methods.md | 10 | …05 and the median absolute error is at least 10% lower; a stricter flag additional… |
 | 03_methods.md | 10 | …quires a significant cluster bootstrap and a 10% lower MAE. Because cells that sha… |
 | 03_methods.md | 10 | …from a cluster bootstrap over target groups (10,000 resamples). Signed errors (bia… |
 | 03_methods.md | 000 | …m a cluster bootstrap over target groups (10,000 resamples). Signed errors (bias), … |
+| 03_methods.md | 1 | …e of the realised on the estimated accuracy (1 indicates a perfectly calibrated e… |
+| 03_methods.md | 2 | …solute sampling error of a correlation, sqrt(2/π)·(1 − *r*^2^)/√(*n* − 3), averag… |
+| 03_methods.md | 1 | … sampling error of a correlation, sqrt(2/π)·(1 − *r*^2^)/√(*n* − 3), averaged ove… |
+| 03_methods.md | 3 | … correlation, sqrt(2/π)·(1 − *r*^2^)/√(*n* − 3), averaged over scenario–trait pai… |
 | 03_methods.md | 2.8 | …## 2.8 Extension components: relatedness … |
 | 03_methods.md | 80 | …: random folds, Ward-cluster folds at *q* ∈ {80, 40, 20, 10, 5} (one balanced rand… |
 | 03_methods.md | 40 | …ndom folds, Ward-cluster folds at *q* ∈ {80, 40, 20, 10, 5} (one balanced random c… |
@@ -91,7 +97,10 @@ Hard-coded numeric strings in prose: 71
 | 03_methods.md | 0.3 | …**Decision-level errors.** For thresholds of 0.3 and 0.5 (fixed in advance) an esti… |
 | 03_methods.md | 0.5 | …on-level errors.** For thresholds of 0.3 and 0.5 (fixed in advance) an estimator sa… |
 | 03_methods.md | 2.9 | …## 2.9 Ablations and sensitivity analyses… |
-| 03_methods.md | 0 | …ations and sensitivity analyses On replicate 0 and for GBLUP we ablated the propo… |
+| 03_methods.md | 0 | …k⟧ rice, ⟦tok⟧ wheat; condition A, replicate 0) we additionally refitted the GBLU… |
+| 03_methods.md | 0.05 | …aseman–Elston, REML and fixed values between 0.05 and 0.95 to quantify how much the … |
+| 03_methods.md | 0.95 | …ston, REML and fixed values between 0.05 and 0.95 to quantify how much the ground tr… |
+| 03_methods.md | 0 | …e penalty (added after review). On replicate 0 and for GBLUP we ablated the propo… |
 | 03_methods.md | 20 | …to-fold assignment, a fixed resolution *q* = 20, a Euclidean principal-coordinate … |
 | 03_methods.md | 10 | … of the genomic distance, matching with only 10% or 50% of the target genotypes, a… |
 | 03_methods.md | 50 | … genomic distance, matching with only 10% or 50% of the target genotypes, and a ps… |
@@ -99,6 +108,89 @@ Hard-coded numeric strings in prose: 71
 | 03_methods.md | 5 | … on a pre-declared subset used 10 instead of 5 folds, REML instead of Haseman–Els… |
 | 03_methods.md | 2.10 | …## 2.10 Leakage controls, reproducibility … |
 | 03_methods.md | 20261210 | …from a master seed declared before the runs (20261210). The complete code, configuration… |
-| 06_backmatter.md | 1.6 | …sets are public: SoyNAM (CRAN package SoyNAM 1.6.2), the CIMMYT wheat data (CRAN pa… |
-| 06_backmatter.md | 1.1 | …2), the CIMMYT wheat data (CRAN package BGLR 1.1.4) and the Rice Diversity Panel 1 … |
-| 06_backmatter.md | 1 | …age BGLR 1.1.4) and the Rice Diversity Panel 1 44K data (ricediversity.org). The … |
+| 04_results.md | 3 | …# 3 Results… |
+| 04_results.md | 3.1 | …## 3.1 Scenarios, ground truth and the sa… |
+| 04_results.md | 30 | …n advance by the minimum-size rule (at least 30 phenotyped target lines and 150 po… |
+| 04_results.md | 150 | …ule (at least 30 phenotyped target lines and 150 pool lines, and non-zero phenotypi… |
+| 04_results.md | 1 | …in wheat from ⟦tok⟧ pedigree clusters; Table 1). The cell is the unit of all test… |
+| 04_results.md | 3.2 | …## 3.2 Random CV, importance-weighted CV … |
+| 04_results.md | 2 | …alised accuracy in all three datasets (Table 2, Figures 1 and 2). The mean signed… |
+| 04_results.md | 1 | …racy in all three datasets (Table 2, Figures 1 and 2). The mean signed error (est… |
+| 04_results.md | 2 | …n all three datasets (Table 2, Figures 1 and 2). The mean signed error (estimate … |
+| 04_results.md | 95 | …inus realised accuracy) was ⟦tok⟧ in SoyNAM (95% cluster-bootstrap interval ⟦tok⟧ … |
+| 04_results.md | 3.3 | …## 3.3 Distance-matched CV reduced the op… |
+| 04_results.md | 2 | …y less in wheat (from ⟦tok⟧ to ⟦tok⟧; Figure 2). It remained optimistic, however:… |
+| 04_results.md | 3 | …the pre-specified comparisons of MAE (Figure 3, Table 3), ⟦tok⟧ of the ⟦tok⟧ comp… |
+| 04_results.md | 3 | …pecified comparisons of MAE (Figure 3, Table 3), ⟦tok⟧ of the ⟦tok⟧ comparisons m… |
+| 04_results.md | 0.05 | …specified decision rule (Holm-adjusted *p* < 0.05 and a median absolute error at lea… |
+| 04_results.md | 10 | … < 0.05 and a median absolute error at least 10% lower than that of the baseline),… |
+| 04_results.md | 10 | …t adds a significant cluster bootstrap and a 10% lower MAE. All supported comparis… |
+| 04_results.md | 17 | … rice and wheat, which is about what chance (17%) would give, whereas leave-group-… |
+| 04_results.md | 15 | …e paired differences, Holm-adjusted over the 15 comparisons; an analysis added aft… |
+| 04_results.md | 0.0625 | …ps, the smallest attainable two-sided *p* is 0.0625 and 0.031 before any correction, s… |
+| 04_results.md | 0.031 | …llest attainable two-sided *p* is 0.0625 and 0.031 before any correction, so rice and… |
+| 04_results.md | 3.4 | …## 3.4 Ablation of the proposed estimator… |
+| 04_results.md | 0 | … estimator The ablation was run on replicate 0 and is descriptive; no tests were … |
+| 04_results.md | 4 | …were pre-specified for its contrasts (Figure 4, Supplementary Table S6). Replacin… |
+| 04_results.md | 20 | …). Fixing the clustering resolution at *q* = 20 gave a higher MAE than the grid in… |
+| 04_results.md | 10 | …d better in rice (⟦tok⟧). Matching with only 10% or 50% of the target genotypes ga… |
+| 04_results.md | 50 | …r in rice (⟦tok⟧). Matching with only 10% or 50% of the target genotypes gave the … |
+| 04_results.md | 3.5 | …## 3.5 The relatedness gap was a weak dia… |
+| 04_results.md | 3.6 | …## 3.6 Non-linear models and model select… |
+| 04_results.md | 3.7 | …## 3.7 Robustness to pool conditions and … |
+| 04_results.md | 12 | …three conditions (bias ⟦tok⟧ for the pool of 12 other families, ⟦tok⟧ when 30 line… |
+| 04_results.md | 30 | …or the pool of 12 other families, ⟦tok⟧ when 30 lines of the target family were ad… |
+| 04_results.md | 0.05 | …le S15). Across fixed heritabilities between 0.05 and 0.95 the realised accuracy var… |
+| 04_results.md | 0.95 | …Across fixed heritabilities between 0.05 and 0.95 the realised accuracy varied by ⟦t… |
+| 04_results.md | 3.8 | …## 3.8 Relatedness-ladder interpolation (… |
+| 04_results.md | 5 | …set of target-independent CV designs (Figure 5). For the ⟦tok⟧ GBLUP cells, the l… |
+| 04_results.md | 2 | …NAM, ⟦tok⟧ in rice and ⟦tok⟧ in wheat (Table 2). Its MAE was lower than that of r… |
+| 04_results.md | 2 | …er clearly better than the linear one (Table 2).… |
+| 04_results.md | 3.9 | …## 3.9 Recalibrated random CV is a strong… |
+| 04_results.md | 4 | …k⟧ to ⟦tok⟧, depending on the dataset (Table 4). With an offset estimated from th… |
+| 04_results.md | 3.10 | …## 3.10 Group-conformal intervals had the … |
+| 04_results.md | 90 | …were wide (H8) Leave-one-group-out conformal 90% intervals covered the realised ac… |
+| 04_results.md | 5 | …k⟧ and ⟦tok⟧ when centred on kNNDM-CV (Table 5, Figure 6), so the coverage was wi… |
+| 04_results.md | 6 | …k⟧ when centred on kNNDM-CV (Table 5, Figure 6), so the coverage was within 5 per… |
+| 04_results.md | 5 | …ble 5, Figure 6), so the coverage was within 5 percentage points of the nominal 9… |
+| 04_results.md | 90 | …as within 5 percentage points of the nominal 90% for every estimator and dataset s… |
+| 04_results.md | 3.11 | …## 3.11 Decisions based on random CV or CD… |
+| 04_results.md | 0.3 | … almost always "go" (H9) At the threshold of 0.3, random CV, importance-weighted CV… |
+| 04_results.md | 6 | …that of CD theory was ⟦tok⟧ in SoyNAM (Table 6, Figure 7). At the threshold of 0.… |
+| 04_results.md | 7 | … theory was ⟦tok⟧ in SoyNAM (Table 6, Figure 7). At the threshold of 0.5, the fal… |
+| 04_results.md | 0.5 | …NAM (Table 6, Figure 7). At the threshold of 0.5, the false-go rate of random CV wa… |
+| 04_results.md | 0.5 | …op decisions (false-stop rate of kNNDM-CV at 0.5 ⟦tok⟧ in SoyNAM and ⟦tok⟧ in rice)… |
+| 04_results.md | 0.5 | …hed estimators (⟦tok⟧ and ⟦tok⟧ in SoyNAM at 0.5) stayed well below that of leave-g… |
+| 04_results.md | 0.5 | …mator had a balanced accuracy above ⟦tok⟧ at 0.5 and the intervals were wide. In wh… |
+| 04_results.md | 0.5 | …f the ⟦tok⟧ cells had a realised accuracy of 0.5 or more, too few for rates (at lea… |
+| 04_results.md | 7 | …s at that threshold are not reported (Figure 7).… |
+| 04_results.md | 3.12 | …## 3.12 Computational cost Computing kNNDM… |
+| 04_results.md | 1 | …tional cost Computing kNNDM-CV for a pool of 1,000 lines on one thread took ⟦tok⟧… |
+| 04_results.md | 000 | …onal cost Computing kNNDM-CV for a pool of 1,000 lines on one thread took ⟦tok⟧ s f… |
+| 04_results.md | 1 | … ran in about a second or less for a pool of 1,500 lines with GBLUP.… |
+| 04_results.md | 500 | …an in about a second or less for a pool of 1,500 lines with GBLUP.… |
+| 04_results.md | 3.13 | …## 3.13 Summary of the hypotheses Of the n… |
+| 04_results.md | 5 | …random CV), H8 (conformal coverage is within 5 points of nominal) and H9 (random … |
+| 05_discussion.md | 4 | …# 4 Discussion… |
+| 05_discussion.md | 4.1 | …## 4.1 Principal findings Using realised … |
+| 05_discussion.md | 4.2 | …## 4.2 Why distance matching did not do b… |
+| 05_discussion.md | 4.3 | …## 4.3 Practical implications Three recom… |
+| 05_discussion.md | 1 | … caveat that they come from three datasets. (1) Do not use random-fold CV to deci… |
+| 05_discussion.md | 0.3 | …" for virtually every cell at a threshold of 0.3. (2) Where the deployment group is… |
+| 05_discussion.md | 2 | …virtually every cell at a threshold of 0.3. (2) Where the deployment group is a w… |
+| 05_discussion.md | 3 | … and not read it as a failure of the model. (3) Where earlier deployments with ob… |
+| 05_discussion.md | 90 | …ch between groups as they do here, an honest 90% statement about a new group's acc… |
+| 05_discussion.md | 4.4 | …## 4.4 Relation to previous work Our sett… |
+| 05_discussion.md | 4.5 | …## 4.5 Limitations The study has limits t… |
+| 05_discussion.md | 0.3 | …ere not carried out. (vii) The thresholds of 0.3 and 0.5 are arbitrary, and the con… |
+| 05_discussion.md | 0.5 | …carried out. (vii) The thresholds of 0.3 and 0.5 are arbitrary, and the conformal g… |
+| 05_discussion.md | 4.6 | …## 4.6 Conclusions Random cross-validatio… |
+| 06_backmatter.md | 1.6 | … the repository: SoyNAM (CRAN package SoyNAM 1.6.2, licence GPL-3) ⟦cit⟧, the CIMMY… |
+| 06_backmatter.md | 3 | …yNAM (CRAN package SoyNAM 1.6.2, licence GPL-3) ⟦cit⟧, the CIMMYT wheat data (CRA… |
+| 06_backmatter.md | 1.1 | …t⟧, the CIMMYT wheat data (CRAN package BGLR 1.1.4, licence GPL-3) ⟦cit⟧ and the Ri… |
+| 06_backmatter.md | 3 | …t data (CRAN package BGLR 1.1.4, licence GPL-3) ⟦cit⟧ and the Rice Diversity Pane… |
+| 06_backmatter.md | 1 | …ce GPL-3) ⟦cit⟧ and the Rice Diversity Panel 1 44K data (ricediversity.org) ⟦cit⟧… |
+| 06_backmatter.md | 2026 | …nt was found on the rice data page (accessed 2026-12-10), and the files are publicly… |
+| 06_backmatter.md | 12 | …s found on the rice data page (accessed 2026-12-10), and the files are publicly do… |
+| 06_backmatter.md | 10 | …ound on the rice data page (accessed 2026-12-10), and the files are publicly downl… |
+| 06_backmatter.md | 256 | …able. The code that downloads them (with SHA-256 checksum logging), reproduces ever… |

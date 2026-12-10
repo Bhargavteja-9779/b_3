@@ -120,6 +120,10 @@ class Tokens:
                 self.put(f"cond.{d}.{c}.mean_realized", g.realized.mean(), "cells.csv")
             for d, g in cg.groupby("dataset"):
                 for tau in (0.3, 0.5): self.put(f"npos.{d}.{tau}", int((g.realized >= tau).sum()), "cells.csv")
+        ct = rd("conformal_table.csv")
+        if ct is not None:
+            lg = ct[ct.scope == "logo"]
+            self.put("cf.max_dev_logo_pp", float((lg.coverage - 0.9).abs().max() * 100), "conformal_table.csv")
         et = rd("estimator_error_table.csv")
         if et is not None:
             sec = et[(et.model != "gblup") & et.estimator.isin(["rcv", "knndm", "gcv", "null_mean"])].pivot_table(index=["dataset", "model"], columns="estimator", values=["bias", "mae"])

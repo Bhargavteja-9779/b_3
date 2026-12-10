@@ -297,6 +297,7 @@ cf.rice.rcv.raw.logo.coverage|pct,0.8821656050955414,88%,conformal_table.csv
 cf.wheat.rcv.raw.logo.coverage|pct,0.925,92%,conformal_table.csv
 cf.rice.knndm.raw.logo.coverage|pct,0.89171974522293,89%,conformal_table.csv
 cf.wheat.knndm.raw.logo.coverage|pct,0.925,92%,conformal_table.csv
+cf.max_dev_logo_pp|1,2.500000000000002,2.5,conformal_table.csv
 cf.soynam.rcv.raw.logo.mean_width|2,1.0330372499937968,1.03,conformal_table.csv
 cf.soynam.knndm.raw.logo.mean_width|2,0.7499783488269298,0.75,conformal_table.csv
 cf.soynam.gcv.raw.logo.mean_width|2,0.42104784970133313,0.42,conformal_table.csv
