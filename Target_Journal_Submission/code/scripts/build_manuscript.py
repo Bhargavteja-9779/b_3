@@ -149,6 +149,11 @@ class Tokens:
         ct = rd("cost_table.csv")
         if ct is not None:
             for _, r in ct.iterrows(): self.put(f"cost.{r.pool_size}.{re.sub('[^a-z0-9]+', '_', r.step.lower()).strip('_')}", r.seconds, "cost_table.csv")
+        sn_ = rd("sensitivity_table.csv")
+        if sn_ is not None:
+            b_ = sn_[sn_.variant == "baseline_HE_k5"].set_index(["dataset", "estimator"]).bias
+            sh_ = [abs(r.bias - b_[(r.dataset, r.estimator)]) for r in sn_.itertuples() if r.variant != "baseline_HE_k5"]
+            self.put("sens.max_bias_shift", max(sh_), "sensitivity_table.csv")
         iw_ = rd("baseline_sensitivity_table.csv")
         if iw_ is not None:
             iv_ = iw_[iw_.estimator.str.startswith("iw_")]

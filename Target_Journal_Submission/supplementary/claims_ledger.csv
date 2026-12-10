@@ -273,6 +273,7 @@ lam.wheat.gain|s2,0.05922411723411739,+0.06,lambda_sensitivity.csv
 lam.soynam.range_fixed|2,0.14073394908690331,0.14,lambda_sensitivity.csv
 lam.rice.range_fixed|2,0.187508415132637,0.19,lambda_sensitivity.csv
 lam.wheat.range_fixed|2,0.2129448822686589,0.21,lambda_sensitivity.csv
+sens.max_bias_shift|2,0.03810905449202715,0.04,sensitivity_table.csv
 n.cells.gblup,954.0,954,cells.csv
 err.soynam.gblup.rli_lin.bias|s2,0.11325802923603036,+0.11,estimator_error_table.csv
 err.rice.gblup.rli_lin.bias|s2,0.043412931190214,+0.04,estimator_error_table.csv
@@ -461,3 +462,4 @@ cc.max_deff|1,13.24802026979076,13.2,cluster_check.csv
 err.wheat.rkhs.rcv.n,12.0,12,estimator_error_table.csv
 err.soynam.rkhs.rcv.n,40.0,40,estimator_error_table.csv
 design.n_deviations,20.0,20,supplementary/experiment_design.md
+sens.max_bias_shift|2,0.03810905449202715,0.04,sensitivity_table.csv

@@ -27,7 +27,7 @@ Every number in the prose must come from a `{{token}}` (see claims_ledger.csv). 
 
 All design constants match: True
 
-Hard-coded numeric strings in prose: 163
+Hard-coded numeric strings in prose: 213
 
 | file | number | context |
 |---|---|---|
@@ -38,6 +38,7 @@ Hard-coded numeric strings in prose: 163
 | 03_methods.md | 2.1 | …## 2.1 Datasets All datasets are public a… |
 | 03_methods.md | 1 | …family. **Rice** is the Rice Diversity Panel 1 ⟦cit⟧ with ⟦tok⟧ accessions, ⟦tok⟧… |
 | 03_methods.md | 250 | …ontinuous phenotypes (traits with fewer than 250 observations or fewer than ten dis… |
+| 03_methods.md | 30 | …tionship matrix, of which ⟦tok⟧ had at least 30 lines and served as target groups.… |
 | 03_methods.md | 0.90 | … were retained if the call rate was at least 0.90 and the minor allele frequency at … |
 | 03_methods.md | 0.05 | …0.90 and the minor allele frequency at least 0.05; missing genotypes were replaced b… |
 | 03_methods.md | 2.2 | …## 2.2 Deployment scenarios and ground tr… |
@@ -60,6 +61,9 @@ Hard-coded numeric strings in prose: 163
 | 03_methods.md | 5 | …clustering of the pool genomic distance into 5 clusters used as the 5 folds. - **… |
 | 03_methods.md | 5 | …genomic distance into 5 clusters used as the 5 folds. - **Group CV (E2):** leave-… |
 | 03_methods.md | 10 | …ween target and CV distributions, clipped at 10 ⟦cit⟧. - **CD/PEV theory (E4, GBLU… |
+| 03_methods.md | 2.4 | …ground truth comes from the GBLUP of Section 2.4, whose penalty uses the in-fold Ha… |
+| 03_methods.md | 3.7 | …lity; the two heritabilities differ (Section 3.7), and we added a recomputation of … |
+| 03_methods.md | 20 | … of the evaluated model (post hoc, deviation 20). - **Genomic kNNDM-CV (E5, propos… |
 | 03_methods.md | 5 | … hierarchically (Ward) at resolutions *q* ∈ {5, 10, 20, 40, 80}; clusters are ass… |
 | 03_methods.md | 10 | …erarchically (Ward) at resolutions *q* ∈ {5, 10, 20, 40, 80}; clusters are assigne… |
 | 03_methods.md | 20 | …chically (Ward) at resolutions *q* ∈ {5, 10, 20, 40, 80}; clusters are assigned to… |
@@ -106,6 +110,7 @@ Hard-coded numeric strings in prose: 163
 | 03_methods.md | 50 | … genomic distance, matching with only 10% or 50% of the target genotypes, and a ps… |
 | 03_methods.md | 10 | …robustness set on a pre-declared subset used 10 instead of 5 folds, REML instead o… |
 | 03_methods.md | 5 | … on a pre-declared subset used 10 instead of 5 folds, REML instead of Haseman–Els… |
+| 03_methods.md | 3.7 | …nsitivity to implementation choices (Section 3.7): importance-weighted CV with five… |
 | 03_methods.md | 2.10 | …## 2.10 Leakage controls, reproducibility … |
 | 03_methods.md | 20261210 | …from a master seed declared before the runs (20261210). The complete code, configuration… |
 | 04_results.md | 3 | …# 3 Results… |
@@ -118,6 +123,7 @@ Hard-coded numeric strings in prose: 163
 | 04_results.md | 1 | …racy in all three datasets (Table 2, Figures 1 and 2). The mean signed error (est… |
 | 04_results.md | 2 | …n all three datasets (Table 2, Figures 1 and 2). The mean signed error (estimate … |
 | 04_results.md | 95 | …inus realised accuracy) was ⟦tok⟧ in SoyNAM (95% cluster-bootstrap interval ⟦tok⟧ … |
+| 04_results.md | 3.7 | …uted with the REML heritability; see Section 3.7 for the heritability of the evalua… |
 | 04_results.md | 3.3 | …## 3.3 Distance-matched CV reduced the op… |
 | 04_results.md | 2 | …y less in wheat (from ⟦tok⟧ to ⟦tok⟧; Figure 2). It remained optimistic, however:… |
 | 04_results.md | 3 | …the pre-specified comparisons of MAE (Figure 3, Table 3), ⟦tok⟧ of the ⟦tok⟧ comp… |
@@ -125,7 +131,11 @@ Hard-coded numeric strings in prose: 163
 | 04_results.md | 0.05 | …specified decision rule (Holm-adjusted *p* < 0.05 and a median absolute error at lea… |
 | 04_results.md | 10 | … < 0.05 and a median absolute error at least 10% lower than that of the baseline),… |
 | 04_results.md | 10 | …t adds a significant cluster bootstrap and a 10% lower MAE. All supported comparis… |
-| 04_results.md | 17 | … rice and wheat, which is about what chance (17%) would give, whereas leave-group-… |
+| 04_results.md | 3.7 | …ult survived the change described in Section 3.7.… |
+| 04_results.md | 15 | …evel comparisons with the six baselines (the 15 pre-specified ones and the three w… |
+| 04_results.md | 0.05 | …three with the null baseline; adjusted *p* < 0.05 in either direction, without the 1… |
+| 04_results.md | 10 | … *p* < 0.05 in either direction, without the 10% margin, descriptive), kNNDM-CV ha… |
+| 04_results.md | 17 | … rice and wheat, which is about what chance (17%) would give or less, whereas leav… |
 | 04_results.md | 15 | …e paired differences, Holm-adjusted over the 15 comparisons; an analysis added aft… |
 | 04_results.md | 0.0625 | …ps, the smallest attainable two-sided *p* is 0.0625 and 0.031 before any correction, s… |
 | 04_results.md | 0.031 | …llest attainable two-sided *p* is 0.0625 and 0.031 before any correction, so rice and… |
@@ -140,6 +150,14 @@ Hard-coded numeric strings in prose: 163
 | 04_results.md | 3.7 | …## 3.7 Robustness to pool conditions and … |
 | 04_results.md | 12 | …three conditions (bias ⟦tok⟧ for the pool of 12 other families, ⟦tok⟧ when 30 line… |
 | 04_results.md | 30 | …or the pool of 12 other families, ⟦tok⟧ when 30 lines of the target family were ad… |
+| 04_results.md | 8 | …ity ratio of the nearest-neighbour distance, 8 bins, clipped at 10), it was recom… |
+| 04_results.md | 10 | …arest-neighbour distance, 8 bins, clipped at 10), it was recomputed on the same pr… |
+| 04_results.md | 4 | …bset with ⟦tok⟧ alternative implementations (4 or 16 bins, clipping at 3, no clip… |
+| 04_results.md | 16 | …with ⟦tok⟧ alternative implementations (4 or 16 bins, clipping at 3, no clipping, … |
+| 04_results.md | 3 | …e implementations (4 or 16 bins, clipping at 3, no clipping, and weights from a l… |
+| 04_results.md | 19 | …e first ten principal coordinates; deviation 19, Supplementary Table S19; all vari… |
+| 04_results.md | 12 | …nd between ⟦tok⟧ and ⟦tok⟧ (rice). In wheat (12 pairs) the variants and kNNDM-CV w… |
+| 04_results.md | 20 | …depended on the heritability used (deviation 20). In the main study the expected a… |
 | 04_results.md | 0.05 | …le S15). Across fixed heritabilities between 0.05 and 0.95 the realised accuracy var… |
 | 04_results.md | 0.95 | …Across fixed heritabilities between 0.05 and 0.95 the realised accuracy varied by ⟦t… |
 | 04_results.md | 3.8 | …## 3.8 Relatedness-ladder interpolation (… |
@@ -150,10 +168,9 @@ Hard-coded numeric strings in prose: 163
 | 04_results.md | 4 | …k⟧ to ⟦tok⟧, depending on the dataset (Table 4). With an offset estimated from th… |
 | 04_results.md | 3.10 | …## 3.10 Group-conformal intervals had the … |
 | 04_results.md | 90 | …were wide (H8) Leave-one-group-out conformal 90% intervals covered the realised ac… |
-| 04_results.md | 5 | …k⟧ and ⟦tok⟧ when centred on kNNDM-CV (Table 5, Figure 6), so the coverage was wi… |
-| 04_results.md | 6 | …k⟧ when centred on kNNDM-CV (Table 5, Figure 6), so the coverage was within 5 per… |
-| 04_results.md | 5 | …ble 5, Figure 6), so the coverage was within 5 percentage points of the nominal 9… |
-| 04_results.md | 90 | …as within 5 percentage points of the nominal 90% for every estimator and dataset s… |
+| 04_results.md | 5 | …k⟧ and ⟦tok⟧ when centred on kNNDM-CV (Table 5, Figure 6), so the largest deviati… |
+| 04_results.md | 6 | …k⟧ when centred on kNNDM-CV (Table 5, Figure 6), so the largest deviation from th… |
+| 04_results.md | 90 | …), so the largest deviation from the nominal 90% over all estimators, centres and … |
 | 04_results.md | 3.11 | …## 3.11 Decisions based on random CV or CD… |
 | 04_results.md | 0.3 | … almost always "go" (H9) At the threshold of 0.3, random CV, importance-weighted CV… |
 | 04_results.md | 6 | …that of CD theory was ⟦tok⟧ in SoyNAM (Table 6, Figure 7). At the threshold of 0.… |
@@ -169,21 +186,54 @@ Hard-coded numeric strings in prose: 163
 | 04_results.md | 000 | …onal cost Computing kNNDM-CV for a pool of 1,000 lines on one thread took ⟦tok⟧ s f… |
 | 04_results.md | 1 | … ran in about a second or less for a pool of 1,500 lines with GBLUP.… |
 | 04_results.md | 500 | …an in about a second or less for a pool of 1,500 lines with GBLUP.… |
-| 04_results.md | 3.13 | …## 3.13 Summary of the hypotheses Of the n… |
+| 04_results.md | 1 | …Because the real pools stop at about 1,700 lines, a scaling benchmark was… |
+| 04_results.md | 700 | …Because the real pools stop at about 1,700 lines, a scaling benchmark was add… |
+| 04_results.md | 18 | …as added after the first full run (deviation 18; timing only, on simulated genotyp… |
+| 04_results.md | 4 | …18; timing only, on simulated genotypes with 4,287 markers and a diverged-populat… |
+| 04_results.md | 287 | …; timing only, on simulated genotypes with 4,287 markers and a diverged-population … |
+| 04_results.md | 1 | …clustering plus fold search) took ⟦tok⟧ s at 1,000 lines, ⟦tok⟧ s at 2,000 and ⟦t… |
+| 04_results.md | 000 | …ustering plus fold search) took ⟦tok⟧ s at 1,000 lines, ⟦tok⟧ s at 2,000 and ⟦tok⟧ … |
+| 04_results.md | 2 | …rch) took ⟦tok⟧ s at 1,000 lines, ⟦tok⟧ s at 2,000 and ⟦tok⟧ s at 4,000; the whol… |
+| 04_results.md | 000 | …h) took ⟦tok⟧ s at 1,000 lines, ⟦tok⟧ s at 2,000 and ⟦tok⟧ s at 4,000; the whole of… |
+| 04_results.md | 4 | …1,000 lines, ⟦tok⟧ s at 2,000 and ⟦tok⟧ s at 4,000; the whole of kNNDM-CV, includ… |
+| 04_results.md | 000 | …000 lines, ⟦tok⟧ s at 2,000 and ⟦tok⟧ s at 4,000; the whole of kNNDM-CV, including … |
+| 04_results.md | 4 | …el and the cross-validation, took ⟦tok⟧ s at 4,000 lines against ⟦tok⟧ s for rand… |
+| 04_results.md | 000 | … and the cross-validation, took ⟦tok⟧ s at 4,000 lines against ⟦tok⟧ s for random C… |
+| 04_results.md | 4 | …peaked at ⟦tok⟧ MB above an empty process at 4,000 lines, which extrapolates (qua… |
+| 04_results.md | 000 | …aked at ⟦tok⟧ MB above an empty process at 4,000 lines, which extrapolates (quadrat… |
+| 04_results.md | 15.7 | …) to a ceiling of roughly ⟦tok⟧ lines on the 15.7 GB machine used here, so much larg… |
+| 04_results.md | 1 | …whatever model is validated: a single fit at 1,000 lines took ⟦tok⟧ s for GBLUP, … |
+| 04_results.md | 000 | …atever model is validated: a single fit at 1,000 lines took ⟦tok⟧ s for GBLUP, ⟦tok… |
+| 04_results.md | 3.13 | …## 3.13 The size of the optimism differed … |
+| 04_results.md | 3.14 | …## 3.14 Summary of the hypotheses Of the n… |
 | 04_results.md | 5 | …random CV), H8 (conformal coverage is within 5 points of nominal) and H9 (random … |
 | 05_discussion.md | 4 | …# 4 Discussion… |
 | 05_discussion.md | 4.1 | …## 4.1 Principal findings Using realised … |
+| 05_discussion.md | 3.7 | …t depended on the heritability used; Section 3.7). This agrees with the argument th… |
+| 05_discussion.md | 3.13 | …est for the least predictable trait; Section 3.13), so a single discount taken from … |
 | 05_discussion.md | 4.2 | …## 4.2 Why distance matching did not do b… |
+| 05_discussion.md | 3.7 | …CD/PEV theory and kNNDM-CV reversed (Section 3.7). The theory assumes that the pena… |
 | 05_discussion.md | 4.3 | …## 4.3 Practical implications Three recom… |
 | 05_discussion.md | 1 | … caveat that they come from three datasets. (1) Do not use random-fold CV to deci… |
 | 05_discussion.md | 0.3 | …" for virtually every cell at a threshold of 0.3. (2) Where the deployment group is… |
 | 05_discussion.md | 2 | …virtually every cell at a threshold of 0.3. (2) Where the deployment group is a w… |
+| 05_discussion.md | 4 | …th GBLUP, kNNDM-CV took ⟦tok⟧ s at a pool of 4,000 simulated lines, of which ⟦tok… |
+| 05_discussion.md | 000 | … GBLUP, kNNDM-CV took ⟦tok⟧ s at a pool of 4,000 simulated lines, of which ⟦tok⟧ s … |
 | 05_discussion.md | 3 | … and not read it as a failure of the model. (3) Where earlier deployments with ob… |
 | 05_discussion.md | 90 | …ch between groups as they do here, an honest 90% statement about a new group's acc… |
 | 05_discussion.md | 4.4 | …## 4.4 Relation to previous work Our sett… |
 | 05_discussion.md | 4.5 | …## 4.5 Limitations The study has limits t… |
+| 05_discussion.md | 12 | … log, ⟦tok⟧ logged deviations, six of which (12, 13, 17, 18, 19 and 20) are analys… |
+| 05_discussion.md | 13 | …, ⟦tok⟧ logged deviations, six of which (12, 13, 17, 18, 19 and 20) are analyses o… |
+| 05_discussion.md | 17 | …ok⟧ logged deviations, six of which (12, 13, 17, 18, 19 and 20) are analyses or me… |
+| 05_discussion.md | 18 | …logged deviations, six of which (12, 13, 17, 18, 19 and 20) are analyses or measur… |
+| 05_discussion.md | 19 | …ed deviations, six of which (12, 13, 17, 18, 19 and 20) are analyses or measuremen… |
+| 05_discussion.md | 20 | …ations, six of which (12, 13, 17, 18, 19 and 20) are analyses or measurements adde… |
 | 05_discussion.md | 0.3 | …ere not carried out. (vii) The thresholds of 0.3 and 0.5 are arbitrary, and the con… |
 | 05_discussion.md | 0.5 | …carried out. (vii) The thresholds of 0.3 and 0.5 are arbitrary, and the conformal g… |
+| 05_discussion.md | 3.7 | … sensitive to the heritability used (Section 3.7). (ix) Importance-weighted CV was … |
+| 05_discussion.md | 3.7 | …n a subset gave the same conclusion (Section 3.7), but they are a small sample of t… |
+| 05_discussion.md | 3.12 | …s above roughly the size reported in Section 3.12 were not run. (xii) The analysis c… |
 | 05_discussion.md | 4.6 | …## 4.6 Conclusions Random cross-validatio… |
 | 06_backmatter.md | 1.6 | … the repository: SoyNAM (CRAN package SoyNAM 1.6.2, licence GPL-3) ⟦cit⟧, the CIMMY… |
 | 06_backmatter.md | 3 | …yNAM (CRAN package SoyNAM 1.6.2, licence GPL-3) ⟦cit⟧, the CIMMYT wheat data (CRA… |
