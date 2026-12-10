@@ -127,6 +127,12 @@ def make_all_tables(cfg):
         e_ = pd.read_csv(ld); g = e_.groupby("dataset").agg(scenario_traits=("rli_lin", "size"), extrapolated=("extrapolated", "mean"), mean_slope=("slope", "mean")).reset_index(); g["dataset"] = g.dataset.map(DS_LAB)
         g.columns = ["Dataset", "Scenario-traits", "Share extrapolated", "Mean ladder slope"]; _save(g.round(3), out, "tableS3_ladder_summary")
     _compact(res, out)
+    tb = res / "trait_breakdown.csv"
+    if tb.exists() and tb.stat().st_size > 5:
+        B = pd.read_csv(tb); cols = ["dataset", "trait", "n_cells", "n_groups", "mean_realised"] + [f"{k}_{e}" for e in ("rcv", "ccv", "gcv", "cd_theory", "knndm", "null_mean") for k in ("bias", "mae")]
+        B = B[cols].copy(); B["dataset"] = B.dataset.map(DS_LAB)
+        B.columns = ["Dataset", "Trait", "Cells", "Groups", "Mean realised r"] + [f"{k} {LAB.get(e, e)}" for e in ("rcv", "ccv", "gcv", "cd_theory", "knndm", "null_mean") for k in ("Bias", "MAE")]
+        _save_raw(B.round(3), out, "tableS16_by_trait")
     lp = res / "lambda_sensitivity.csv"
     if lp.exists() and lp.stat().st_size > 5:
         L = pd.read_csv(lp); g = L.groupby("dataset").agg(pairs=("r_he", "size"), h2_he=("h2_he", "mean"), h2_reml=("h2_reml", "mean"), r_he=("r_he", "mean"), r_reml=("r_reml", "mean"), r_h005=("r_h005", "mean"), r_h02=("r_h02", "mean"), r_h05=("r_h05", "mean"), r_h08=("r_h08", "mean"), r_h095=("r_h095", "mean")).reset_index()

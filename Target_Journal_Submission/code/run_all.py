@@ -31,6 +31,8 @@ def main():
     write_cluster_check(cfg)
     from src.evaluation.lambda_check import write_lambda_sensitivity
     write_lambda_sensitivity(cfg)
+    from src.evaluation.trait_check import write_trait_breakdown
+    write_trait_breakdown(cfg)
     if a.cost:
         import subprocess; subprocess.run([sys.executable, str(ROOT / "experiments" / "exp_cost.py")], check=True)
     try:
