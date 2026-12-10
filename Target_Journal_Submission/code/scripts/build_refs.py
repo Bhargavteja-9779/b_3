@@ -7,6 +7,13 @@ import json, re, sys, time, html, pathlib, requests
 OUT = pathlib.Path(__file__).resolve().parents[2] / "supplementary" / "references_verified.json"
 # key: (DOI or None, title-query, expected first-author surname, expected year)
 REFS = {
+ "wang2025": ("10.1016/j.ecoinf.2025.103287", None, "Wang", 2025),
+ "brenning2026": ("10.48550/arxiv.2603.29981", None, "Brenning", 2026),
+ "ding2023": ("10.1038/s41586-023-06079-4", None, "Ding", 2023),
+ "aase2025": ("10.1093/evolut/qpaf202", None, "Aase", 2025),
+ "lei2018": ("10.1080/01621459.2017.1307116", None, "Lei", 2018),
+ "dunn2023": ("10.1080/01621459.2022.2060113", None, "Dunn", 2023),
+ "angelopoulos2023": ("10.1561/2200000101", None, "Angelopoulos", 2023),
  "meuwissen2001": ("10.1093/genetics/157.4.1819", None, "Meuwissen", 2001),
  "vanraden2008": ("10.3168/jds.2007-0980", None, "VanRaden", 2008),
  "habier2007": ("10.1534/genetics.107.081190", None, "Habier", 2007),
