@@ -12,7 +12,7 @@
 **Findings.**
 | # | Finding | Severity | Verdict |
 |---|---|---|---|
-| 2.1 | The in-fold Haseman–Elston heritability is far below REML (SoyNAM 0.44 vs 0.78; rice 0.27 vs 0.84; wheat 0.17 vs 0.46; SoyNAM R8 0.35 vs 0.88) and their rank correlation across scenario–trait pairs is poor (Spearman −0.47 SoyNAM, 0.32 rice, −0.21 wheat). | Major | **Confirmed.** The ridge penalty of the GBLUP is therefore not well tuned. |
+| 2.1 | The in-fold Haseman–Elston heritability is far below REML (SoyNAM 0.44 vs 0.78; rice 0.27 vs 0.84; wheat 0.17 vs 0.46; SoyNAM R8 0.35 vs 0.88 in the review-check sample and 0.38 vs 0.88 in the pipeline sample quoted in the manuscript) and their rank correlation across scenario–trait pairs is poor (Spearman −0.47 SoyNAM, 0.32 rice, −0.21 wheat). | Major | **Confirmed.** The ridge penalty of the GBLUP is therefore not well tuned. |
 | 2.2 | A REML-penalised GBLUP has a higher realised accuracy (gain +0.04 SoyNAM, +0.03 rice, +0.06 wheat); realised accuracy varies by 0.14–0.21 across fixed heritabilities 0.05–0.95. The absolute accuracies reported are conservative for a REML-tuned model. | Major | **Confirmed.** |
 | 2.3 | Do the conclusions about the *estimators* depend on this? | — | Pre-declared sensitivity S2 (REML in-fold, subset): bias of random CV 0.292 vs 0.297 and of kNNDM-CV 0.058 vs 0.062 in SoyNAM (rice and wheat in Table S9): unchanged. A full re-run with REML was not done (stated as a limitation). |
 | 2.4 | Marker filtering uses call rate and MAF on all lines including target lines. | Minor | Uses genotypes only (allowed by the design, unlabelled target genotypes); allele frequencies for the kernel come from the pool only. No change. |

@@ -1,0 +1,6 @@
+{
+ "description": "SoyNAM RILs (40 NAM families)",
+ "source": "CRAN SoyNAM 1.6.2 (soynam.RData)",
+ "n_dropped_no_family": 46,
+ "n_markers_used": 4287
+}

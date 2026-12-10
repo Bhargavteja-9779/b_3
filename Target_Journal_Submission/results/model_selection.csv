@@ -1,0 +1,470 @@
+dataset,target_group,trait,condition,replicate,estimator,n_models,regret,kendall_tau
+rice,ADMIX,Flowering time at Aberdeen,A,0.0,rcv,4,0.0,0.0
+rice,ADMIX,Flowering time at Aberdeen,A,0.0,ccv,4,0.0,0.0
+rice,ADMIX,Flowering time at Aberdeen,A,0.0,gcv,4,0.0,0.3333333333333334
+rice,ADMIX,Flowering time at Aberdeen,A,0.0,knndm,4,0.0,0.6666666666666669
+rice,ADMIX,Flowering time at Aberdeen,A,0.0,iwcv,4,0.0,0.6666666666666669
+rice,ADMIX,Flowering time at Aberdeen,A,0.0,rcv_wc,4,0.0,1.0
+rice,ADMIX,Flowering time at Aberdeen,A,0.0,knndm_wc,4,0.07980848707264732,0.0
+rice,ADMIX,Flowering time at Arkansas,A,0.0,rcv,4,0.0,1.0
+rice,ADMIX,Flowering time at Arkansas,A,0.0,ccv,4,0.23844378675205247,-0.3333333333333334
+rice,ADMIX,Flowering time at Arkansas,A,0.0,gcv,4,0.23844378675205247,0.0
+rice,ADMIX,Flowering time at Arkansas,A,0.0,knndm,4,0.03395044357262711,0.0
+rice,ADMIX,Flowering time at Arkansas,A,0.0,iwcv,4,0.0,1.0
+rice,ADMIX,Flowering time at Arkansas,A,0.0,rcv_wc,4,0.0,1.0
+rice,ADMIX,Flowering time at Arkansas,A,0.0,knndm_wc,4,0.03395044357262711,0.3333333333333334
+rice,ADMIX,Flowering time at Faridpur,A,0.0,rcv,4,0.11407611106285448,0.3333333333333334
+rice,ADMIX,Flowering time at Faridpur,A,0.0,ccv,4,0.11407611106285448,0.3333333333333334
+rice,ADMIX,Flowering time at Faridpur,A,0.0,gcv,4,0.11407611106285448,0.3333333333333334
+rice,ADMIX,Flowering time at Faridpur,A,0.0,knndm,4,0.004482876895930021,0.6666666666666669
+rice,ADMIX,Flowering time at Faridpur,A,0.0,iwcv,4,0.11407611106285448,0.3333333333333334
+rice,ADMIX,Flowering time at Faridpur,A,0.0,rcv_wc,4,0.11407611106285448,0.3333333333333334
+rice,ADMIX,Flowering time at Faridpur,A,0.0,knndm_wc,4,0.004482876895930021,0.6666666666666669
+rice,AUS,Flowering time at Aberdeen,A,0.0,rcv,4,0.22494580744615786,-0.6666666666666669
+rice,AUS,Flowering time at Aberdeen,A,0.0,ccv,4,0.22494580744615786,-1.0
+rice,AUS,Flowering time at Aberdeen,A,0.0,gcv,4,0.22494580744615786,-0.6666666666666669
+rice,AUS,Flowering time at Aberdeen,A,0.0,knndm,4,0.22494580744615786,-1.0
+rice,AUS,Flowering time at Aberdeen,A,0.0,iwcv,4,0.22494580744615786,-1.0
+rice,AUS,Flowering time at Aberdeen,A,0.0,rcv_wc,4,0.22494580744615786,-0.6666666666666669
+rice,AUS,Flowering time at Aberdeen,A,0.0,knndm_wc,4,0.22494580744615786,-0.6666666666666669
+rice,AUS,Flowering time at Arkansas,A,0.0,rcv,4,0.0,0.3333333333333334
+rice,AUS,Flowering time at Arkansas,A,0.0,ccv,4,0.0,0.0
+rice,AUS,Flowering time at Arkansas,A,0.0,gcv,4,0.0,0.3333333333333334
+rice,AUS,Flowering time at Arkansas,A,0.0,knndm,4,0.0,0.0
+rice,AUS,Flowering time at Arkansas,A,0.0,iwcv,4,0.0,0.3333333333333334
+rice,AUS,Flowering time at Arkansas,A,0.0,rcv_wc,4,0.0,0.3333333333333334
+rice,AUS,Flowering time at Arkansas,A,0.0,knndm_wc,4,0.39335893464584654,-0.3333333333333334
+rice,AUS,Flowering time at Faridpur,A,0.0,rcv,4,0.0,0.3333333333333334
+rice,AUS,Flowering time at Faridpur,A,0.0,ccv,4,0.44515954528000606,-0.6666666666666669
+rice,AUS,Flowering time at Faridpur,A,0.0,gcv,4,0.44515954528000606,-0.3333333333333334
+rice,AUS,Flowering time at Faridpur,A,0.0,knndm,4,0.44515954528000606,-0.6666666666666669
+rice,AUS,Flowering time at Faridpur,A,0.0,iwcv,4,0.18153054014395908,0.0
+rice,AUS,Flowering time at Faridpur,A,0.0,rcv_wc,4,0.0,0.3333333333333334
+rice,AUS,Flowering time at Faridpur,A,0.0,knndm_wc,4,0.44515954528000606,-1.0
+rice,IND,Flowering time at Aberdeen,A,0.0,rcv,4,0.0,0.0
+rice,IND,Flowering time at Aberdeen,A,0.0,ccv,4,0.0,0.3333333333333334
+rice,IND,Flowering time at Aberdeen,A,0.0,gcv,4,0.0,0.0
+rice,IND,Flowering time at Aberdeen,A,0.0,knndm,4,0.0,0.3333333333333334
+rice,IND,Flowering time at Aberdeen,A,0.0,iwcv,4,0.0,0.0
+rice,IND,Flowering time at Aberdeen,A,0.0,rcv_wc,4,0.0,0.0
+rice,IND,Flowering time at Aberdeen,A,0.0,knndm_wc,4,0.0,0.3333333333333334
+rice,IND,Flowering time at Arkansas,A,0.0,rcv,4,0.07780496687123456,0.3333333333333334
+rice,IND,Flowering time at Arkansas,A,0.0,ccv,4,0.14569380366597295,0.0
+rice,IND,Flowering time at Arkansas,A,0.0,gcv,4,0.07780496687123456,0.0
+rice,IND,Flowering time at Arkansas,A,0.0,knndm,4,0.14569380366597295,0.0
+rice,IND,Flowering time at Arkansas,A,0.0,iwcv,4,0.0,0.6666666666666669
+rice,IND,Flowering time at Arkansas,A,0.0,rcv_wc,4,0.07780496687123456,0.3333333333333334
+rice,IND,Flowering time at Arkansas,A,0.0,knndm_wc,4,0.14569380366597295,-0.6666666666666669
+rice,IND,Flowering time at Faridpur,A,0.0,rcv,4,0.539188834544732,-0.3333333333333334
+rice,IND,Flowering time at Faridpur,A,0.0,ccv,4,0.539188834544732,-0.3333333333333334
+rice,IND,Flowering time at Faridpur,A,0.0,gcv,4,0.539188834544732,-0.3333333333333334
+rice,IND,Flowering time at Faridpur,A,0.0,knndm,4,0.539188834544732,-0.3333333333333334
+rice,IND,Flowering time at Faridpur,A,0.0,iwcv,4,0.0,0.0
+rice,IND,Flowering time at Faridpur,A,0.0,rcv_wc,4,0.0,0.0
+rice,IND,Flowering time at Faridpur,A,0.0,knndm_wc,4,0.539188834544732,-1.0
+rice,TEJ,Flowering time at Aberdeen,A,0.0,rcv,4,0.0,0.6666666666666669
+rice,TEJ,Flowering time at Aberdeen,A,0.0,ccv,4,0.0,0.6666666666666669
+rice,TEJ,Flowering time at Aberdeen,A,0.0,gcv,4,0.0,0.6666666666666669
+rice,TEJ,Flowering time at Aberdeen,A,0.0,knndm,4,0.0,0.6666666666666669
+rice,TEJ,Flowering time at Aberdeen,A,0.0,iwcv,4,0.0,0.6666666666666669
+rice,TEJ,Flowering time at Aberdeen,A,0.0,rcv_wc,4,0.0,1.0
+rice,TEJ,Flowering time at Aberdeen,A,0.0,knndm_wc,4,0.0,1.0
+rice,TEJ,Flowering time at Arkansas,A,0.0,rcv,4,0.0,0.6666666666666669
+rice,TEJ,Flowering time at Arkansas,A,0.0,ccv,4,0.0,0.6666666666666669
+rice,TEJ,Flowering time at Arkansas,A,0.0,gcv,4,0.0,0.6666666666666669
+rice,TEJ,Flowering time at Arkansas,A,0.0,knndm,4,0.0,0.6666666666666669
+rice,TEJ,Flowering time at Arkansas,A,0.0,iwcv,4,0.0,0.6666666666666669
+rice,TEJ,Flowering time at Arkansas,A,0.0,rcv_wc,4,0.0,0.6666666666666669
+rice,TEJ,Flowering time at Arkansas,A,0.0,knndm_wc,4,0.0,0.6666666666666669
+rice,TEJ,Flowering time at Faridpur,A,0.0,rcv,4,0.2431959464237583,0.0
+rice,TEJ,Flowering time at Faridpur,A,0.0,ccv,4,0.2431959464237583,0.3333333333333334
+rice,TEJ,Flowering time at Faridpur,A,0.0,gcv,4,0.2431959464237583,0.0
+rice,TEJ,Flowering time at Faridpur,A,0.0,knndm,4,0.2431959464237583,-0.6666666666666669
+rice,TEJ,Flowering time at Faridpur,A,0.0,iwcv,4,0.004181997946171301,0.3333333333333334
+rice,TEJ,Flowering time at Faridpur,A,0.0,rcv_wc,4,0.2431959464237583,0.0
+rice,TEJ,Flowering time at Faridpur,A,0.0,knndm_wc,4,0.2431959464237583,0.0
+rice,TRJ,Flowering time at Aberdeen,A,0.0,rcv,4,0.0,0.3333333333333334
+rice,TRJ,Flowering time at Aberdeen,A,0.0,ccv,4,0.0,0.3333333333333334
+rice,TRJ,Flowering time at Aberdeen,A,0.0,gcv,4,0.0,0.3333333333333334
+rice,TRJ,Flowering time at Aberdeen,A,0.0,knndm,4,0.0,0.0
+rice,TRJ,Flowering time at Aberdeen,A,0.0,iwcv,4,0.0,0.0
+rice,TRJ,Flowering time at Aberdeen,A,0.0,rcv_wc,4,0.0,0.3333333333333334
+rice,TRJ,Flowering time at Aberdeen,A,0.0,knndm_wc,4,0.0,0.0
+rice,TRJ,Flowering time at Arkansas,A,0.0,rcv,4,0.0,0.6666666666666669
+rice,TRJ,Flowering time at Arkansas,A,0.0,ccv,4,0.09053577748864255,0.3333333333333334
+rice,TRJ,Flowering time at Arkansas,A,0.0,gcv,4,0.09053577748864255,0.3333333333333334
+rice,TRJ,Flowering time at Arkansas,A,0.0,knndm,4,0.09053577748864255,0.3333333333333334
+rice,TRJ,Flowering time at Arkansas,A,0.0,iwcv,4,0.0,0.6666666666666669
+rice,TRJ,Flowering time at Arkansas,A,0.0,rcv_wc,4,0.0,0.6666666666666669
+rice,TRJ,Flowering time at Arkansas,A,0.0,knndm_wc,4,0.0,0.6666666666666669
+rice,TRJ,Flowering time at Faridpur,A,0.0,rcv,4,0.1273005227517825,-0.3333333333333334
+rice,TRJ,Flowering time at Faridpur,A,0.0,ccv,4,0.008302311124022826,0.0
+rice,TRJ,Flowering time at Faridpur,A,0.0,gcv,4,0.008302311124022826,0.3333333333333334
+rice,TRJ,Flowering time at Faridpur,A,0.0,knndm,4,0.008302311124022826,0.3333333333333334
+rice,TRJ,Flowering time at Faridpur,A,0.0,iwcv,4,0.1273005227517825,-0.3333333333333334
+rice,TRJ,Flowering time at Faridpur,A,0.0,rcv_wc,4,0.1273005227517825,-0.3333333333333334
+rice,TRJ,Flowering time at Faridpur,A,0.0,knndm_wc,4,0.008302311124022826,0.0
+soynam,11,protein,A,0.0,rcv,4,0.0,1.0
+soynam,11,protein,A,0.0,ccv,4,0.2066908100396066,0.0
+soynam,11,protein,A,0.0,gcv,4,0.08081614516504765,0.6666666666666669
+soynam,11,protein,A,0.0,knndm,4,0.0,0.6666666666666669
+soynam,11,protein,A,0.0,iwcv,4,0.2066908100396066,0.0
+soynam,11,protein,A,0.0,rcv_wc,4,0.0,1.0
+soynam,11,protein,A,0.0,knndm_wc,4,0.08081614516504765,0.6666666666666669
+soynam,11,protein,C,0.0,rcv,4,0.0,0.6666666666666669
+soynam,11,protein,C,0.0,ccv,4,0.0,0.6666666666666669
+soynam,11,protein,C,0.0,gcv,4,0.0,0.6666666666666669
+soynam,11,protein,C,0.0,knndm,4,0.0,0.6666666666666669
+soynam,11,protein,C,0.0,iwcv,4,0.0,0.6666666666666669
+soynam,11,protein,C,0.0,rcv_wc,4,0.0,1.0
+soynam,11,protein,C,0.0,knndm_wc,4,0.0,0.6666666666666669
+soynam,11,yield,A,0.0,rcv,4,0.05496057011579947,-0.3333333333333334
+soynam,11,yield,A,0.0,ccv,4,0.03460176503111356,0.3333333333333334
+soynam,11,yield,A,0.0,gcv,4,0.03460176503111356,0.3333333333333334
+soynam,11,yield,A,0.0,knndm,4,0.03460176503111356,0.3333333333333334
+soynam,11,yield,A,0.0,iwcv,4,0.05496057011579947,-0.3333333333333334
+soynam,11,yield,A,0.0,rcv_wc,4,0.05496057011579947,-0.3333333333333334
+soynam,11,yield,A,0.0,knndm_wc,4,0.03460176503111356,0.3333333333333334
+soynam,11,yield,C,0.0,rcv,4,0.08319056620709253,0.0
+soynam,11,yield,C,0.0,ccv,4,0.0,0.3333333333333334
+soynam,11,yield,C,0.0,gcv,4,0.0,0.6666666666666669
+soynam,11,yield,C,0.0,knndm,4,0.0,0.3333333333333334
+soynam,11,yield,C,0.0,iwcv,4,0.0,0.3333333333333334
+soynam,11,yield,C,0.0,rcv_wc,4,0.08319056620709253,0.0
+soynam,11,yield,C,0.0,knndm_wc,4,0.0,0.6666666666666669
+soynam,15,protein,A,0.0,rcv,4,0.0,1.0
+soynam,15,protein,A,0.0,ccv,4,0.0,1.0
+soynam,15,protein,A,0.0,gcv,4,0.0,0.6666666666666669
+soynam,15,protein,A,0.0,knndm,4,0.0,1.0
+soynam,15,protein,A,0.0,iwcv,4,0.0,1.0
+soynam,15,protein,A,0.0,rcv_wc,4,0.0,1.0
+soynam,15,protein,A,0.0,knndm_wc,4,0.0,1.0
+soynam,15,protein,C,0.0,rcv,4,0.0,0.3333333333333334
+soynam,15,protein,C,0.0,ccv,4,0.09604751808316486,0.3333333333333334
+soynam,15,protein,C,0.0,gcv,4,0.0,0.6666666666666669
+soynam,15,protein,C,0.0,knndm,4,0.0,0.6666666666666669
+soynam,15,protein,C,0.0,iwcv,4,0.0,0.3333333333333334
+soynam,15,protein,C,0.0,rcv_wc,4,0.0,0.6666666666666669
+soynam,15,protein,C,0.0,knndm_wc,4,0.0,0.6666666666666669
+soynam,15,yield,A,0.0,rcv,4,0.14249128736335367,0.3333333333333334
+soynam,15,yield,A,0.0,ccv,4,0.0,0.6666666666666669
+soynam,15,yield,A,0.0,gcv,4,0.0,1.0
+soynam,15,yield,A,0.0,knndm,4,0.07739343874679389,0.6666666666666669
+soynam,15,yield,A,0.0,iwcv,4,0.14249128736335367,0.3333333333333334
+soynam,15,yield,A,0.0,rcv_wc,4,0.0,0.6666666666666669
+soynam,15,yield,A,0.0,knndm_wc,4,0.07739343874679389,0.6666666666666669
+soynam,15,yield,C,0.0,rcv,4,0.0,1.0
+soynam,15,yield,C,0.0,ccv,4,0.03957316399629386,0.0
+soynam,15,yield,C,0.0,gcv,4,0.0,1.0
+soynam,15,yield,C,0.0,knndm,4,0.0,0.6666666666666669
+soynam,15,yield,C,0.0,iwcv,4,0.08920815529785994,0.0
+soynam,15,yield,C,0.0,rcv_wc,4,0.03957316399629386,0.3333333333333334
+soynam,15,yield,C,0.0,knndm_wc,4,0.0,0.6666666666666669
+soynam,2,protein,A,0.0,rcv,4,0.0,1.0
+soynam,2,protein,A,0.0,ccv,4,0.0040445303266647414,0.6666666666666669
+soynam,2,protein,A,0.0,gcv,4,0.0,0.6666666666666669
+soynam,2,protein,A,0.0,knndm,4,0.0040445303266647414,0.6666666666666669
+soynam,2,protein,A,0.0,iwcv,4,0.0040445303266647414,0.6666666666666669
+soynam,2,protein,A,0.0,rcv_wc,4,0.0040445303266647414,0.6666666666666669
+soynam,2,protein,A,0.0,knndm_wc,4,0.0040445303266647414,0.6666666666666669
+soynam,2,protein,C,0.0,rcv,4,0.0,0.3333333333333334
+soynam,2,protein,C,0.0,ccv,4,0.0,0.6666666666666669
+soynam,2,protein,C,0.0,gcv,4,0.0,0.0
+soynam,2,protein,C,0.0,knndm,4,0.0,0.6666666666666669
+soynam,2,protein,C,0.0,iwcv,4,0.0,0.3333333333333334
+soynam,2,protein,C,0.0,rcv_wc,4,0.0,0.6666666666666669
+soynam,2,protein,C,0.0,knndm_wc,4,0.0,0.6666666666666669
+soynam,2,yield,A,0.0,rcv,4,0.30110289940894286,0.3333333333333334
+soynam,2,yield,A,0.0,ccv,4,0.370229681320428,0.0
+soynam,2,yield,A,0.0,gcv,4,0.370229681320428,0.0
+soynam,2,yield,A,0.0,knndm,4,0.370229681320428,0.0
+soynam,2,yield,A,0.0,iwcv,4,0.30110289940894286,0.3333333333333334
+soynam,2,yield,A,0.0,rcv_wc,4,0.30110289940894286,0.3333333333333334
+soynam,2,yield,A,0.0,knndm_wc,4,0.370229681320428,0.0
+soynam,2,yield,C,0.0,rcv,4,0.3435105720276198,0.3333333333333334
+soynam,2,yield,C,0.0,ccv,4,0.3435105720276198,0.0
+soynam,2,yield,C,0.0,gcv,4,0.5433184452678481,-0.6666666666666669
+soynam,2,yield,C,0.0,knndm,4,0.3435105720276198,0.0
+soynam,2,yield,C,0.0,iwcv,4,0.3435105720276198,0.6666666666666669
+soynam,2,yield,C,0.0,rcv_wc,4,0.3435105720276198,-0.3333333333333334
+soynam,2,yield,C,0.0,knndm_wc,4,0.3435105720276198,0.0
+soynam,23,protein,A,0.0,rcv,4,0.07197948351516048,0.3333333333333334
+soynam,23,protein,A,0.0,ccv,4,0.0,0.3333333333333334
+soynam,23,protein,A,0.0,gcv,4,0.0,0.6666666666666669
+soynam,23,protein,A,0.0,knndm,4,0.0,0.6666666666666669
+soynam,23,protein,A,0.0,iwcv,4,0.07197948351516048,0.3333333333333334
+soynam,23,protein,A,0.0,rcv_wc,4,0.07197948351516048,0.3333333333333334
+soynam,23,protein,A,0.0,knndm_wc,4,0.0,0.6666666666666669
+soynam,23,protein,C,0.0,rcv,4,0.04933916014894629,0.3333333333333334
+soynam,23,protein,C,0.0,ccv,4,0.0,1.0
+soynam,23,protein,C,0.0,gcv,4,0.0,1.0
+soynam,23,protein,C,0.0,knndm,4,0.0,1.0
+soynam,23,protein,C,0.0,iwcv,4,0.0,0.6666666666666669
+soynam,23,protein,C,0.0,rcv_wc,4,0.04933916014894629,0.3333333333333334
+soynam,23,protein,C,0.0,knndm_wc,4,0.0,1.0
+soynam,23,yield,A,0.0,rcv,4,0.1962956796910636,0.0
+soynam,23,yield,A,0.0,ccv,4,0.09550476173931337,0.6666666666666669
+soynam,23,yield,A,0.0,gcv,4,0.09550476173931337,0.3333333333333334
+soynam,23,yield,A,0.0,knndm,4,0.09550476173931337,0.6666666666666669
+soynam,23,yield,A,0.0,iwcv,4,0.1962956796910636,0.0
+soynam,23,yield,A,0.0,rcv_wc,4,0.1962956796910636,0.0
+soynam,23,yield,A,0.0,knndm_wc,4,0.09550476173931337,0.6666666666666669
+soynam,23,yield,C,0.0,rcv,4,0.012826533774302054,-0.3333333333333334
+soynam,23,yield,C,0.0,ccv,4,0.012826533774302054,0.0
+soynam,23,yield,C,0.0,gcv,4,0.012826533774302054,0.0
+soynam,23,yield,C,0.0,knndm,4,0.012826533774302054,0.0
+soynam,23,yield,C,0.0,iwcv,4,0.17205669588109876,-0.6666666666666669
+soynam,23,yield,C,0.0,rcv_wc,4,0.012826533774302054,0.3333333333333334
+soynam,23,yield,C,0.0,knndm_wc,4,0.012826533774302054,0.0
+soynam,27,protein,A,0.0,rcv,4,0.04523452623284563,0.0
+soynam,27,protein,A,0.0,ccv,4,0.025974174549081575,0.3333333333333334
+soynam,27,protein,A,0.0,gcv,4,0.04523452623284563,0.0
+soynam,27,protein,A,0.0,knndm,4,0.04523452623284563,0.0
+soynam,27,protein,A,0.0,iwcv,4,0.04523452623284563,0.0
+soynam,27,protein,A,0.0,rcv_wc,4,0.04523452623284563,0.0
+soynam,27,protein,A,0.0,knndm_wc,4,0.04523452623284563,0.0
+soynam,27,protein,C,0.0,rcv,4,0.034870743706787444,0.3333333333333334
+soynam,27,protein,C,0.0,ccv,4,0.034870743706787444,0.3333333333333334
+soynam,27,protein,C,0.0,gcv,4,0.034870743706787444,0.3333333333333334
+soynam,27,protein,C,0.0,knndm,4,0.034870743706787444,0.3333333333333334
+soynam,27,protein,C,0.0,iwcv,4,0.034870743706787444,0.3333333333333334
+soynam,27,protein,C,0.0,rcv_wc,4,0.034870743706787444,0.3333333333333334
+soynam,27,protein,C,0.0,knndm_wc,4,0.034870743706787444,0.3333333333333334
+soynam,27,yield,A,0.0,rcv,4,0.0,0.3333333333333334
+soynam,27,yield,A,0.0,ccv,4,0.0,0.3333333333333334
+soynam,27,yield,A,0.0,gcv,4,0.0,0.6666666666666669
+soynam,27,yield,A,0.0,knndm,4,0.0,0.3333333333333334
+soynam,27,yield,A,0.0,iwcv,4,0.0,0.3333333333333334
+soynam,27,yield,A,0.0,rcv_wc,4,0.0,0.3333333333333334
+soynam,27,yield,A,0.0,knndm_wc,4,0.0,0.3333333333333334
+soynam,27,yield,C,0.0,rcv,4,0.15309869021261116,-0.3333333333333334
+soynam,27,yield,C,0.0,ccv,4,0.15309869021261116,-0.3333333333333334
+soynam,27,yield,C,0.0,gcv,4,0.15309869021261116,-0.3333333333333334
+soynam,27,yield,C,0.0,knndm,4,0.15309869021261116,-0.3333333333333334
+soynam,27,yield,C,0.0,iwcv,4,0.15309869021261116,-0.3333333333333334
+soynam,27,yield,C,0.0,rcv_wc,4,0.15309869021261116,0.0
+soynam,27,yield,C,0.0,knndm_wc,4,0.15309869021261116,-0.3333333333333334
+soynam,31,protein,A,0.0,rcv,4,0.03848569720199024,0.6666666666666669
+soynam,31,protein,A,0.0,ccv,4,0.0,1.0
+soynam,31,protein,A,0.0,gcv,4,0.0,1.0
+soynam,31,protein,A,0.0,knndm,4,0.0,1.0
+soynam,31,protein,A,0.0,iwcv,4,0.0,1.0
+soynam,31,protein,A,0.0,rcv_wc,4,0.03848569720199024,0.6666666666666669
+soynam,31,protein,A,0.0,knndm_wc,4,0.0,0.6666666666666669
+soynam,31,protein,C,0.0,rcv,4,0.0,1.0
+soynam,31,protein,C,0.0,ccv,4,0.0,1.0
+soynam,31,protein,C,0.0,gcv,4,0.0,1.0
+soynam,31,protein,C,0.0,knndm,4,0.0,1.0
+soynam,31,protein,C,0.0,iwcv,4,0.0,1.0
+soynam,31,protein,C,0.0,rcv_wc,4,0.0,1.0
+soynam,31,protein,C,0.0,knndm_wc,4,0.0,1.0
+soynam,31,yield,A,0.0,rcv,4,0.0,0.3333333333333334
+soynam,31,yield,A,0.0,ccv,4,0.0,0.3333333333333334
+soynam,31,yield,A,0.0,gcv,4,0.10054284939148656,-0.3333333333333334
+soynam,31,yield,A,0.0,knndm,4,0.0,0.3333333333333334
+soynam,31,yield,A,0.0,iwcv,4,0.0,0.3333333333333334
+soynam,31,yield,A,0.0,rcv_wc,4,0.0,0.0
+soynam,31,yield,A,0.0,knndm_wc,4,0.0,0.3333333333333334
+soynam,31,yield,C,0.0,rcv,4,0.0,1.0
+soynam,31,yield,C,0.0,ccv,4,0.0,1.0
+soynam,31,yield,C,0.0,gcv,4,0.0,1.0
+soynam,31,yield,C,0.0,knndm,4,0.0,1.0
+soynam,31,yield,C,0.0,iwcv,4,0.0,1.0
+soynam,31,yield,C,0.0,rcv_wc,4,0.0,0.6666666666666669
+soynam,31,yield,C,0.0,knndm_wc,4,0.0,0.6666666666666669
+soynam,36,protein,A,0.0,rcv,4,0.0,1.0
+soynam,36,protein,A,0.0,ccv,4,0.0,1.0
+soynam,36,protein,A,0.0,gcv,4,0.0,1.0
+soynam,36,protein,A,0.0,knndm,4,0.0,1.0
+soynam,36,protein,A,0.0,iwcv,4,0.0,1.0
+soynam,36,protein,A,0.0,rcv_wc,4,0.0,1.0
+soynam,36,protein,A,0.0,knndm_wc,4,0.0,1.0
+soynam,36,protein,C,0.0,rcv,4,0.0,0.6666666666666669
+soynam,36,protein,C,0.0,ccv,4,0.0,0.6666666666666669
+soynam,36,protein,C,0.0,gcv,4,0.0,0.6666666666666669
+soynam,36,protein,C,0.0,knndm,4,0.0,0.6666666666666669
+soynam,36,protein,C,0.0,iwcv,4,0.0,0.6666666666666669
+soynam,36,protein,C,0.0,rcv_wc,4,0.0,0.6666666666666669
+soynam,36,protein,C,0.0,knndm_wc,4,0.0,0.6666666666666669
+soynam,36,yield,A,0.0,rcv,4,0.0,1.0
+soynam,36,yield,A,0.0,ccv,4,0.1930128917896322,0.0
+soynam,36,yield,A,0.0,gcv,4,0.1930128917896322,0.3333333333333334
+soynam,36,yield,A,0.0,knndm,4,0.0,0.6666666666666669
+soynam,36,yield,A,0.0,iwcv,4,0.1930128917896322,0.6666666666666669
+soynam,36,yield,A,0.0,rcv_wc,4,0.0,0.6666666666666669
+soynam,36,yield,A,0.0,knndm_wc,4,0.0,0.6666666666666669
+soynam,36,yield,C,0.0,rcv,4,0.050703507232545686,0.0
+soynam,36,yield,C,0.0,ccv,4,0.0,1.0
+soynam,36,yield,C,0.0,gcv,4,0.050703507232545686,0.0
+soynam,36,yield,C,0.0,knndm,4,0.050703507232545686,0.3333333333333334
+soynam,36,yield,C,0.0,iwcv,4,0.09206915598852508,-0.6666666666666669
+soynam,36,yield,C,0.0,rcv_wc,4,0.050703507232545686,0.3333333333333334
+soynam,36,yield,C,0.0,knndm_wc,4,0.050703507232545686,0.3333333333333334
+soynam,40,protein,A,0.0,rcv,4,0.0,1.0
+soynam,40,protein,A,0.0,ccv,4,0.0,1.0
+soynam,40,protein,A,0.0,gcv,4,0.0,1.0
+soynam,40,protein,A,0.0,knndm,4,0.0,1.0
+soynam,40,protein,A,0.0,iwcv,4,0.05917345406224184,0.6666666666666669
+soynam,40,protein,A,0.0,rcv_wc,4,0.0,1.0
+soynam,40,protein,A,0.0,knndm_wc,4,0.0,0.6666666666666669
+soynam,40,protein,C,0.0,rcv,4,0.019476787910077398,0.3333333333333334
+soynam,40,protein,C,0.0,ccv,4,0.019476787910077398,0.0
+soynam,40,protein,C,0.0,gcv,4,0.019476787910077398,0.0
+soynam,40,protein,C,0.0,knndm,4,0.019476787910077398,0.0
+soynam,40,protein,C,0.0,iwcv,4,0.019476787910077398,0.3333333333333334
+soynam,40,protein,C,0.0,rcv_wc,4,0.019476787910077398,0.3333333333333334
+soynam,40,protein,C,0.0,knndm_wc,4,0.019476787910077398,0.0
+soynam,40,yield,A,0.0,rcv,4,0.12911906436578097,0.0
+soynam,40,yield,A,0.0,ccv,4,0.0,0.3333333333333334
+soynam,40,yield,A,0.0,gcv,4,0.0,0.0
+soynam,40,yield,A,0.0,knndm,4,0.0,0.3333333333333334
+soynam,40,yield,A,0.0,iwcv,4,0.0,0.3333333333333334
+soynam,40,yield,A,0.0,rcv_wc,4,0.0,0.3333333333333334
+soynam,40,yield,A,0.0,knndm_wc,4,0.0,0.3333333333333334
+soynam,40,yield,C,0.0,rcv,4,0.04109710530871091,0.0
+soynam,40,yield,C,0.0,ccv,4,0.0,0.6666666666666669
+soynam,40,yield,C,0.0,gcv,4,0.04109710530871091,0.3333333333333334
+soynam,40,yield,C,0.0,knndm,4,0.0,0.6666666666666669
+soynam,40,yield,C,0.0,iwcv,4,0.047548940013248636,-0.3333333333333334
+soynam,40,yield,C,0.0,rcv_wc,4,0.0,0.6666666666666669
+soynam,40,yield,C,0.0,knndm_wc,4,0.0,0.6666666666666669
+soynam,48,protein,A,0.0,rcv,4,0.0287916602645073,0.3333333333333334
+soynam,48,protein,A,0.0,ccv,4,0.0,0.6666666666666669
+soynam,48,protein,A,0.0,gcv,4,0.0,0.6666666666666669
+soynam,48,protein,A,0.0,knndm,4,0.0,0.6666666666666669
+soynam,48,protein,A,0.0,iwcv,4,0.0,1.0
+soynam,48,protein,A,0.0,rcv_wc,4,0.0287916602645073,0.3333333333333334
+soynam,48,protein,A,0.0,knndm_wc,4,0.0,0.6666666666666669
+soynam,48,protein,C,0.0,rcv,4,0.093514109974041,0.3333333333333334
+soynam,48,protein,C,0.0,ccv,4,0.093514109974041,0.0
+soynam,48,protein,C,0.0,gcv,4,0.093514109974041,0.0
+soynam,48,protein,C,0.0,knndm,4,0.093514109974041,0.0
+soynam,48,protein,C,0.0,iwcv,4,0.093514109974041,0.0
+soynam,48,protein,C,0.0,rcv_wc,4,0.093514109974041,0.0
+soynam,48,protein,C,0.0,knndm_wc,4,0.093514109974041,0.0
+soynam,48,yield,A,0.0,rcv,4,0.03697188431184789,0.3333333333333334
+soynam,48,yield,A,0.0,ccv,4,0.0,1.0
+soynam,48,yield,A,0.0,gcv,4,0.0,0.6666666666666669
+soynam,48,yield,A,0.0,knndm,4,0.02291048810429841,0.6666666666666669
+soynam,48,yield,A,0.0,iwcv,4,0.0,0.6666666666666669
+soynam,48,yield,A,0.0,rcv_wc,4,0.0,0.6666666666666669
+soynam,48,yield,A,0.0,knndm_wc,4,0.02291048810429841,0.3333333333333334
+soynam,48,yield,C,0.0,rcv,4,0.0,0.3333333333333334
+soynam,48,yield,C,0.0,ccv,4,0.0,0.3333333333333334
+soynam,48,yield,C,0.0,gcv,4,0.0,0.3333333333333334
+soynam,48,yield,C,0.0,knndm,4,0.0,0.3333333333333334
+soynam,48,yield,C,0.0,iwcv,4,0.0,0.3333333333333334
+soynam,48,yield,C,0.0,rcv_wc,4,0.0,0.6666666666666669
+soynam,48,yield,C,0.0,knndm_wc,4,0.0,0.3333333333333334
+soynam,6,protein,A,0.0,rcv,4,0.0,0.6666666666666669
+soynam,6,protein,A,0.0,ccv,4,0.0,0.6666666666666669
+soynam,6,protein,A,0.0,gcv,4,0.0,0.6666666666666669
+soynam,6,protein,A,0.0,knndm,4,0.0,0.6666666666666669
+soynam,6,protein,A,0.0,iwcv,4,0.0,0.6666666666666669
+soynam,6,protein,A,0.0,rcv_wc,4,0.0,0.6666666666666669
+soynam,6,protein,A,0.0,knndm_wc,4,0.0,0.6666666666666669
+soynam,6,protein,C,0.0,rcv,4,0.0,0.6666666666666669
+soynam,6,protein,C,0.0,ccv,4,0.0,1.0
+soynam,6,protein,C,0.0,gcv,4,0.0,0.6666666666666669
+soynam,6,protein,C,0.0,knndm,4,0.0,1.0
+soynam,6,protein,C,0.0,iwcv,4,0.0,0.6666666666666669
+soynam,6,protein,C,0.0,rcv_wc,4,0.0,1.0
+soynam,6,protein,C,0.0,knndm_wc,4,0.0,1.0
+soynam,6,yield,A,0.0,rcv,4,0.001747272375617115,0.6666666666666669
+soynam,6,yield,A,0.0,ccv,4,0.04381674217933407,0.0
+soynam,6,yield,A,0.0,gcv,4,0.001747272375617115,0.6666666666666669
+soynam,6,yield,A,0.0,knndm,4,0.001747272375617115,0.3333333333333334
+soynam,6,yield,A,0.0,iwcv,4,0.0,1.0
+soynam,6,yield,A,0.0,rcv_wc,4,0.001747272375617115,0.6666666666666669
+soynam,6,yield,A,0.0,knndm_wc,4,0.001747272375617115,0.3333333333333334
+soynam,6,yield,C,0.0,rcv,4,0.05158285051133239,0.0
+soynam,6,yield,C,0.0,ccv,4,0.0,0.6666666666666669
+soynam,6,yield,C,0.0,gcv,4,0.0344039993929981,0.6666666666666669
+soynam,6,yield,C,0.0,knndm,4,0.0,0.6666666666666669
+soynam,6,yield,C,0.0,iwcv,4,0.0,1.0
+soynam,6,yield,C,0.0,rcv_wc,4,0.0344039993929981,0.3333333333333334
+soynam,6,yield,C,0.0,knndm_wc,4,0.0,0.6666666666666669
+wheat,1,GY_env1,A,0.0,rcv,4,0.19008004555368463,0.3333333333333334
+wheat,1,GY_env1,A,0.0,ccv,4,0.0,0.6666666666666669
+wheat,1,GY_env1,A,0.0,gcv,4,0.0,0.6666666666666669
+wheat,1,GY_env1,A,0.0,knndm,4,0.0,0.6666666666666669
+wheat,1,GY_env1,A,0.0,iwcv,4,0.19008004555368463,0.3333333333333334
+wheat,1,GY_env1,A,0.0,rcv_wc,4,0.19008004555368463,0.0
+wheat,1,GY_env1,A,0.0,knndm_wc,4,0.19008004555368463,-0.6666666666666669
+wheat,1,GY_env4,A,0.0,rcv,4,0.13055429828634169,0.6666666666666669
+wheat,1,GY_env4,A,0.0,ccv,4,0.13055429828634169,0.0
+wheat,1,GY_env4,A,0.0,gcv,4,0.0,0.6666666666666669
+wheat,1,GY_env4,A,0.0,knndm,4,0.0,0.6666666666666669
+wheat,1,GY_env4,A,0.0,iwcv,4,0.13055429828634169,0.3333333333333334
+wheat,1,GY_env4,A,0.0,rcv_wc,4,0.0,1.0
+wheat,1,GY_env4,A,0.0,knndm_wc,4,0.0,0.3333333333333334
+wheat,3,GY_env1,A,0.0,rcv,4,0.06929745768069331,0.3333333333333334
+wheat,3,GY_env1,A,0.0,ccv,4,0.06929745768069331,0.3333333333333334
+wheat,3,GY_env1,A,0.0,gcv,4,0.06929745768069331,0.0
+wheat,3,GY_env1,A,0.0,knndm,4,0.06929745768069331,0.6666666666666669
+wheat,3,GY_env1,A,0.0,iwcv,4,0.06929745768069331,0.3333333333333334
+wheat,3,GY_env1,A,0.0,rcv_wc,4,0.06929745768069331,0.0
+wheat,3,GY_env1,A,0.0,knndm_wc,4,0.06929745768069331,0.3333333333333334
+wheat,3,GY_env4,A,0.0,rcv,4,0.106676605211801,0.3333333333333334
+wheat,3,GY_env4,A,0.0,ccv,4,0.106676605211801,0.0
+wheat,3,GY_env4,A,0.0,gcv,4,0.106676605211801,0.3333333333333334
+wheat,3,GY_env4,A,0.0,knndm,4,0.106676605211801,-0.3333333333333334
+wheat,3,GY_env4,A,0.0,iwcv,4,0.106676605211801,0.0
+wheat,3,GY_env4,A,0.0,rcv_wc,4,0.106676605211801,0.3333333333333334
+wheat,3,GY_env4,A,0.0,knndm_wc,4,0.3219465375505123,-1.0
+wheat,5,GY_env1,A,0.0,rcv,4,0.00931685321633241,0.0
+wheat,5,GY_env1,A,0.0,ccv,4,0.00931685321633241,0.3333333333333334
+wheat,5,GY_env1,A,0.0,gcv,4,0.00931685321633241,0.3333333333333334
+wheat,5,GY_env1,A,0.0,knndm,4,0.00931685321633241,0.3333333333333334
+wheat,5,GY_env1,A,0.0,iwcv,4,0.00931685321633241,0.0
+wheat,5,GY_env1,A,0.0,rcv_wc,4,0.00931685321633241,-0.3333333333333334
+wheat,5,GY_env1,A,0.0,knndm_wc,4,0.00931685321633241,0.3333333333333334
+wheat,5,GY_env4,A,0.0,rcv,4,0.02124314531372498,0.0
+wheat,5,GY_env4,A,0.0,ccv,4,0.02124314531372498,0.0
+wheat,5,GY_env4,A,0.0,gcv,4,0.06519543831931726,-0.3333333333333334
+wheat,5,GY_env4,A,0.0,knndm,4,0.02124314531372498,0.0
+wheat,5,GY_env4,A,0.0,iwcv,4,0.02124314531372498,0.0
+wheat,5,GY_env4,A,0.0,rcv_wc,4,0.02124314531372498,0.0
+wheat,5,GY_env4,A,0.0,knndm_wc,4,0.02124314531372498,0.3333333333333334
+wheat,6,GY_env1,A,0.0,rcv,4,0.0304794887088492,0.3333333333333334
+wheat,6,GY_env1,A,0.0,ccv,4,0.0304794887088492,0.3333333333333334
+wheat,6,GY_env1,A,0.0,gcv,4,0.0,0.6666666666666669
+wheat,6,GY_env1,A,0.0,knndm,4,0.0304794887088492,0.3333333333333334
+wheat,6,GY_env1,A,0.0,iwcv,4,0.0304794887088492,0.3333333333333334
+wheat,6,GY_env1,A,0.0,rcv_wc,4,0.0304794887088492,0.6666666666666669
+wheat,6,GY_env1,A,0.0,knndm_wc,4,0.0304794887088492,0.6666666666666669
+wheat,6,GY_env4,A,0.0,rcv,4,0.028088989995743274,0.6666666666666669
+wheat,6,GY_env4,A,0.0,ccv,4,0.028088989995743274,0.6666666666666669
+wheat,6,GY_env4,A,0.0,gcv,4,0.028088989995743274,0.3333333333333334
+wheat,6,GY_env4,A,0.0,knndm,4,0.028088989995743274,0.6666666666666669
+wheat,6,GY_env4,A,0.0,iwcv,4,0.028088989995743274,0.6666666666666669
+wheat,6,GY_env4,A,0.0,rcv_wc,4,0.028088989995743274,0.6666666666666669
+wheat,6,GY_env4,A,0.0,knndm_wc,4,0.028088989995743274,0.3333333333333334
+wheat,7,GY_env1,A,0.0,rcv,4,0.01894202102522563,0.3333333333333334
+wheat,7,GY_env1,A,0.0,ccv,4,0.0,0.6666666666666669
+wheat,7,GY_env1,A,0.0,gcv,4,0.01894202102522563,0.3333333333333334
+wheat,7,GY_env1,A,0.0,knndm,4,0.01894202102522563,0.3333333333333334
+wheat,7,GY_env1,A,0.0,iwcv,4,0.01894202102522563,0.3333333333333334
+wheat,7,GY_env1,A,0.0,rcv_wc,4,0.01894202102522563,0.6666666666666669
+wheat,7,GY_env1,A,0.0,knndm_wc,4,0.01894202102522563,0.6666666666666669
+wheat,7,GY_env4,A,0.0,rcv,4,0.0,0.6666666666666669
+wheat,7,GY_env4,A,0.0,ccv,4,0.0,0.0
+wheat,7,GY_env4,A,0.0,gcv,4,0.0,0.6666666666666669
+wheat,7,GY_env4,A,0.0,knndm,4,0.0,0.6666666666666669
+wheat,7,GY_env4,A,0.0,iwcv,4,0.0,0.6666666666666669
+wheat,7,GY_env4,A,0.0,rcv_wc,4,0.0,1.0
+wheat,7,GY_env4,A,0.0,knndm_wc,4,0.0,0.6666666666666669
+wheat,8,GY_env1,A,0.0,rcv,4,0.032360759770105774,0.3333333333333334
+wheat,8,GY_env1,A,0.0,ccv,4,0.0,0.6666666666666669
+wheat,8,GY_env1,A,0.0,gcv,4,0.032360759770105774,0.3333333333333334
+wheat,8,GY_env1,A,0.0,knndm,4,0.0,1.0
+wheat,8,GY_env1,A,0.0,iwcv,4,0.032360759770105774,0.3333333333333334
+wheat,8,GY_env1,A,0.0,rcv_wc,4,0.032360759770105774,0.6666666666666669
+wheat,8,GY_env1,A,0.0,knndm_wc,4,0.0,1.0
+wheat,8,GY_env4,A,0.0,rcv,4,0.0,0.6666666666666669
+wheat,8,GY_env4,A,0.0,ccv,4,0.0,1.0
+wheat,8,GY_env4,A,0.0,gcv,4,0.05428056780796059,0.6666666666666669
+wheat,8,GY_env4,A,0.0,knndm,4,0.05428056780796059,0.6666666666666669
+wheat,8,GY_env4,A,0.0,iwcv,4,0.0,1.0
+wheat,8,GY_env4,A,0.0,rcv_wc,4,0.0,0.0
+wheat,8,GY_env4,A,0.0,knndm_wc,4,0.05428056780796059,0.6666666666666669

@@ -1,0 +1,25 @@
+pool_size,n_target,step,seconds,peak_rss_mb
+500,140,kernel + distance matrix,0.0227,803.7
+500,140,one GBLUP fit (n_pool),0.0066,803.7
+500,140,random 5-fold CV (1 repeat),0.0191,803.7
+500,140,Ward linkage,0.0023,803.7
+500,140,cluster-CV folds + CV,0.0187,803.7
+500,140,kNNDM fold search (5 q x 50 candidates),0.119,803.7
+500,140,kNNDM-CV given folds,0.0227,803.7
+500,140,CD/PEV theory (REML + PEV),0.05,803.7
+1000,140,kernel + distance matrix,0.0512,803.7
+1000,140,one GBLUP fit (n_pool),0.0293,803.7
+1000,140,random 5-fold CV (1 repeat),0.1056,803.7
+1000,140,Ward linkage,0.0137,803.7
+1000,140,cluster-CV folds + CV,0.0945,803.7
+1000,140,kNNDM fold search (5 q x 50 candidates),0.3009,803.7
+1000,140,kNNDM-CV given folds,0.1023,803.7
+1000,140,CD/PEV theory (REML + PEV),0.3109,803.7
+1500,140,kernel + distance matrix,0.1147,803.7
+1500,140,one GBLUP fit (n_pool),0.0866,803.7
+1500,140,random 5-fold CV (1 repeat),0.2215,803.7
+1500,140,Ward linkage,0.0313,803.7
+1500,140,cluster-CV folds + CV,0.2431,803.7
+1500,140,kNNDM fold search (5 q x 50 candidates),0.6142,803.7
+1500,140,kNNDM-CV given folds,0.2467,803.7
+1500,140,CD/PEV theory (REML + PEV),0.9855,803.7

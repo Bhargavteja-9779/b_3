@@ -1,6 +1,6 @@
 [Date]
 
-To the Editor, Frontiers in Plant Science (specialty section Plant Breeding)
+To the Editor, Frontiers in Plant Science (suggested specialty section: Plant Breeding; to be confirmed by the submitting author)
 
 Dear Editor,
 
@@ -10,9 +10,9 @@ Breeders use cross-validation inside a training population to decide whether a g
 
 The main findings are practical. Random cross-validation over-estimated the deployment accuracy in all three datasets (mean signed error between {{se.wheat.rcv.mean_signed_error|s2}} and {{se.rice.rcv.mean_signed_error|s2}}), and so did importance weighting and CD/PEV theory. Genomic distance matching reduced the bias but did not outperform withholding whole groups or clusters, or recalibrating random cross-validation with the accuracies of earlier groups. Only {{pcount.supported}} of {{pcount.n_tests}} pre-specified comparisons of the proposed estimator were supported, and none against the group-aware estimators. We report this negative result in full because it changes the advice that follows from the work: validate for the deployment that is intended, and report an interval, not a single value. The group-conformal intervals have nominal coverage but are wide, and we say so.
 
-We would like to draw attention to how the study was conducted. The experimental design, the primary endpoint, the decision rules and the random seeds were fixed before the full run, and the {{design.n_deviations}} deviations from the design are logged and reported with their reasons. Every result number in the manuscript is generated from machine-written result files (descriptive numbers such as dataset sizes come from the data files, and a few quantities taken from the literature or the study design are stated in the text), and the complete code, configuration, per-scenario results and tests are provided so that the analysis can be repeated with one command. A generative AI system was used to help write the code and the manuscript, and this is disclosed in the Generative AI statement; the authors are responsible for the content.
+We would like to draw attention to how the study was conducted. The experimental design, the primary endpoint, the decision rules and the random seeds were fixed before the full run, and the {{design.n_deviations}} deviations from the design are logged and reported with their reasons, including three analyses that were added after results had been seen and are labelled exploratory. Every result number in the manuscript is generated from machine-written result files (descriptive numbers such as dataset sizes come from the data files, and a few quantities taken from the literature or the study design are stated in the text), and the complete code, configuration, per-scenario results and tests are provided so that the analysis can be repeated with one command. A generative AI system was used to help write the code and the manuscript, and this is disclosed in the Generative AI statement; the authors are responsible for the content.
 
-The work has not been published and is not under consideration elsewhere. The datasets are public and their sources and licences are given in the manuscript. [Statement on conflicts of interest, funding and author contributions to be completed by the submitting author.] [Suggested reviewers and the corresponding author's details to be completed by the submitting author.]
+[The submitting author must confirm that the work has not been published and is not under consideration elsewhere.] The datasets are public and their sources and licences are given in the manuscript. [Statement on conflicts of interest, funding and author contributions to be completed by the submitting author.] [Suggested reviewers and the corresponding author's details to be completed by the submitting author.]
 
 Sincerely,
 

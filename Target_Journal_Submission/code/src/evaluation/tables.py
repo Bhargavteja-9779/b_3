@@ -127,6 +127,10 @@ def make_all_tables(cfg):
         e_ = pd.read_csv(ld); g = e_.groupby("dataset").agg(scenario_traits=("rli_lin", "size"), extrapolated=("extrapolated", "mean"), mean_slope=("slope", "mean")).reset_index(); g["dataset"] = g.dataset.map(DS_LAB)
         g.columns = ["Dataset", "Scenario-traits", "Share extrapolated", "Mean ladder slope"]; _save(g.round(3), out, "tableS3_ladder_summary")
     _compact(res, out)
+    E_ = pd.read_csv(res / "estimator_error_table.csv"); E_ = E_[(E_.model != "gblup") & E_.estimator.isin(MAIN)][["dataset", "model", "estimator", "n", "bias", "mae", "rmse", "spearman"]].copy()
+    if len(E_):
+        E_["dataset"] = E_.dataset.map(DS_LAB); E_["estimator"] = E_.estimator.map(lambda e: LAB.get(e, e)); E_.columns = ["Dataset", "Model", "Estimator", "Cells", "Bias", "MAE", "RMSE", "Spearman rho"]
+        _save_raw(E_.round(3), out, "tableS17_secondary_models")
     tb = res / "trait_breakdown.csv"
     if tb.exists() and tb.stat().st_size > 5:
         B = pd.read_csv(tb); cols = ["dataset", "trait", "n_cells", "n_groups", "mean_realised"] + [f"{k}_{e}" for e in ("rcv", "ccv", "gcv", "cd_theory", "knndm", "null_mean") for k in ("bias", "mae")]
