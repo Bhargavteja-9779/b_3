@@ -27,7 +27,7 @@ Every number in the prose must come from a `{{token}}` (see claims_ledger.csv). 
 
 All design constants match: True
 
-Hard-coded numeric strings in prose: 55
+Hard-coded numeric strings in prose: 71
 
 | file | number | context |
 |---|---|---|
@@ -77,12 +77,28 @@ Hard-coded numeric strings in prose: 55
 | 03_methods.md | 10 | …quires a significant cluster bootstrap and a 10% lower MAE. Because cells that sha… |
 | 03_methods.md | 10 | …from a cluster bootstrap over target groups (10,000 resamples). Signed errors (bia… |
 | 03_methods.md | 000 | …m a cluster bootstrap over target groups (10,000 resamples). Signed errors (bias), … |
-| 03_methods.md | 2.8 | …## 2.8 Ablations and sensitivity analyses… |
+| 03_methods.md | 2.8 | …## 2.8 Extension components: relatedness … |
+| 03_methods.md | 80 | …: random folds, Ward-cluster folds at *q* ∈ {80, 40, 20, 10, 5} (one balanced rand… |
+| 03_methods.md | 40 | …ndom folds, Ward-cluster folds at *q* ∈ {80, 40, 20, 10, 5} (one balanced random c… |
+| 03_methods.md | 20 | … folds, Ward-cluster folds at *q* ∈ {80, 40, 20, 10, 5} (one balanced random clust… |
+| 03_methods.md | 10 | …ds, Ward-cluster folds at *q* ∈ {80, 40, 20, 10, 5} (one balanced random cluster-t… |
+| 03_methods.md | 5 | …Ward-cluster folds at *q* ∈ {80, 40, 20, 10, 5} (one balanced random cluster-to-f… |
+| 03_methods.md | 1 | … be non-positive and the result clipped to [−1, 1]; a variant uses non-increasing… |
+| 03_methods.md | 1 | … non-positive and the result clipped to [−1, 1]; a variant uses non-increasing is… |
+| 03_methods.md | 90 | …**Group-conformal intervals.** The 90% interval for a cell is the (raw o… |
+| 03_methods.md | 0.9 | …et-recalibrated) estimate plus or minus the ⌈0.9(*m* + 1)⌉-th smallest absolute res… |
+| 03_methods.md | 1 | …rated) estimate plus or minus the ⌈0.9(*m* + 1)⌉-th smallest absolute residual am… |
+| 03_methods.md | 0.3 | …**Decision-level errors.** For thresholds of 0.3 and 0.5 (fixed in advance) an esti… |
+| 03_methods.md | 0.5 | …on-level errors.** For thresholds of 0.3 and 0.5 (fixed in advance) an estimator sa… |
+| 03_methods.md | 2.9 | …## 2.9 Ablations and sensitivity analyses… |
 | 03_methods.md | 0 | …ations and sensitivity analyses On replicate 0 and for GBLUP we ablated the propo… |
 | 03_methods.md | 20 | …to-fold assignment, a fixed resolution *q* = 20, a Euclidean principal-coordinate … |
 | 03_methods.md | 10 | … of the genomic distance, matching with only 10% or 50% of the target genotypes, a… |
 | 03_methods.md | 50 | … genomic distance, matching with only 10% or 50% of the target genotypes, and a ps… |
 | 03_methods.md | 10 | …robustness set on a pre-declared subset used 10 instead of 5 folds, REML instead o… |
 | 03_methods.md | 5 | … on a pre-declared subset used 10 instead of 5 folds, REML instead of Haseman–Els… |
-| 03_methods.md | 2.9 | …## 2.9 Leakage controls, reproducibility … |
+| 03_methods.md | 2.10 | …## 2.10 Leakage controls, reproducibility … |
 | 03_methods.md | 20261210 | …from a master seed declared before the runs (20261210). The complete code, configuration… |
+| 06_backmatter.md | 1.6 | …sets are public: SoyNAM (CRAN package SoyNAM 1.6.2), the CIMMYT wheat data (CRAN pa… |
+| 06_backmatter.md | 1.1 | …2), the CIMMYT wheat data (CRAN package BGLR 1.1.4) and the Rice Diversity Panel 1 … |
+| 06_backmatter.md | 1 | …age BGLR 1.1.4) and the Rice Diversity Panel 1 44K data (ricediversity.org). The … |

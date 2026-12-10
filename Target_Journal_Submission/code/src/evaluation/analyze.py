@@ -7,6 +7,7 @@ from ..statistics.tests import paired_abs_error_test, holm, cluster_bootstrap
 
 CORE = ["rcv", "iwcv", "ccv", "gcv", "cd_theory", "knndm"]
 WC = ["rcv_wc", "ccv_wc", "knndm_wc"]
+EXT = ["rli_lin", "rli_iso"]
 ABL = ["knndm_rand", "knndm_q20", "knndm_pc", "knndm_pseudo", "knndm_t10", "knndm_t50"]
 
 def to_wide(rows):
@@ -40,8 +41,14 @@ def cells(w, estimators):
 def analyze(res_dir, cfg):
     res = pathlib.Path(res_dir)
     rows = pd.read_csv(res / "raw_results.csv"); diag = pd.read_csv(res / "diagnostics.csv")
-    w = add_null_baseline(to_wide(rows)); w.to_csv(res / "wide_results.csv", index=False)
-    ests = [e for e in CORE + WC + ABL + ["null_mean"] if e in w.columns]
+    w = add_null_baseline(to_wide(rows))
+    lp = res / "ladder_estimates.csv"
+    if lp.exists() and lp.stat().st_size > 5:                       # Addendum A / N1: GBLUP only
+        le = pd.read_csv(lp)[["scenario", "trait", "rli_lin", "rli_iso", "extrapolated", "u_target", "slope", "n_designs"]]
+        w = w.merge(le, on=["scenario", "trait"], how="left"); isg = w.model != "gblup"
+        for c_ in ("rli_lin", "rli_iso"): w.loc[isg, c_] = np.nan
+    w.to_csv(res / "wide_results.csv", index=False)
+    ests = [e for e in CORE + EXT + WC + ABL + ["null_mean"] if e in w.columns]
     C = cells(w, ests); C.to_csv(res / "cells.csv", index=False)
     M, S = {}, {}
     nb = cfg["stats"]["bootstrap"]
@@ -78,7 +85,24 @@ def analyze(res_dir, cfg):
             # pre-registered rule: Holm-adjusted Wilcoxon p < alpha AND >= 10 % reduction of the MEDIAN |error|; 'supported_strict' additionally needs the cluster-bootstrap test
             r["supported"] = bool(r["wilcoxon_p_holm"] < cfg["stats"]["alpha"] and r["med_rel_reduction"] >= cfg["stats"]["min_rel_reduction"])
             r["supported_strict"] = bool(r["supported"] and r["boot_p_holm"] < cfg["stats"]["alpha"] and r["rel_reduction"] >= cfg["stats"]["min_rel_reduction"])
-    for fam in ("primary", "null"):
+    # Addendum A / N1: ladder estimators vs the six comparators, separate Holm family (exploratory-secondary)
+    lad = []
+    for pe in EXT:
+        if pe not in g0.columns: continue
+        for d, g in g0.groupby("dataset"):
+            for b in ["rcv", "iwcv", "ccv", "gcv", "cd_theory", "knndm"]:
+                sub = g.dropna(subset=["err_" + pe, "err_" + b]) if ("err_" + pe) in g.columns else g.iloc[0:0]
+                if len(sub) < 6: continue
+                r = paired_abs_error_test(sub["err_" + pe], sub["err_" + b], sub.target_group, nb, seed=17); r.update(dataset=d, proposed=pe, baseline=b); lad.append(r)
+    ok = [i for i, r in enumerate(lad) if not np.isnan(r["wilcoxon_p"])]
+    if ok:
+        adj, adjb = holm([lad[i]["wilcoxon_p"] for i in ok]), holm([lad[i]["boot_p"] for i in ok])
+        for j, i in enumerate(ok):
+            r = lad[i]; r["family"] = "ladder"; r["wilcoxon_p_holm"] = float(adj[j]); r["boot_p_holm"] = float(adjb[j])
+            r["supported"] = bool(r["wilcoxon_p_holm"] < cfg["stats"]["alpha"] and r["med_rel_reduction"] >= cfg["stats"]["min_rel_reduction"])
+            r["supported_strict"] = bool(r["supported"] and r["boot_p_holm"] < cfg["stats"]["alpha"] and r["rel_reduction"] >= cfg["stats"]["min_rel_reduction"])
+    pairs += lad
+    for fam in ("primary", "null", "ladder"):
         ok = [i for i, r in enumerate(pairs) if r.get("family") == fam and not np.isnan(r.get("wilcoxon_p_group", np.nan))]
         if ok:
             for j, a in zip(ok, holm([pairs[i]["wilcoxon_p_group"] for i in ok])):
@@ -169,6 +193,17 @@ def analyze(res_dir, cfg):
         r = g.realized.clip(-0.95, 0.95); se = (1 - r ** 2) / np.sqrt(np.maximum(g.n_target - 3, 1))
         nf.append(dict(dataset=d, mean_se_realized=float(se.mean()), mae_floor=float(np.sqrt(2 / np.pi) * se.mean()), median_n_target=float(g.n_target.median())))
     pd.DataFrame(nf).to_csv(res / "noise_floor.csv", index=False); S["noise_floor"] = nf
+    # ---- N1 strata: RLI error for scenario-traits where the target distance lies inside vs outside the ladder range (flag fixed in the addendum; descriptive) ----
+    if "extrapolated" in w.columns:
+        st = []; wg_ = w[(w.model == "gblup")].dropna(subset=["rli_lin"]).copy(); wg_["ex"] = wg_["extrapolated"].astype(str).str.lower().isin(["true", "1", "1.0"])
+        for (d, ex), g in wg_.groupby(["dataset", "ex"]):
+            for e in ["rli_lin", "rli_iso", "rcv", "knndm"]:
+                err = (g[e] - g.realized).dropna(); st.append(dict(dataset=d, extrapolated=bool(ex), estimator=e, n=int(len(err)), bias=float(err.mean()), mae=float(err.abs().mean())))
+        pd.DataFrame(st).to_csv(res / "ladder_strata.csv", index=False); S["ladder_strata"] = st
+    from .intervals import analyze_extension
+    if True:
+        C_ = C[C.model == "gblup"].copy()
+        S["extension"] = {k: v for k, v in analyze_extension(C_, cfg, res).items()}
     M["n_scenarios"] = int(w.scenario.nunique()); M["n_cells_gblup"] = int(len(g0)); M["datasets"] = sorted(w.dataset.unique().tolist())
     (res / "metrics.json").write_text(json.dumps(M, indent=1, default=float)); (res / "statistics.json").write_text(json.dumps(S, indent=1, default=float))
     return M, S

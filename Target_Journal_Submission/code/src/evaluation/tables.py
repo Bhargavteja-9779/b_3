@@ -55,3 +55,19 @@ def make_all_tables(cfg):
         rows.append({"Dataset": DS_LAB[d], "Target groups": ", ".join(map(str, s["targets"])) if s["targets"] != "all" else "all", "Traits": ", ".join(s["traits"]) if isinstance(s["traits"], list) else s["traits"],
                      "Conditions": ", ".join(s["conditions"]), "Replicates": ", ".join(map(str, s["replicates"])), "Secondary models": ", ".join(cfg["models"]["secondary"])})
     _save(pd.DataFrame(rows), out, "tableS2_secondary_subset")
+    for nm, name, cols, ren in (
+        ("recalibration_table.csv", "table9_recalibration", ["dataset", "estimator", "method", "n", "bias", "mae", "mae_lo", "mae_hi"], ["Dataset", "Estimator", "Calibration", "Cells", "Bias", "MAE", "MAE 95% CI low", "MAE 95% CI high"]),
+        ("conformal_table.csv", "table10_conformal", ["dataset", "estimator", "method", "scope", "n", "n_groups", "coverage", "cov_lo", "cov_hi", "group_coverage", "mean_width"], ["Dataset", "Estimator", "Centre", "Calibrated on", "Cells", "Groups", "Coverage", "Cov. CI low", "Cov. CI high", "Mean per-group coverage", "Mean width"]),
+        ("decision_table.csv", "table11_decision", ["dataset", "estimator", "tau", "n", "fgr", "fgr_lo", "fgr_hi", "fsr", "fsr_lo", "fsr_hi", "bacc"], ["Dataset", "Estimator", "Threshold", "Cells", "False-go", "FG low", "FG high", "False-stop", "FS low", "FS high", "Balanced accuracy"])):
+        pth = res / nm
+        if pth.exists() and pth.stat().st_size > 5:
+            T_ = pd.read_csv(pth)[cols].copy(); T_["dataset"] = T_.dataset.map(DS_LAB); T_["estimator"] = T_.estimator.map(lambda e: LAB.get(e, e)); T_.columns = ren; _save(T_.round(3), out, name)
+    P_ = pd.read_csv(res / "paired_tests.csv"); L_ = P_[P_.family == "ladder"] if "family" in P_.columns else P_.iloc[0:0]
+    if len(L_):
+        t = L_[["dataset", "proposed", "baseline", "n_units", "n_clusters", "mae_a", "mae_b", "med_rel_reduction", "wilcoxon_p_holm", "boot_p_holm", "supported", "supported_strict"]].copy()
+        t["dataset"] = t.dataset.map(DS_LAB); t["proposed"] = t.proposed.map(lambda e: LAB.get(e, e)); t["baseline"] = t.baseline.map(lambda e: LAB.get(e, e))
+        t.columns = ["Dataset", "Proposed", "Baseline", "Cells", "Groups", "MAE proposed", "MAE baseline", "Rel. reduction of median |error|", "Holm p (Wilcoxon)", "Holm p (bootstrap)", "Supported", "Supported (strict)"]; _save(t.round(4), out, "table12_ladder_tests")
+    ld = res / "ladder_estimates.csv"
+    if ld.exists() and ld.stat().st_size > 5:
+        e_ = pd.read_csv(ld); g = e_.groupby("dataset").agg(scenario_traits=("rli_lin", "size"), extrapolated=("extrapolated", "mean"), mean_slope=("slope", "mean")).reset_index(); g["dataset"] = g.dataset.map(DS_LAB)
+        g.columns = ["Dataset", "Scenario-traits", "Share extrapolated", "Mean ladder slope"]; _save(g.round(3), out, "tableS3_ladder_summary")

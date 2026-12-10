@@ -46,10 +46,19 @@ class Tokens:
                                   ("noise_floor.csv", ("dataset",), ["mean_se_realized", "mae_floor", "median_n_target"], "noise"),
                                   ("win_rates.csv", ("dataset", "estimator"), ["win_rate", "n"], "win"),
                                   ("error_analysis_corr.csv", ("estimator", "variable"), ["spearman", "n"], "ea"),
+                                  ("recalibration_table.csv", ("dataset", "estimator", "method"), ["n", "bias", "mae", "mae_lo", "mae_hi"], "recal"),
+                                  ("conformal_table.csv", ("dataset", "estimator", "method", "scope"), ["coverage", "cov_lo", "cov_hi", "group_coverage", "mean_width", "n_groups", "frac_groups_ge_80pct"], "cf"),
+                                  ("decision_table.csv", ("dataset", "estimator", "tau"), ["fgr", "fgr_lo", "fgr_hi", "fsr", "fsr_lo", "fsr_hi", "bacc", "n"], "dec"),
+                                  ("recal_paired_tests.csv", ("dataset", "proposed", "baseline"), ["mae_a", "mae_b", "wilcoxon_p_holm", "med_rel_reduction", "rel_reduction", "rank_biserial"], "rp"),
                                   ("relatedness_gap_table.csv", ("scheme", "dataset"), ["n", "spearman_W_vs_optimism"], "gap")):
             t = rd(n)
             if t is None: continue
             if src == "gap": t["dataset"] = t.get("dataset", pd.Series(["all"] * len(t))).fillna("all")
+            if src == "pt":      # primary rows (proposed = knndm) keep the short key pt.<dataset>.<baseline>; ladder rows get ptl.<dataset>.<proposed>.<baseline>
+                for _, r in t[t.proposed != "knndm"].iterrows():
+                    for c in cols:
+                        if c in r and not (isinstance(r[c], float) and np.isnan(r[c])): self.put(f"ptl.{r.dataset}.{r.proposed}.{r.baseline}.{c}", r[c], n)
+                t = t[t.proposed == "knndm"]
             for _, r in t.iterrows():
                 for c in cols:
                     if c in r and not (isinstance(r[c], float) and np.isnan(r[c])):

@@ -68,3 +68,10 @@ sensitivity:        # Exp 6 robustness analyses (GBLUP, replicate 0)
   soynam: {targets: [2, 6, 11, 15, 23, 27, 31, 36, 40, 48], traits: [yield, protein], conditions: [A, C]}
   rice:   {targets: all, traits: first3, conditions: [A]}
   wheat:  {targets: all, traits: [GY_env1, GY_env4], conditions: [A]}
+ladder:             # Addendum A / N1: relatedness-ladder interpolation (GBLUP)
+  qs: [80, 40, 20, 10, 5]
+conformal:          # Addendum A / N2-N3
+  alpha: 0.10
+  min_calibration_cells: 10
+  thresholds: [0.3, 0.5]
+  estimators: [rcv, iwcv, ccv, gcv, cd_theory, knndm, rli_lin, rli_iso]

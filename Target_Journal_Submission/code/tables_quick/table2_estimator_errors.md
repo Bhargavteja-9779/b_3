@@ -6,6 +6,8 @@
 | Rice diversity | Leave-group-out CV | 8 | -0.173 | 0.178 | 0.225 | 0.095 | -0.018 |
 | Rice diversity | CD/PEV theory | 8 | -0.098 | 0.1 | 0.127 | 0.667 | 0.875 |
 | Rice diversity | kNNDM-CV (proposed) | 8 | -0.042 | 0.159 | 0.181 | 0.048 | 0.187 |
+| Rice diversity | Relatedness ladder (RLI) | 8 | -0.111 | 0.304 | 0.398 | 0.071 | 0.085 |
+| Rice diversity | Relatedness ladder, isotonic | 8 | -0.121 | 0.311 | 0.402 | 0.071 | 0.082 |
 | Rice diversity | Random CV, within-cluster r | 8 | 0.05 | 0.114 | 0.13 | 0.095 | 0.886 |
 | Rice diversity | Cluster CV, within-cluster r | 8 | -0.229 | 0.229 | 0.26 | 0.071 | 0.449 |
 | Rice diversity | kNNDM-CV, within-cluster r | 8 | -0.11 | 0.176 | 0.185 | 0.167 | 0.278 |
@@ -22,6 +24,8 @@
 | SoyNAM | Leave-group-out CV | 24 | -0.061 | 0.139 | 0.164 | 0.876 | 1.576 |
 | SoyNAM | CD/PEV theory | 24 | 0.271 | 0.271 | 0.343 | 0.778 | 1.492 |
 | SoyNAM | kNNDM-CV (proposed) | 24 | 0.052 | 0.194 | 0.248 | 0.476 | 0.654 |
+| SoyNAM | Relatedness ladder (RLI) | 24 | 0.086 | 0.191 | 0.268 | 0.543 | 0.604 |
+| SoyNAM | Relatedness ladder, isotonic | 24 | 0.078 | 0.211 | 0.282 | 0.46 | 0.496 |
 | SoyNAM | Random CV, within-cluster r | 24 | 0.085 | 0.15 | 0.221 | 0.567 | 1.233 |
 | SoyNAM | Cluster CV, within-cluster r | 24 | -0.065 | 0.16 | 0.186 | 0.812 | 1.346 |
 | SoyNAM | kNNDM-CV, within-cluster r | 24 | -0.019 | 0.162 | 0.201 | 0.663 | 1.067 |
@@ -38,6 +42,8 @@
 | CIMMYT wheat | Leave-group-out CV | 8 | -0.003 | 0.167 | 0.173 | -0.381 | -0.24 |
 | CIMMYT wheat | CD/PEV theory | 8 | 0.24 | 0.24 | 0.261 | -0.238 | -0.406 |
 | CIMMYT wheat | kNNDM-CV (proposed) | 8 | 0.144 | 0.144 | 0.16 | 0.262 | 0.33 |
+| CIMMYT wheat | Relatedness ladder (RLI) | 8 | 0.093 | 0.096 | 0.129 | 0.238 | 0.058 |
+| CIMMYT wheat | Relatedness ladder, isotonic | 8 | 0.097 | 0.102 | 0.132 | 0.071 | 0.098 |
 | CIMMYT wheat | Random CV, within-cluster r | 8 | 0.137 | 0.137 | 0.171 | -0.738 | -0.732 |
 | CIMMYT wheat | Cluster CV, within-cluster r | 8 | -0.101 | 0.109 | 0.126 | -0.31 | -0.113 |
 | CIMMYT wheat | kNNDM-CV, within-cluster r | 8 | 0.069 | 0.076 | 0.103 | 0.214 | 0.309 |
