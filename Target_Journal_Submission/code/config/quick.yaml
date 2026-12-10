@@ -1,0 +1,27 @@
+# pipeline-verification run: small subset, 1 replicate, light models only. NOT used for any reported result.
+runtime: {workers: 4}
+estimators: {knndm_candidates: 10, random_repeats: 1}
+data:
+  soynam:
+    traits: [yield, protein]
+    conditions:
+      A: {n_groups: 12, replicates: 1}
+      B: {n_groups: 12, n_target_in_pool: 30, replicates: 1}
+      C: {n_groups: 4, replicates: 1}
+    only_targets: ["2", "3", "4", "5"]
+  rice:
+    traits: ["Plant height", "Seed length"]
+    conditions: {A: {n_groups: all, replicates: 1}, B: {n_groups: all, n_target_in_pool: 25, replicates: 1}}
+    only_targets: [IND, TEJ]
+  wheat:
+    traits: [GY_env1, GY_env4]
+    conditions: {A: {n_groups: all, replicates: 1}, B: {n_groups: all, n_target_in_pool: 20, replicates: 1}}
+    only_targets: ["3", "7"]
+models:
+  secondary: [mlp]
+  secondary_subset:
+    soynam: {targets: ["2"], traits: [yield], conditions: [A], replicates: [0]}
+    rice: {targets: [IND], traits: first3, conditions: [A], replicates: [0]}
+    wheat: {targets: ["3"], traits: [GY_env1], conditions: [A], replicates: [0]}
+paths: {results: results_quick, cache: results_quick/scenario_cache, figures: figures_quick, tables: tables_quick, logs: results_quick/experiment_logs}
+stats: {bootstrap: 500}

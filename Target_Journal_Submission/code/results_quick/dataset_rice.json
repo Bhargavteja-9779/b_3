@@ -1,0 +1,11 @@
+{
+ "description": "Rice Diversity Panel 1 (413 accessions, 44K SNP array)",
+ "source": "ricediversity.org 44kgwas",
+ "traits_dropped_lt250": [
+  "Leaf pubescence",
+  "Awn presence",
+  "Seed color",
+  "Pericarp color"
+ ],
+ "n_markers_used": 29564
+}

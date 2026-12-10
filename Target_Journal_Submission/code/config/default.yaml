@@ -1,0 +1,66 @@
+# Default configuration. Mode files (quick.yaml / full.yaml) override entries. All values were fixed BEFORE results were inspected
+# (see supplementary/experiment_design.md). Changing them after the fact must be logged in its "Deviations" section.
+seed:
+  master: 20261210          # declared before any run
+paths:
+  raw: data/raw
+  results: results
+  cache: results/scenario_cache
+  figures: figures
+  tables: tables
+  logs: results/experiment_logs
+runtime:
+  workers: 4
+  threads_per_worker: 1
+  overwrite: false
+estimators:
+  k: 5
+  random_repeats: 2
+  knndm_qs: [5, 10, 20, 40, 80]
+  knndm_candidates: 50
+  ablations: true
+  ablation_models: [gblup]
+  ablation_replicates: [0]
+  wc_clusters: 10
+data:
+  soynam:
+    enabled: true
+    min_target: 30
+    min_pool: 150
+    markers: {call_rate_min: 0.90, maf_min: 0.05}
+    traits: [yield, height, R8, protein, oil]
+    conditions:
+      A: {n_groups: 12, replicates: 2}
+      B: {n_groups: 12, n_target_in_pool: 30, replicates: 2}
+      C: {n_groups: 4, replicates: 2}
+  rice:
+    enabled: true
+    min_target: 30
+    min_pool: 150
+    markers: {call_rate_min: 0.90, maf_min: 0.05}
+    traits: all
+    conditions:
+      A: {n_groups: all, replicates: 1}
+      B: {n_groups: all, n_target_in_pool: 25, replicates: 3}
+  wheat:
+    enabled: true
+    min_target: 30
+    min_pool: 150
+    markers: {call_rate_min: 0.90, maf_min: 0.05}
+    traits: all
+    conditions:
+      A: {n_groups: all, replicates: 1}
+      B: {n_groups: all, n_target_in_pool: 20, replicates: 3}
+models:
+  primary: [gblup]
+  secondary: [rkhs, lightgbm, mlp]
+  secondary_subset:        # pre-declared; heavy models are run only here
+    soynam: {targets: ["2", "6", "11", "15", "23", "27", "31", "36", "40", "48"], traits: [yield, protein], conditions: [A, C], replicates: [0]}
+    rice: {targets: [IND, AUS, TEJ, TRJ, ADMIX], traits: first3, conditions: [A], replicates: [0]}
+    wheat: {targets: all, traits: [GY_env1, GY_env4], conditions: [A], replicates: [0]}
+stats:
+  bootstrap: 10000
+  alpha: 0.05
+  min_rel_reduction: 0.10
+  primary_estimator: knndm
+  primary_baselines: [rcv, ccv, gcv, iwcv, cd_theory]

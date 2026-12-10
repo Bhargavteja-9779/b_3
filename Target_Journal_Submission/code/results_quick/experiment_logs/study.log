@@ -1,0 +1,11 @@
+2026-12-10 04:43:00,625 INFO study: mode=quick hardware={'device': 'cpu', 'cpu_count': 4, 'platform': 'Linux-6.18.44-fc-v1478-x86_64-with-glibc2.39', 'python': '3.13.18', 'torch': '2.15.0+cpu', 'ram_gb': 15.7}
+2026-12-10 04:43:01,922 INFO study: soynam: 5544 lines, 4287/4611 markers kept after call-rate/MAF filter
+2026-12-10 04:43:02,539 INFO study: soynam: 12 scenarios x 2 traits
+2026-12-10 05:09:15,988 INFO study: soynam: 12/12 scenarios done (1573s)
+2026-12-10 05:09:29,115 INFO study: rice: 413 lines, 29564/36901 markers kept after call-rate/MAF filter
+2026-12-10 05:09:29,314 INFO study: rice: 4 scenarios x 2 traits
+2026-12-10 05:12:13,347 INFO study: rice: 4/4 scenarios done (164s)
+2026-12-10 05:12:13,438 INFO study: wheat: 599 lines, 1210/1279 markers kept after call-rate/MAF filter
+2026-12-10 05:12:13,445 INFO study: wheat: 4 scenarios x 2 traits
+2026-12-10 05:14:44,360 INFO study: wheat: 4/4 scenarios done (151s)
+2026-12-10 05:14:44,400 INFO study: saved 676 result rows, 160 diagnostic rows

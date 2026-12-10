@@ -1,0 +1,28 @@
+#!/usr/bin/env python
+"""Reproduce the whole study.   python run_all.py --mode quick   (pipeline check, minutes)
+                                python run_all.py --mode full    (complete experiment; hours on 4 CPU cores; resumable)
+Stages: download -> scenarios+runs (cached per scenario) -> analysis -> extra experiments -> figures -> tables."""
+import argparse, pathlib, sys, time
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from src.utils.config import load_config, ROOT
+from src.utils.seed import set_global_seed
+from src.training.pipeline import run_study
+from src.evaluation.analyze import analyze
+
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument("--mode", choices=["quick", "full"], default="quick")
+    ap.add_argument("--skip-run", action="store_true", help="only re-run analysis/figures/tables from cached results")
+    a = ap.parse_args(); cfg = load_config(a.mode); set_global_seed(cfg["seed"]["master"]); t0 = time.time()
+    res = ROOT / cfg["paths"]["results"]
+    if not a.skip_run: run_study(cfg)
+    analyze(res, cfg)
+    try:
+        from src.visualization.figures import make_all_figures
+        from src.evaluation.tables import make_all_tables
+        make_all_figures(cfg); make_all_tables(cfg)
+    except ImportError as e:
+        print("figures/tables modules missing:", e)
+    print(f"done in {time.time()-t0:.0f}s -> {res}")
+
+if __name__ == "__main__":
+    main()
