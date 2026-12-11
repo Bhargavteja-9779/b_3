@@ -1,0 +1,17 @@
+2026-12-11 02:41:23,122 INFO reml: soynam: 5544 lines, 4287/4611 markers kept after call-rate/MAF filter
+2026-12-11 02:41:24,096 INFO reml: soynam: 40 scenarios x 5 traits
+2026-12-11 02:47:46,242 INFO reml: soynam: 5/40 (382s)
+2026-12-11 02:51:07,692 INFO reml: soynam: 10/40 (584s)
+2026-12-11 02:54:32,916 INFO reml: soynam: 15/40 (789s)
+2026-12-11 02:57:52,607 INFO reml: soynam: 20/40 (989s)
+2026-12-11 03:03:56,267 INFO reml: soynam: 25/40 (1352s)
+2026-12-11 03:06:57,613 INFO reml: soynam: 30/40 (1534s)
+2026-12-11 03:10:16,983 INFO reml: soynam: 35/40 (1733s)
+2026-12-11 03:13:26,107 INFO reml: soynam: 40/40 (1922s)
+2026-12-11 03:13:50,753 INFO reml: rice: 413 lines, 29564/36901 markers kept after call-rate/MAF filter
+2026-12-11 03:13:50,999 INFO reml: rice: 5 scenarios x 32 traits
+2026-12-11 03:14:24,600 INFO reml: rice: 5/5 (34s)
+2026-12-11 03:14:24,987 INFO reml: wheat: 599 lines, 1210/1279 markers kept after call-rate/MAF filter
+2026-12-11 03:14:25,010 INFO reml: wheat: 6 scenarios x 4 traits
+2026-12-11 03:14:35,241 INFO reml: wheat: 5/6 (10s)
+2026-12-11 03:14:38,742 INFO reml: wheat: 6/6 (14s)

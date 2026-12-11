@@ -1,0 +1,9 @@
+2026-12-11 03:21:00,474 INFO reml: soynam: 5544 lines, 4287/4611 markers kept after call-rate/MAF filter
+2026-12-11 03:21:01,514 INFO reml: soynam: 4 scenarios x 2 traits
+2026-12-11 03:22:02,043 INFO reml: soynam: 4/4 (61s)
+2026-12-11 03:22:27,464 INFO reml: rice: 413 lines, 29564/36901 markers kept after call-rate/MAF filter
+2026-12-11 03:22:27,709 INFO reml: rice: 2 scenarios x 2 traits
+2026-12-11 03:22:28,794 INFO reml: rice: 2/2 (1s)
+2026-12-11 03:22:28,928 INFO reml: wheat: 599 lines, 1210/1279 markers kept after call-rate/MAF filter
+2026-12-11 03:22:28,942 INFO reml: wheat: 2 scenarios x 2 traits
+2026-12-11 03:22:31,897 INFO reml: wheat: 2/2 (3s)

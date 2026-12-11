@@ -121,6 +121,14 @@ def make_all_tables(cfg):
         Q = Q[["dataset", "baseline", "n_units", "mae_a", "mae_b", "bias_knndm", "bias_baseline", "med_rel_reduction", "wilcoxon_p", "wilcoxon_p_holm"]]
         Q.columns = ["Dataset", "Baseline", "Cells", "MAE kNNDM-CV", "MAE baseline", "Bias kNNDM-CV", "Bias baseline", "Median relative reduction", "Wilcoxon p", "Holm p (3 datasets)"]
         _save(Q.round(3), out, "tableS20_cd_matched")
+    re_, rt_ = res / "reml_study_errors.csv", res / "reml_study_tests.csv"
+    if re_.exists() and rt_.exists():
+        E = pd.read_csv(re_); E["dataset"] = E.dataset.map(DS_LAB); E["estimator"] = E.estimator.map(lambda e: LAB.get(e, e))
+        E = E[["dataset", "estimator", "n", "bias", "mae", "frac_optimistic", "mean_realized", "mean_h2_reml"]]
+        E.columns = ["Dataset", "Estimator", "Cells", "Bias", "MAE", "Share optimistic", "Mean realised accuracy", "Mean REML heritability"]; _save_raw(E.round(3), out, "tableS21_reml_study")
+        Tt = pd.read_csv(rt_); Tt["dataset"] = Tt.dataset.map(DS_LAB); Tt["baseline"] = Tt.baseline.map(lambda e: LAB.get(e, e))
+        Tt = Tt[["dataset", "baseline", "n_units", "mae_a", "mae_b", "med_rel_reduction", "wilcoxon_p_holm", "supported", "significantly_worse"]]
+        Tt.columns = ["Dataset", "Baseline", "Cells", "MAE kNNDM-CV", "MAE baseline", "Median relative reduction", "Holm p", "Supported", "kNNDM-CV significantly worse"]; _save(Tt.round(3), out, "tableS22_reml_tests")
     gp = res / "group_sizes.csv"
     if gp.exists():
         g = pd.read_csv(gp); g["dataset"] = g.dataset.map(DS_LAB); g.columns = ["Dataset", "Group (target unit)", "Lines"]; _save(g, out, "tableS1_group_sizes")

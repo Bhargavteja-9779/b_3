@@ -11,7 +11,7 @@ Date of the audit: 2026-12-10. Everything below was checked in this environment 
 | Independent recomputation | `REVIEW/checks/check_r10_independent_numbers.py` recomputes the headline numbers from `raw_results.csv` with separate code (own pivot, cells, null baseline, Wilcoxon and Holm, conformal, false-go, offset recalibration, win rate) | 77 of 77 match the ledger |
 | Hard-coded numbers in prose | The audit lists them (213 items: section numbers, years, thresholds, counts fixed by design such as "15 tests" and "five folds") | reviewed in earlier rounds; the ones that are results (coverage, group counts, CD/PEV counts) were tokenised or verified against the files |
 | Citations | 42 cited, 0 unresolved; each reference resolved against Crossref; `citation_audit.md`, `claim_audit.md` | pass |
-| Cross-references | every "Supplementary Table S*" (S1–S20) and "Figure S*" (S1–S3) cited in the text exists in the supplement; section numbers cited in the text exist | pass |
+| Cross-references | every "Supplementary Table S*" (S1–S22) and "Figure S*" (S1–S3) cited in the text exists in the supplement; section numbers cited in the text exist | pass |
 | Terminology | "pre-specified" throughout the manuscript, code and design log; the word "pre-registered" survives only in early review files and in early commit messages (history, not edited) | pass, with that exception |
 | Overclaiming | scan of the manuscript for "state-of-the-art", "novel", "zero risk", "significantly better": none; "guarantee" appears twice, both in the sense "no guarantee is claimed" or "the conformal guarantee relies on exchangeability" | pass |
 | Code against paper | `review_03.md`; round 10b found one mismatch (CD/PEV computed with REML while the evaluated model uses Haseman–Elston); now stated in Methods and examined in Tables S19 and S20 | fixed, residual disclosed |
@@ -46,7 +46,7 @@ Verified here: the numbers, the code paths, the tests, the clean-clone quick run
 
 ## Phase 41 — rejection-risk report
 
-See `rejection_risk_report.md` (13 categories, each with risk, evidence, severity, mitigation and whether it was fixed). The three largest residual risks are: modest novelty of a negative result (category 1), the evaluated model's Haseman–Elston penalty and the lack of a full REML re-run (category 2), and the items that only human authors can complete (category 13).
+See `rejection_risk_report.md` (13 categories, each with risk, evidence, severity, mitigation and whether it was fixed). The three largest residual risks are: modest novelty of a negative result (category 1), the evaluated model's Haseman–Elston penalty and the lack of a full REML re-run of all 954 cells (category 2; a replicate-0 condition-A REML replication was done, Tables S21 and S22), and the items that only human authors can complete (category 13).
 
 ## Phase 42 — final self-decision
 

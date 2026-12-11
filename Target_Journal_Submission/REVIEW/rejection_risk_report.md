@@ -12,7 +12,7 @@ Target: Frontiers in Plant Science, Original Research. Written 2026-12-10 after 
 
 ## 2. Methodology risk
 
-- **RISK.** The evaluated GBLUP is penalised with a Haseman–Elston heritability far below REML; CD/PEV theory was computed for a different (REML) model than the evaluated one; ground truth is a within-group correlation of single-trial line means, not a forward-in-time or multi-environment result.
+- **RISK.** The evaluated GBLUP is penalised with a Haseman–Elston heritability far below REML (a REML-penalised replication of the replicate-0 condition-A cells, Tables S21 and S22, reproduced the contrasts with random and importance-weighted CV in SoyNAM and rice, but the full study was not re-run with REML); CD/PEV theory was computed for a different (REML) model than the evaluated one; ground truth is a within-group correlation of single-trial line means, not a forward-in-time or multi-environment result.
 - **EVIDENCE.** Results 3.7 and Tables S9, S15, S19, S20; `review_02.md`, `review_10b`, `review_10`. Leakage unit test passes; SoyNAM environment effects re-estimated from the pool only gave the same results.
 - **SEVERITY.** MEDIUM. The headline (random CV is optimistic) holds with REML (bias +0.29, +0.40, +0.14 on the subset). The CD/PEV comparison was sensitive to the heritability, which is now reported.
 - **MITIGATION.** Sensitivity analyses (10 folds, REML in every fold on a subset, matched-heritability CD/PEV on all cells), limitations (ii), (viii), (x).
@@ -28,7 +28,7 @@ Target: Frontiers in Plant Science, Original Research. Written 2026-12-10 after 
 
 ## 4. Statistical risk
 
-- **RISK.** Cells within a target group are dependent (design effect up to 13.2) so cell-level *p*-values are optimistic; six of 20 deviations are post-hoc analyses; many comparisons.
+- **RISK.** Cells within a target group are dependent (design effect up to 13.2) so cell-level *p*-values are optimistic; seven of 21 deviations are post-hoc analyses; many comparisons.
 - **EVIDENCE.** Results 3.3 (group-level re-test: 3 of 6 supported comparisons survive, all in SoyNAM); design log items 12, 13, 17, 18, 19, 20; `review_01.md`, `review_10.md`.
 - **SEVERITY.** MEDIUM.
 - **MITIGATION.** Cluster bootstrap and group-level sign-flip test reported; Holm over the 15 pre-specified tests; exploratory labels; seeds pre-declared; 77 headline numbers independently recomputed.

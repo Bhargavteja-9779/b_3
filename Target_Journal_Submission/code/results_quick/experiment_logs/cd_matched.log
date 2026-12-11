@@ -1,0 +1,9 @@
+2026-12-11 03:20:24,929 INFO cdm: soynam: 5544 lines, 4287/4611 markers kept after call-rate/MAF filter
+2026-12-11 03:20:25,938 INFO cdm: soynam: 12 scenarios x 2 traits
+2026-12-11 03:20:35,184 INFO cdm: soynam: 12/12 (9s)
+2026-12-11 03:20:57,555 INFO cdm: rice: 413 lines, 29564/36901 markers kept after call-rate/MAF filter
+2026-12-11 03:20:57,786 INFO cdm: rice: 4 scenarios x 2 traits
+2026-12-11 03:20:58,386 INFO cdm: rice: 4/4 (1s)
+2026-12-11 03:20:58,516 INFO cdm: wheat: 599 lines, 1210/1279 markers kept after call-rate/MAF filter
+2026-12-11 03:20:58,527 INFO cdm: wheat: 4 scenarios x 2 traits
+2026-12-11 03:20:58,956 INFO cdm: wheat: 4/4 (0s)

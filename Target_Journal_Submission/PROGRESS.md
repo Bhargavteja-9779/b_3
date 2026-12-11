@@ -11,7 +11,7 @@ All 42 phases of the mandate are done; the final self-decision is in `REVIEW/fin
 | Stage | How it resumes |
 |---|---|
 | Main study (278 scenarios) | per-scenario JSON cache in `code/results/scenario_cache/`; rerun `python run_all.py --mode full` and finished scenarios are skipped |
-| Ladder, sensitivity, baseline sensitivity, model-matched CD/PEV | per-scenario caches (`ladder_cache`, `sensitivity_cache`, `baseline_sensitivity_cache`, `cd_matched_cache`) |
+| Ladder, sensitivity, baseline sensitivity, model-matched CD/PEV | per-scenario caches (`ladder_cache`, `sensitivity_cache`, `baseline_sensitivity_cache`, `cd_matched_cache`, `reml_study_cache`) |
 | Analysis, figures, tables | rebuilt from the caches in a few minutes |
 | Manuscript | `python scripts/build_manuscript.py --mode full --pdf`; an unresolved token aborts the build, so a half-edited manuscript cannot be built silently |
 | Supplement, cover letter, package | `build_supplement.py --pdf`, `build_cover_letter.py full`, `assemble_submission.py` |

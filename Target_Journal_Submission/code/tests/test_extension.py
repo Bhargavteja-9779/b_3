@@ -61,3 +61,16 @@ def test_ridge_logistic_and_classifier_weights():
     p = ridge_logistic(X, t); assert p[t == 1].mean() > 0.7 > 0.3 > p[t == 0].mean() and np.all((p > 0) & (p < 1))
     Z = np.vstack([rng.normal(0, 1, (80, 6)), rng.normal(1.5, 1, (20, 6))]); G = Z @ Z.T / 6
     w = classifier_weights(G, 80); assert w.shape == (80,) and np.all(w >= 0) and np.all(w <= 10.0)
+
+def test_reml_study_analysis_tallies_and_families(tmp_path):
+    from src.training.reml_study import analyze_reml_study
+    rng = np.random.default_rng(3); rows = []
+    for g in range(8):
+        for t in range(3):
+            real = rng.uniform(0.1, 0.6); rows.append(dict(dataset="d", target_group=f"g{g}", trait=f"t{t}", scenario=f"s{g}", condition="A", realized=real, h2_reml=0.6,
+                                                         rcv=real + 0.3 + rng.normal(0, .03), iwcv=real + 0.3, ccv=real + 0.1, gcv=real + 0.1, cd_theory=real + 0.2, knndm=real + rng.normal(0, .02)))
+    pd.DataFrame(rows).to_csv(tmp_path / "reml_study_raw.csv", index=False)
+    err, T = analyze_reml_study(tmp_path, {"stats": {"bootstrap": 50}})
+    assert set(T.baseline) == {"rcv", "iwcv", "ccv", "gcv", "cd_theory", "null_mean"} and (tmp_path / "reml_study_errors.csv").exists()
+    e = err.set_index("estimator"); assert e.loc["rcv", "bias"] > 0.25 and abs(e.loc["knndm", "bias"]) < 0.05 and e.loc["rcv", "frac_optimistic"] == 1.0
+    r = T.set_index("baseline"); assert r.loc["rcv", "supported"] and r.loc["rcv", "wilcoxon_p_holm"] >= r.loc["rcv", "wilcoxon_p"]

@@ -7,3 +7,12 @@
 2026-12-10 16:14:58,988 INFO base_sens: wheat: 599 lines, 1210/1279 markers kept after call-rate/MAF filter
 2026-12-10 16:14:58,998 INFO base_sens: wheat: 2 scenarios x 2 traits
 2026-12-10 16:15:00,295 INFO base_sens: wheat: 2/2 (1s)
+2026-12-11 03:19:58,816 INFO base_sens: soynam: 5544 lines, 4287/4611 markers kept after call-rate/MAF filter
+2026-12-11 03:19:59,694 INFO base_sens: soynam: 2 scenarios x 2 traits
+2026-12-11 03:19:59,797 INFO base_sens: soynam: 2/2 (0s)
+2026-12-11 03:20:22,972 INFO base_sens: rice: 413 lines, 29564/36901 markers kept after call-rate/MAF filter
+2026-12-11 03:20:23,200 INFO base_sens: rice: 2 scenarios x 2 traits
+2026-12-11 03:20:23,290 INFO base_sens: rice: 2/2 (0s)
+2026-12-11 03:20:23,406 INFO base_sens: wheat: 599 lines, 1210/1279 markers kept after call-rate/MAF filter
+2026-12-11 03:20:23,420 INFO base_sens: wheat: 2 scenarios x 2 traits
+2026-12-11 03:20:23,514 INFO base_sens: wheat: 2/2 (0s)

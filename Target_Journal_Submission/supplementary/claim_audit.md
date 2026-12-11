@@ -27,7 +27,7 @@ Every number in the prose must come from a `{{token}}` (see claims_ledger.csv). 
 
 All design constants match: True
 
-Hard-coded numeric strings in prose: 213
+Hard-coded numeric strings in prose: 222
 
 | file | number | context |
 |---|---|---|
@@ -111,6 +111,8 @@ Hard-coded numeric strings in prose: 213
 | 03_methods.md | 10 | …robustness set on a pre-declared subset used 10 instead of 5 folds, REML instead o… |
 | 03_methods.md | 5 | … on a pre-declared subset used 10 instead of 5 folds, REML instead of Haseman–Els… |
 | 03_methods.md | 3.7 | …nsitivity to implementation choices (Section 3.7): importance-weighted CV with five… |
+| 03_methods.md | 0 | …ld) as the evaluated model, on all replicate-0, condition-A scenarios of the thre… |
+| 03_methods.md | 3.7 | …tion (scope declared before the run; Section 3.7). The wall-clock cost of each esti… |
 | 03_methods.md | 2.10 | …## 2.10 Leakage controls, reproducibility … |
 | 03_methods.md | 20261210 | …from a master seed declared before the runs (20261210). The complete code, configuration… |
 | 04_results.md | 3 | …# 3 Results… |
@@ -160,6 +162,10 @@ Hard-coded numeric strings in prose: 213
 | 04_results.md | 20 | …depended on the heritability used (deviation 20). In the main study the expected a… |
 | 04_results.md | 0.05 | …le S15). Across fixed heritabilities between 0.05 and 0.95 the realised accuracy var… |
 | 04_results.md | 0.95 | …Across fixed heritabilities between 0.05 and 0.95 the realised accuracy varied by ⟦t… |
+| 04_results.md | 21 | …ised GBLUP as the evaluated model (deviation 21; Supplementary Tables S21 and S22)… |
+| 04_results.md | 0 | … model. The replication covers all replicate-0, condition-A scenarios (⟦tok⟧ SoyN… |
+| 04_results.md | 0.001 | …ance-weighted CV in rice (adjusted *p* below 0.001 in each). Two comparisons differed… |
+| 04_results.md | 0 | …f other groups. It covers only the replicate-0, condition-A cells, only the GBLUP… |
 | 04_results.md | 3.8 | …## 3.8 Relatedness-ladder interpolation (… |
 | 04_results.md | 5 | …set of target-independent CV designs (Figure 5). For the ⟦tok⟧ GBLUP cells, the l… |
 | 04_results.md | 2 | …NAM, ⟦tok⟧ in rice and ⟦tok⟧ in wheat (Table 2). Its MAE was lower than that of r… |
@@ -207,6 +213,7 @@ Hard-coded numeric strings in prose: 213
 | 04_results.md | 3.13 | …## 3.13 The size of the optimism differed … |
 | 04_results.md | 3.14 | …## 3.14 Summary of the hypotheses Of the n… |
 | 04_results.md | 5 | …random CV), H8 (conformal coverage is within 5 points of nominal) and H9 (random … |
+| 04_results.md | 3.7 | …nd rice with a REML-penalised GBLUP, Section 3.7). H3 (the relatedness gap tracks o… |
 | 05_discussion.md | 4 | …# 4 Discussion… |
 | 05_discussion.md | 4.1 | …## 4.1 Principal findings Using realised … |
 | 05_discussion.md | 3.7 | …t depended on the heritability used; Section 3.7). This agrees with the argument th… |
@@ -223,15 +230,17 @@ Hard-coded numeric strings in prose: 213
 | 05_discussion.md | 90 | …ch between groups as they do here, an honest 90% statement about a new group's acc… |
 | 05_discussion.md | 4.4 | …## 4.4 Relation to previous work Our sett… |
 | 05_discussion.md | 4.5 | …## 4.5 Limitations The study has limits t… |
-| 05_discussion.md | 12 | … log, ⟦tok⟧ logged deviations, six of which (12, 13, 17, 18, 19 and 20) are analys… |
-| 05_discussion.md | 13 | …, ⟦tok⟧ logged deviations, six of which (12, 13, 17, 18, 19 and 20) are analyses o… |
-| 05_discussion.md | 17 | …ok⟧ logged deviations, six of which (12, 13, 17, 18, 19 and 20) are analyses or me… |
-| 05_discussion.md | 18 | …logged deviations, six of which (12, 13, 17, 18, 19 and 20) are analyses or measur… |
-| 05_discussion.md | 19 | …ed deviations, six of which (12, 13, 17, 18, 19 and 20) are analyses or measuremen… |
-| 05_discussion.md | 20 | …ations, six of which (12, 13, 17, 18, 19 and 20) are analyses or measurements adde… |
+| 05_discussion.md | 12 | …og, ⟦tok⟧ logged deviations, seven of which (12, 13, 17, 18, 19, 20 and 21) are an… |
+| 05_discussion.md | 13 | …⟦tok⟧ logged deviations, seven of which (12, 13, 17, 18, 19, 20 and 21) are analys… |
+| 05_discussion.md | 17 | …⟧ logged deviations, seven of which (12, 13, 17, 18, 19, 20 and 21) are analyses o… |
+| 05_discussion.md | 18 | …gged deviations, seven of which (12, 13, 17, 18, 19, 20 and 21) are analyses or me… |
+| 05_discussion.md | 19 | … deviations, seven of which (12, 13, 17, 18, 19, 20 and 21) are analyses or measur… |
+| 05_discussion.md | 20 | …iations, seven of which (12, 13, 17, 18, 19, 20 and 21) are analyses or measuremen… |
+| 05_discussion.md | 21 | …, seven of which (12, 13, 17, 18, 19, 20 and 21) are analyses or measurements adde… |
 | 05_discussion.md | 0.3 | …ere not carried out. (vii) The thresholds of 0.3 and 0.5 are arbitrary, and the con… |
 | 05_discussion.md | 0.5 | …carried out. (vii) The thresholds of 0.3 and 0.5 are arbitrary, and the conformal g… |
-| 05_discussion.md | 3.7 | … sensitive to the heritability used (Section 3.7). (ix) Importance-weighted CV was … |
+| 05_discussion.md | 0 | …ation of the estimator comparison (replicate-0, condition-A cells only, GBLUP onl… |
+| 05_discussion.md | 3.7 | …roup-out CV in rice) is exploratory (Section 3.7). (ix) Importance-weighted CV was … |
 | 05_discussion.md | 3.7 | …n a subset gave the same conclusion (Section 3.7), but they are a small sample of t… |
 | 05_discussion.md | 3.12 | …s above roughly the size reported in Section 3.12 were not run. (xii) The analysis c… |
 | 05_discussion.md | 4.6 | …## 4.6 Conclusions Random cross-validatio… |

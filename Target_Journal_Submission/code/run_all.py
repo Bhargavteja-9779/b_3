@@ -27,6 +27,10 @@ def main():
         run_sensitivity(cfg); summarize_sensitivity(res)
         from src.training.baseline_sensitivity import run_baseline_sensitivity, summarize_baseline_sensitivity
         run_baseline_sensitivity(cfg); summarize_baseline_sensitivity(res)
+        from src.training.cd_matched import run_cd_matched, analyze_cd_matched
+        run_cd_matched(cfg); analyze_cd_matched(res, cfg)
+        from src.training.reml_study import run_reml_study, analyze_reml_study
+        run_reml_study(cfg); analyze_reml_study(res, cfg)
     from src.evaluation.dataset_summary import write_dataset_summary
     write_dataset_summary(cfg)
     from src.evaluation.cluster_check import write_cluster_check

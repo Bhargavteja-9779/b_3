@@ -89,6 +89,28 @@ for d, g in C.groupby("dataset"):
     for e in ("knndm", "gcv"):
         t = f"win.{d}.{e}.win_rate"
         if any(x.startswith(t) for x in L.index): chk(tok(t, ""), float(best.get(e, 0.0)), tol=1e-3)
+# REML-penalised replication (Exp 12, deviation 21): bias, MAE and the primary Holm family recomputed from the raw file with my own code
+RS = pd.read_csv(ROOT / "code/results/reml_study_raw.csv")
+for d, g in RS.groupby("dataset"):
+    for e in ("rcv", "iwcv", "ccv", "gcv", "cd_theory", "knndm"):
+        s_ = (g[e] - g.realized).dropna()
+        for col, val in (("bias", s_.mean()), ("mae", s_.abs().mean()), ("n", float(len(s_)))):
+            t = f"rs.{d}.{e}.{col}"
+            if any(x.startswith(t) for x in L.index): chk(tok(t, ""), float(val))
+raw_p = {}
+for d, g in RS.groupby("dataset"):
+    for b in ("rcv", "iwcv", "ccv", "gcv", "cd_theory"):
+        h = g.dropna(subset=["knndm", b, "realized"]); dlt = (h[b] - h.realized).abs() - (h.knndm - h.realized).abs()
+        raw_p[(d, b)] = float(wilcoxon(dlt, zero_method="wilcox").pvalue)
+order = sorted(raw_p, key=raw_p.get); m_ = len(order); run = 0.0; holm_p = {}
+for i, k in enumerate(order): run = max(run, min(1.0, (m_ - i) * raw_p[k])); holm_p[k] = run
+nsup = 0
+for (d, b), p_ in holm_p.items():
+    h = RS[RS.dataset == d].dropna(subset=["knndm", b, "realized"]); a_ = (h.knndm - h.realized).abs(); b_ = (h[b] - h.realized).abs()
+    nsup += int(p_ < 0.05 and (np.median(b_) - np.median(a_)) / np.median(b_) >= 0.10)
+    t = f"rt.{d}.{b}.wilcoxon_p_holm"
+    if any(x.startswith(t) for x in L.index): chk(tok(t, ""), p_, tol=1e-4)
+chk("rt.n_supported", float(nsup))
 res = pd.DataFrame(rows, columns=["token", "independent", "ledger", "verdict"]); res.to_csv(ROOT / "REVIEW/checks/r10_independent_numbers.csv", index=False)
 print(res.verdict.value_counts().to_string()); print(res[res.verdict != "ok"].to_string())
 # ledger string present in the DOCX text?

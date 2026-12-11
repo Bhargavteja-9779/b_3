@@ -45,6 +45,8 @@ class Tokens:
                                   ("sensitivity_table.csv", ("dataset", "variant", "estimator"), ["n", "bias", "mae", "mean_realized"], "sens"),
                                   ("baseline_sensitivity_table.csv", ("dataset", "estimator"), ["n", "bias", "mae", "share_lower_error_than_knndm"], "iws"),
                                   ("cd_matched_tests.csv", ("dataset", "baseline"), ["n_units", "mae_a", "mae_b", "bias_knndm", "bias_baseline", "wilcoxon_p", "wilcoxon_p_holm", "med_rel_reduction"], "cdm"),
+                                  ("reml_study_errors.csv", ("dataset", "estimator"), ["n", "bias", "mae", "frac_optimistic", "mean_realized", "mean_h2_reml"], "rs"),
+                                  ("reml_study_tests.csv", ("dataset", "baseline"), ["n_units", "mae_a", "mae_b", "med_rel_reduction", "wilcoxon_p_holm", "supported", "significantly_worse"], "rt"),
                                   ("noise_floor.csv", ("dataset",), ["mean_se_realized", "mae_floor", "median_n_target"], "noise"),
                                   ("win_rates.csv", ("dataset", "estimator"), ["win_rate", "n"], "win"),
                                   ("error_analysis_corr.csv", ("estimator", "variable"), ["spearman", "n"], "ea"),
@@ -149,6 +151,12 @@ class Tokens:
         ct = rd("cost_table.csv")
         if ct is not None:
             for _, r in ct.iterrows(): self.put(f"cost.{r.pool_size}.{re.sub('[^a-z0-9]+', '_', r.step.lower()).strip('_')}", r.seconds, "cost_table.csv")
+        rt_ = rd("reml_study_tests.csv")
+        if rt_ is not None:
+            pr_ = rt_[rt_.baseline != "null_mean"]
+            self.put("rt.n_primary", len(pr_), "reml_study_tests.csv"); self.put("rt.n_supported", int(pr_.supported.sum()), "reml_study_tests.csv")
+            self.put("rt.n_better_all", int(((rt_.wilcoxon_p_holm < 0.05) & (rt_.mae_a < rt_.mae_b)).sum()), "reml_study_tests.csv")
+            self.put("rt.n_worse_all", int(rt_.significantly_worse.sum()), "reml_study_tests.csv"); self.put("rt.n_all", len(rt_), "reml_study_tests.csv")
         sn_ = rd("sensitivity_table.csv")
         if sn_ is not None:
             b_ = sn_[sn_.variant == "baseline_HE_k5"].set_index(["dataset", "estimator"]).bias
