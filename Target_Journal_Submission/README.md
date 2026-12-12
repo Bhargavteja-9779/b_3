@@ -11,6 +11,7 @@ Manuscript prepared for **Frontiers in Plant Science** (Original Research; the s
 | Path | Content |
 |---|---|
 | `journal_selection/` | `selected_journal.md`, `journal_comparison.md`, `journal_verification.md` (what was verified, what could not be) |
+| `Frontiers_Plant_Science_Submission.zip` | the files to upload to the journal (see below) |
 | `manuscript/` | `Final_Manuscript.docx` and `.pdf`, `cover_letter.docx`, `Supplementary_Material.docx` and `.pdf`; `src/` holds the Markdown sources in which every result number is a token resolved from the result files |
 | `code/` | the complete pipeline (`src/`, `experiments/`, `tests/`, `scripts/`, `config/`, `run_all.py`, `requirements.txt`, `environment.yml`, `README.md` with the reproduction guide) |
 | `results/` | `raw_results.csv` (all estimator values), `metrics.json`, `statistics.json`, all derived tables, `experiment_logs/` (a copy of the run that produced the manuscript) |
@@ -32,14 +33,15 @@ python scripts/build_manuscript.py --mode full --pdf
 
 The full guide, hardware, run times and the list of known quirks are in `code/README.md`.
 
-## Before you submit (the human author must do these; none can be done by the pipeline)
+## Before you submit (what only the authors can do)
 
-1. Replace the bracketed placeholders: authors, affiliations, corresponding author, author contributions (CRediT), funding, acknowledgements, competing interests.
-2. Fill in the generative-AI statement: the name, version and provider of the AI system (the code, the analysis scripts, the drafting and the review rounds were produced with an AI system; Frontiers requires that disclosure, and the human authors must verify and take responsibility for everything).
-3. Archive the repository (for example on Zenodo) and insert the DOI where the Data availability statement has a placeholder.
-4. Confirm that the work is original, not under consideration elsewhere, and choose the specialty section in the submission system.
-5. Read and verify the whole manuscript and rerun the code; run a similarity check (none was run here).
-6. Check the facts that could not be verified from this environment: the current Journal Citation Reports quartile and impact factor, the article processing charge, and any waiver; and read the journal's current author guidelines.
+The upload bundle is `Frontiers_Plant_Science_Submission.zip` (manuscript DOCX and PDF, cover letter, supplementary material, Figures 1-7 as PNG, TIFF and PDF at 300 dpi). Internal files (`REVIEW/`, `PROGRESS.md`, code, caches) are deliberately not in it.
+
+1. Enter the affiliation(s) of both authors (bracketed line under the author names) and the author contributions (CRediT taxonomy); neither was supplied. Rebuild with `code/scripts/build_manuscript.py --mode full --pdf`, `build_supplement.py --pdf`, `build_cover_letter.py full` and `build_submission_zip.py`, or edit the DOCX files directly.
+2. Enter the name and version of the AI system in the Generative AI statement (bracketed). The statement itself must stay: Frontiers requires disclosure, and the authors must verify the code, results, text and references and take responsibility for them.
+3. Make the GitHub repository private (it is public), because the code is meant to be available on request, and the public text may be picked up by a similarity check.
+4. Confirm that the work is original and not under consideration elsewhere (the cover letter says so), choose the specialty section in the submission system, run a similarity check, and read the whole manuscript once.
+5. Check what could not be verified here: the current JCR quartile and impact factor, the APC and any waiver, and the journal's current author guidelines.
 
 ## What this package does not claim
 

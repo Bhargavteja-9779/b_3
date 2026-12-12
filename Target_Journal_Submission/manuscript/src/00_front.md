@@ -1,4 +1,4 @@
 title: Random cross-validation overstates genomic prediction accuracy for new breeding groups: an audit of distance-matched, group-based and theory-based estimators in soybean, rice and wheat
-authors: [Author names to be completed by the submitting author]
-affiliations: [Affiliations to be completed by the submitting author]
-correspondence: *Correspondence: [corresponding author, e-mail]
+authors: Bhargav Teja P N and Rajay Vedaraj I S*
+affiliations: [Affiliation(s) of the authors to be entered]
+correspondence: *Correspondence: Rajay Vedaraj I S, rajay@vit.ac.in

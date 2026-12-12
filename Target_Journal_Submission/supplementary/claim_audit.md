@@ -27,7 +27,7 @@ Every number in the prose must come from a `{{token}}` (see claims_ledger.csv). 
 
 All design constants match: True
 
-Hard-coded numeric strings in prose: 222
+Hard-coded numeric strings in prose: 224
 
 | file | number | context |
 |---|---|---|
@@ -104,7 +104,7 @@ Hard-coded numeric strings in prose: 222
 | 03_methods.md | 0 | …k⟧ rice, ⟦tok⟧ wheat; condition A, replicate 0) we additionally refitted the GBLU… |
 | 03_methods.md | 0.05 | …aseman–Elston, REML and fixed values between 0.05 and 0.95 to quantify how much the … |
 | 03_methods.md | 0.95 | …ston, REML and fixed values between 0.05 and 0.95 to quantify how much the ground tr… |
-| 03_methods.md | 0 | …e penalty (added after review). On replicate 0 and for GBLUP we ablated the propo… |
+| 03_methods.md | 0 | … (added after internal review). On replicate 0 and for GBLUP we ablated the propo… |
 | 03_methods.md | 20 | …to-fold assignment, a fixed resolution *q* = 20, a Euclidean principal-coordinate … |
 | 03_methods.md | 10 | … of the genomic distance, matching with only 10% or 50% of the target genotypes, a… |
 | 03_methods.md | 50 | … genomic distance, matching with only 10% or 50% of the target genotypes, and a ps… |
@@ -244,7 +244,7 @@ Hard-coded numeric strings in prose: 222
 | 05_discussion.md | 3.7 | …n a subset gave the same conclusion (Section 3.7), but they are a small sample of t… |
 | 05_discussion.md | 3.12 | …s above roughly the size reported in Section 3.12 were not run. (xii) The analysis c… |
 | 05_discussion.md | 4.6 | …## 4.6 Conclusions Random cross-validatio… |
-| 06_backmatter.md | 1.6 | … the repository: SoyNAM (CRAN package SoyNAM 1.6.2, licence GPL-3) ⟦cit⟧, the CIMMY… |
+| 06_backmatter.md | 1.6 | … by the authors: SoyNAM (CRAN package SoyNAM 1.6.2, licence GPL-3) ⟦cit⟧, the CIMMY… |
 | 06_backmatter.md | 3 | …yNAM (CRAN package SoyNAM 1.6.2, licence GPL-3) ⟦cit⟧, the CIMMYT wheat data (CRA… |
 | 06_backmatter.md | 1.1 | …t⟧, the CIMMYT wheat data (CRAN package BGLR 1.1.4, licence GPL-3) ⟦cit⟧ and the Ri… |
 | 06_backmatter.md | 3 | …t data (CRAN package BGLR 1.1.4, licence GPL-3) ⟦cit⟧ and the Rice Diversity Pane… |
@@ -252,4 +252,6 @@ Hard-coded numeric strings in prose: 222
 | 06_backmatter.md | 2026 | …nt was found on the rice data page (accessed 2026-12-10), and the files are publicly… |
 | 06_backmatter.md | 12 | …s found on the rice data page (accessed 2026-12-10), and the files are publicly do… |
 | 06_backmatter.md | 10 | …ound on the rice data page (accessed 2026-12-10), and the files are publicly downl… |
-| 06_backmatter.md | 256 | …able. The code that downloads them (with SHA-256 checksum logging), reproduces ever… |
+| 06_backmatter.md | 256 | …e. The analysis code (data download with SHA-256 checksum logging, scenario constru… |
+| cover_letter.md | 12 | …12 December 2026… |
+| cover_letter.md | 2026 | …12 December 2026… |

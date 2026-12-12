@@ -96,6 +96,8 @@ class Manuscript:
     def page_break(self): self.doc.add_page_break()
     def save(self, path, title=""):
         cp = self.doc.core_properties
-        cp.author = "[authors to be completed]"; cp.last_modified_by = ""; cp.comments = ""
+        import datetime
+        cp.author = "Bhargav Teja P N; Rajay Vedaraj I S"; cp.last_modified_by = "Rajay Vedaraj I S"; cp.comments = ""; cp.keywords = ""; cp.subject = ""; cp.category = ""
+        cp.created = cp.modified = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0, tzinfo=None); cp.revision = 1
         if title: cp.title = title
         self.doc.save(str(path))

@@ -21,3 +21,7 @@ Never delete `data/raw/MANIFEST.json` (the checksums of the downloaded data) and
 ## Order in which things were done
 
 Journal selection → topic and gap search → design and hypotheses (committed before the runs) → implementation and tests → main run → analysis → manuscript → review rounds 1–9 → addendum A (ladder, recalibration, conformal, decisions) → reviews 10a, 10b, 10 → audits and risk report. The design log (`supplementary/experiment_design.md`) lists every deviation with its date; analyses added after results had been seen are marked as such there and in the manuscript.
+
+## Submission bundle (2026-12-12)
+
+`code/scripts/build_submission_zip.py` collects the upload files into `Frontiers_Plant_Science_Submission.zip` (run it after rebuilding the manuscript, supplement and cover letter). Authors, funding, conflict of interest and code availability ("on request") were entered on 2026-12-12; the affiliations, CRediT contributions and the AI model version are still bracketed placeholders for the authors.
